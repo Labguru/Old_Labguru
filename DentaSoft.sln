@@ -1,0 +1,333 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32228.343
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_Common", "BuisnessLogic\BL_Common\BL_Common.csproj", "{079F8665-CC61-4289-A628-3450B2228658}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_General", "BuisnessLogic\BL_General\BL_General.csproj", "{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DentaSoft", "WebSite\DentaSoft.csproj", "{60E32AB8-0625-431B-85AC-65E4E553C45D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_ProductionPlanning", "BuisnessLogic\BL_ProductionPlanning\BL_ProductionPlanning.csproj", "{DA1A9B1E-9AF3-45B4-BB5C-E66930651965}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_Admin", "BuisnessLogic\BL_Admin\BL_Admin.csproj", "{F7DCE5C0-270A-4891-8ECE-D7CA0E2D1A09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_Finance", "BuisnessLogic\BL_Finance\BL_Finance.csproj", "{7DAB0BD4-F822-4DF0-AD1C-F4D61D3068A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_CallCenter", "BuisnessLogic\BL_CallCenter\BL_CallCenter.csproj", "{E945BF67-523B-4B8E-8870-1A1CB9A44BCE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WS_DentaSoft", "WebService\WS_DentaSoft\WS_DentaSoft.csproj", "{2581BF5F-1DCB-4017-A702-A45F34ABE09B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_MaterialManagement", "BuisnessLogic\BL_MaterialManagement\BL_MaterialManagement.csproj", "{7FBF9035-60A3-4F11-9DFB-5A72871DAF90}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_TicketManagement", "BuisnessLogic\BL_TicketManagement\BL_TicketManagement.csproj", "{3C1D57F3-B8B0-4096-B31E-4FEF5078BC59}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommunicationServiceScheduler", "BuisnessLogic\CommunicationServiceScheduler\CommunicationServiceScheduler.csproj", "{374DE6C3-BD9A-43FC-AB5E-B0BF8F9AF06B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Dependencies", "Dependencies", "{4B57AF98-EC4E-48EA-81E3-A9C3E129DEE8}"
+	ProjectSection(SolutionItems) = preProject
+		Dependencies\AjaxControlToolkit.dll = Dependencies\AjaxControlToolkit.dll
+		Dependencies\ASPNetFlashVideo.NET3.dll = Dependencies\ASPNetFlashVideo.NET3.dll
+		Dependencies\ASPNetVideo.NET3.dll = Dependencies\ASPNetVideo.NET3.dll
+		Dependencies\Barcode.dll = Dependencies\Barcode.dll
+		Dependencies\BarcodeLib.Barcode.CrystalReports.dll = Dependencies\BarcodeLib.Barcode.CrystalReports.dll
+		Dependencies\BasicFrame.WebControls.BasicDatePicker.dll = Dependencies\BasicFrame.WebControls.BasicDatePicker.dll
+		Dependencies\craxdrt.dll = Dependencies\craxdrt.dll
+		Dependencies\CrystalDecisions.CrystalReports.Design.dll = Dependencies\CrystalDecisions.CrystalReports.Design.dll
+		Dependencies\CrystalDecisions.CrystalReports.Engine.dll = Dependencies\CrystalDecisions.CrystalReports.Engine.dll
+		Dependencies\CrystalDecisions.ReportSource.dll = Dependencies\CrystalDecisions.ReportSource.dll
+		Dependencies\CrystalDecisions.Shared.dll = Dependencies\CrystalDecisions.Shared.dll
+		Dependencies\CrystalDecisions.Web.dll = Dependencies\CrystalDecisions.Web.dll
+		Dependencies\CuteWebUI.AjaxUploader.dll = Dependencies\CuteWebUI.AjaxUploader.dll
+		Dependencies\EAGetMailCF35.dll = Dependencies\EAGetMailCF35.dll
+		Dependencies\FlashUpload.dll = Dependencies\FlashUpload.dll
+		Dependencies\Ionic.Zip.dll = Dependencies\Ionic.Zip.dll
+		Dependencies\itextsharp.dll = Dependencies\itextsharp.dll
+		packages\Microsoft.Azure.KeyVault.Core.1.0.0\lib\net40\Microsoft.Azure.KeyVault.Core.dll = packages\Microsoft.Azure.KeyVault.Core.1.0.0\lib\net40\Microsoft.Azure.KeyVault.Core.dll
+		C:\Users\ECGPCUSR18\Desktop\Microsoft.Office.Interop.Excel.dll = C:\Users\ECGPCUSR18\Desktop\Microsoft.Office.Interop.Excel.dll
+		Dependencies\Microsoft.Web.Administration.dll = Dependencies\Microsoft.Web.Administration.dll
+		packages\Microsoft.WindowsAzure.ConfigurationManager.3.2.3\lib\net40\Microsoft.WindowsAzure.Configuration.dll = packages\Microsoft.WindowsAzure.ConfigurationManager.3.2.3\lib\net40\Microsoft.WindowsAzure.Configuration.dll
+		packages\WindowsAzure.Storage.9.2.0\lib\net45\Microsoft.WindowsAzure.Storage.dll = packages\WindowsAzure.Storage.9.2.0\lib\net45\Microsoft.WindowsAzure.Storage.dll
+		Dependencies\Newtonsoft.Json.dll = Dependencies\Newtonsoft.Json.dll
+		Dependencies\OnBarcode.Barcode.ASPNET.dll = Dependencies\OnBarcode.Barcode.ASPNET.dll
+		C:\Users\ECGPCUSR18\Desktop\Spire.Common.dll = C:\Users\ECGPCUSR18\Desktop\Spire.Common.dll
+		C:\Users\ECGPCUSR18\Desktop\Spire.License.dll = C:\Users\ECGPCUSR18\Desktop\Spire.License.dll
+		C:\Users\ECGPCUSR18\Desktop\Spire.Pdf.dll = C:\Users\ECGPCUSR18\Desktop\Spire.Pdf.dll
+		C:\Users\ECGPCUSR18\Desktop\Spire.XLS.dll = C:\Users\ECGPCUSR18\Desktop\Spire.XLS.dll
+		Dependencies\Telerik.Web.UI.dll = Dependencies\Telerik.Web.UI.dll
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_SalesDistribution", "BuisnessLogic\BL_SalesDistribution\BL_SalesDistribution.csproj", "{CF0FF39F-A7D7-436A-9CC8-639F812DE4A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_Reports", "BuisnessLogic\BL_Reports\BL_Reports.csproj", "{A68F280E-C093-4169-9108-EC94724BB6B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_Controlling", "BuisnessLogic\BL_Controlling\BL_Controlling.csproj", "{0E28BCEC-C79F-460F-8A21-C3B6B76EB329}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_Account", "BuisnessLogic\BL_Account\BL_Account.csproj", "{0B4D2963-AF33-4EEA-AB58-C9E5FE370FF0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_HR", "BuisnessLogic\BL_HR\BL_HR.csproj", "{29F745F1-7C5A-444C-9349-BC16805A2A3F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImportAttendanceToLabguru", "BuisnessLogic\ImportAttendanceToLabguru\ImportAttendanceToLabguru.csproj", "{5779038E-EC2F-4421-BD70-4074EE88E691}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FireBaseProject", "BuisnessLogic\FireBaseProject\FireBaseProject.csproj", "{7437B763-5B01-4D53-AB14-7CA4DAA1C89A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_WarehouseManagement", "BuisnessLogic\BL_WarehouseManagement\BL_WarehouseManagement.csproj", "{42908C16-8928-454A-8603-215A8E2E26AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_Aligners", "BuisnessLogic\BL_Aligners\BL_Aligners.csproj", "{5849442A-9BE0-44DD-B28E-392213AC6E0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BL_USA", "BuisnessLogic\BL_USA\BL_USA.csproj", "{AAE828E9-9701-4F1C-B63B-FE9E1A6955A1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{079F8665-CC61-4289-A628-3450B2228658}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{079F8665-CC61-4289-A628-3450B2228658}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{079F8665-CC61-4289-A628-3450B2228658}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{079F8665-CC61-4289-A628-3450B2228658}.Debug|x86.Build.0 = Debug|Any CPU
+		{079F8665-CC61-4289-A628-3450B2228658}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{079F8665-CC61-4289-A628-3450B2228658}.Release|Any CPU.Build.0 = Release|Any CPU
+		{079F8665-CC61-4289-A628-3450B2228658}.Release|x86.ActiveCfg = Release|Any CPU
+		{079F8665-CC61-4289-A628-3450B2228658}.Release|x86.Build.0 = Release|Any CPU
+		{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}.Debug|x86.Build.0 = Debug|Any CPU
+		{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}.Release|x86.ActiveCfg = Release|Any CPU
+		{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}.Release|x86.Build.0 = Release|Any CPU
+		{60E32AB8-0625-431B-85AC-65E4E553C45D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60E32AB8-0625-431B-85AC-65E4E553C45D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60E32AB8-0625-431B-85AC-65E4E553C45D}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{60E32AB8-0625-431B-85AC-65E4E553C45D}.Debug|x86.Build.0 = Debug|Any CPU
+		{60E32AB8-0625-431B-85AC-65E4E553C45D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60E32AB8-0625-431B-85AC-65E4E553C45D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60E32AB8-0625-431B-85AC-65E4E553C45D}.Release|x86.ActiveCfg = Release|x86
+		{60E32AB8-0625-431B-85AC-65E4E553C45D}.Release|x86.Build.0 = Release|x86
+		{DA1A9B1E-9AF3-45B4-BB5C-E66930651965}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA1A9B1E-9AF3-45B4-BB5C-E66930651965}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA1A9B1E-9AF3-45B4-BB5C-E66930651965}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{DA1A9B1E-9AF3-45B4-BB5C-E66930651965}.Debug|x86.Build.0 = Debug|Any CPU
+		{DA1A9B1E-9AF3-45B4-BB5C-E66930651965}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA1A9B1E-9AF3-45B4-BB5C-E66930651965}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA1A9B1E-9AF3-45B4-BB5C-E66930651965}.Release|x86.ActiveCfg = Release|Any CPU
+		{DA1A9B1E-9AF3-45B4-BB5C-E66930651965}.Release|x86.Build.0 = Release|Any CPU
+		{F7DCE5C0-270A-4891-8ECE-D7CA0E2D1A09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7DCE5C0-270A-4891-8ECE-D7CA0E2D1A09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7DCE5C0-270A-4891-8ECE-D7CA0E2D1A09}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{F7DCE5C0-270A-4891-8ECE-D7CA0E2D1A09}.Debug|x86.Build.0 = Debug|Any CPU
+		{F7DCE5C0-270A-4891-8ECE-D7CA0E2D1A09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7DCE5C0-270A-4891-8ECE-D7CA0E2D1A09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7DCE5C0-270A-4891-8ECE-D7CA0E2D1A09}.Release|x86.ActiveCfg = Release|Any CPU
+		{F7DCE5C0-270A-4891-8ECE-D7CA0E2D1A09}.Release|x86.Build.0 = Release|Any CPU
+		{7DAB0BD4-F822-4DF0-AD1C-F4D61D3068A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DAB0BD4-F822-4DF0-AD1C-F4D61D3068A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DAB0BD4-F822-4DF0-AD1C-F4D61D3068A1}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{7DAB0BD4-F822-4DF0-AD1C-F4D61D3068A1}.Debug|x86.Build.0 = Debug|Any CPU
+		{7DAB0BD4-F822-4DF0-AD1C-F4D61D3068A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DAB0BD4-F822-4DF0-AD1C-F4D61D3068A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DAB0BD4-F822-4DF0-AD1C-F4D61D3068A1}.Release|x86.ActiveCfg = Release|Any CPU
+		{7DAB0BD4-F822-4DF0-AD1C-F4D61D3068A1}.Release|x86.Build.0 = Release|Any CPU
+		{E945BF67-523B-4B8E-8870-1A1CB9A44BCE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E945BF67-523B-4B8E-8870-1A1CB9A44BCE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E945BF67-523B-4B8E-8870-1A1CB9A44BCE}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{E945BF67-523B-4B8E-8870-1A1CB9A44BCE}.Debug|x86.Build.0 = Debug|Any CPU
+		{E945BF67-523B-4B8E-8870-1A1CB9A44BCE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E945BF67-523B-4B8E-8870-1A1CB9A44BCE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E945BF67-523B-4B8E-8870-1A1CB9A44BCE}.Release|x86.ActiveCfg = Release|Any CPU
+		{E945BF67-523B-4B8E-8870-1A1CB9A44BCE}.Release|x86.Build.0 = Release|Any CPU
+		{2581BF5F-1DCB-4017-A702-A45F34ABE09B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2581BF5F-1DCB-4017-A702-A45F34ABE09B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2581BF5F-1DCB-4017-A702-A45F34ABE09B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{2581BF5F-1DCB-4017-A702-A45F34ABE09B}.Debug|x86.Build.0 = Debug|Any CPU
+		{2581BF5F-1DCB-4017-A702-A45F34ABE09B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2581BF5F-1DCB-4017-A702-A45F34ABE09B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2581BF5F-1DCB-4017-A702-A45F34ABE09B}.Release|x86.ActiveCfg = Release|Any CPU
+		{2581BF5F-1DCB-4017-A702-A45F34ABE09B}.Release|x86.Build.0 = Release|Any CPU
+		{7FBF9035-60A3-4F11-9DFB-5A72871DAF90}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FBF9035-60A3-4F11-9DFB-5A72871DAF90}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FBF9035-60A3-4F11-9DFB-5A72871DAF90}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{7FBF9035-60A3-4F11-9DFB-5A72871DAF90}.Debug|x86.Build.0 = Debug|Any CPU
+		{7FBF9035-60A3-4F11-9DFB-5A72871DAF90}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FBF9035-60A3-4F11-9DFB-5A72871DAF90}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7FBF9035-60A3-4F11-9DFB-5A72871DAF90}.Release|x86.ActiveCfg = Release|Any CPU
+		{7FBF9035-60A3-4F11-9DFB-5A72871DAF90}.Release|x86.Build.0 = Release|Any CPU
+		{3C1D57F3-B8B0-4096-B31E-4FEF5078BC59}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C1D57F3-B8B0-4096-B31E-4FEF5078BC59}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C1D57F3-B8B0-4096-B31E-4FEF5078BC59}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{3C1D57F3-B8B0-4096-B31E-4FEF5078BC59}.Debug|x86.Build.0 = Debug|Any CPU
+		{3C1D57F3-B8B0-4096-B31E-4FEF5078BC59}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C1D57F3-B8B0-4096-B31E-4FEF5078BC59}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C1D57F3-B8B0-4096-B31E-4FEF5078BC59}.Release|x86.ActiveCfg = Release|Any CPU
+		{3C1D57F3-B8B0-4096-B31E-4FEF5078BC59}.Release|x86.Build.0 = Release|Any CPU
+		{374DE6C3-BD9A-43FC-AB5E-B0BF8F9AF06B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{374DE6C3-BD9A-43FC-AB5E-B0BF8F9AF06B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{374DE6C3-BD9A-43FC-AB5E-B0BF8F9AF06B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{374DE6C3-BD9A-43FC-AB5E-B0BF8F9AF06B}.Debug|x86.Build.0 = Debug|Any CPU
+		{374DE6C3-BD9A-43FC-AB5E-B0BF8F9AF06B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{374DE6C3-BD9A-43FC-AB5E-B0BF8F9AF06B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{374DE6C3-BD9A-43FC-AB5E-B0BF8F9AF06B}.Release|x86.ActiveCfg = Release|Any CPU
+		{374DE6C3-BD9A-43FC-AB5E-B0BF8F9AF06B}.Release|x86.Build.0 = Release|Any CPU
+		{CF0FF39F-A7D7-436A-9CC8-639F812DE4A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF0FF39F-A7D7-436A-9CC8-639F812DE4A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF0FF39F-A7D7-436A-9CC8-639F812DE4A0}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{CF0FF39F-A7D7-436A-9CC8-639F812DE4A0}.Debug|x86.Build.0 = Debug|Any CPU
+		{CF0FF39F-A7D7-436A-9CC8-639F812DE4A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF0FF39F-A7D7-436A-9CC8-639F812DE4A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF0FF39F-A7D7-436A-9CC8-639F812DE4A0}.Release|x86.ActiveCfg = Release|Any CPU
+		{CF0FF39F-A7D7-436A-9CC8-639F812DE4A0}.Release|x86.Build.0 = Release|Any CPU
+		{A68F280E-C093-4169-9108-EC94724BB6B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A68F280E-C093-4169-9108-EC94724BB6B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A68F280E-C093-4169-9108-EC94724BB6B5}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{A68F280E-C093-4169-9108-EC94724BB6B5}.Debug|x86.Build.0 = Debug|Any CPU
+		{A68F280E-C093-4169-9108-EC94724BB6B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A68F280E-C093-4169-9108-EC94724BB6B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A68F280E-C093-4169-9108-EC94724BB6B5}.Release|x86.ActiveCfg = Release|Any CPU
+		{A68F280E-C093-4169-9108-EC94724BB6B5}.Release|x86.Build.0 = Release|Any CPU
+		{0E28BCEC-C79F-460F-8A21-C3B6B76EB329}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E28BCEC-C79F-460F-8A21-C3B6B76EB329}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E28BCEC-C79F-460F-8A21-C3B6B76EB329}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{0E28BCEC-C79F-460F-8A21-C3B6B76EB329}.Debug|x86.Build.0 = Debug|Any CPU
+		{0E28BCEC-C79F-460F-8A21-C3B6B76EB329}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E28BCEC-C79F-460F-8A21-C3B6B76EB329}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E28BCEC-C79F-460F-8A21-C3B6B76EB329}.Release|x86.ActiveCfg = Release|Any CPU
+		{0E28BCEC-C79F-460F-8A21-C3B6B76EB329}.Release|x86.Build.0 = Release|Any CPU
+		{0B4D2963-AF33-4EEA-AB58-C9E5FE370FF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B4D2963-AF33-4EEA-AB58-C9E5FE370FF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B4D2963-AF33-4EEA-AB58-C9E5FE370FF0}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{0B4D2963-AF33-4EEA-AB58-C9E5FE370FF0}.Debug|x86.Build.0 = Debug|Any CPU
+		{0B4D2963-AF33-4EEA-AB58-C9E5FE370FF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B4D2963-AF33-4EEA-AB58-C9E5FE370FF0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B4D2963-AF33-4EEA-AB58-C9E5FE370FF0}.Release|x86.ActiveCfg = Release|Any CPU
+		{0B4D2963-AF33-4EEA-AB58-C9E5FE370FF0}.Release|x86.Build.0 = Release|Any CPU
+		{29F745F1-7C5A-444C-9349-BC16805A2A3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29F745F1-7C5A-444C-9349-BC16805A2A3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29F745F1-7C5A-444C-9349-BC16805A2A3F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{29F745F1-7C5A-444C-9349-BC16805A2A3F}.Debug|x86.Build.0 = Debug|Any CPU
+		{29F745F1-7C5A-444C-9349-BC16805A2A3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29F745F1-7C5A-444C-9349-BC16805A2A3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29F745F1-7C5A-444C-9349-BC16805A2A3F}.Release|x86.ActiveCfg = Release|Any CPU
+		{29F745F1-7C5A-444C-9349-BC16805A2A3F}.Release|x86.Build.0 = Release|Any CPU
+		{5779038E-EC2F-4421-BD70-4074EE88E691}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5779038E-EC2F-4421-BD70-4074EE88E691}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5779038E-EC2F-4421-BD70-4074EE88E691}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{5779038E-EC2F-4421-BD70-4074EE88E691}.Debug|x86.Build.0 = Debug|Any CPU
+		{5779038E-EC2F-4421-BD70-4074EE88E691}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5779038E-EC2F-4421-BD70-4074EE88E691}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5779038E-EC2F-4421-BD70-4074EE88E691}.Release|x86.ActiveCfg = Release|Any CPU
+		{5779038E-EC2F-4421-BD70-4074EE88E691}.Release|x86.Build.0 = Release|Any CPU
+		{7437B763-5B01-4D53-AB14-7CA4DAA1C89A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7437B763-5B01-4D53-AB14-7CA4DAA1C89A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7437B763-5B01-4D53-AB14-7CA4DAA1C89A}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{7437B763-5B01-4D53-AB14-7CA4DAA1C89A}.Debug|x86.Build.0 = Debug|Any CPU
+		{7437B763-5B01-4D53-AB14-7CA4DAA1C89A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7437B763-5B01-4D53-AB14-7CA4DAA1C89A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7437B763-5B01-4D53-AB14-7CA4DAA1C89A}.Release|x86.ActiveCfg = Release|Any CPU
+		{7437B763-5B01-4D53-AB14-7CA4DAA1C89A}.Release|x86.Build.0 = Release|Any CPU
+		{42908C16-8928-454A-8603-215A8E2E26AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42908C16-8928-454A-8603-215A8E2E26AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42908C16-8928-454A-8603-215A8E2E26AD}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{42908C16-8928-454A-8603-215A8E2E26AD}.Debug|x86.Build.0 = Debug|Any CPU
+		{42908C16-8928-454A-8603-215A8E2E26AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42908C16-8928-454A-8603-215A8E2E26AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42908C16-8928-454A-8603-215A8E2E26AD}.Release|x86.ActiveCfg = Release|Any CPU
+		{42908C16-8928-454A-8603-215A8E2E26AD}.Release|x86.Build.0 = Release|Any CPU
+		{5849442A-9BE0-44DD-B28E-392213AC6E0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5849442A-9BE0-44DD-B28E-392213AC6E0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5849442A-9BE0-44DD-B28E-392213AC6E0C}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{5849442A-9BE0-44DD-B28E-392213AC6E0C}.Debug|x86.Build.0 = Debug|Any CPU
+		{5849442A-9BE0-44DD-B28E-392213AC6E0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5849442A-9BE0-44DD-B28E-392213AC6E0C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5849442A-9BE0-44DD-B28E-392213AC6E0C}.Release|x86.ActiveCfg = Release|Any CPU
+		{5849442A-9BE0-44DD-B28E-392213AC6E0C}.Release|x86.Build.0 = Release|Any CPU
+		{AAE828E9-9701-4F1C-B63B-FE9E1A6955A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAE828E9-9701-4F1C-B63B-FE9E1A6955A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAE828E9-9701-4F1C-B63B-FE9E1A6955A1}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{AAE828E9-9701-4F1C-B63B-FE9E1A6955A1}.Debug|x86.Build.0 = Debug|Any CPU
+		{AAE828E9-9701-4F1C-B63B-FE9E1A6955A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAE828E9-9701-4F1C-B63B-FE9E1A6955A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AAE828E9-9701-4F1C-B63B-FE9E1A6955A1}.Release|x86.ActiveCfg = Release|Any CPU
+		{AAE828E9-9701-4F1C-B63B-FE9E1A6955A1}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {72D27F7E-ECA9-4EE7-A7EB-BAF5C13930DC}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 22
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://192.168.125.132:8080/tfs/labguru_development
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = BuisnessLogic\\ImportAttendanceToLabguru\\ImportAttendanceToLabguru.csproj
+		SccProjectName1 = BuisnessLogic/ImportAttendanceToLabguru
+		SccLocalPath1 = BuisnessLogic\\ImportAttendanceToLabguru
+		SccProjectUniqueName2 = BuisnessLogic\\BL_Account\\BL_Account.csproj
+		SccProjectName2 = BuisnessLogic/BL_Account
+		SccLocalPath2 = BuisnessLogic\\BL_Account
+		SccProjectUniqueName3 = BuisnessLogic\\BL_Admin\\BL_Admin.csproj
+		SccProjectName3 = BuisnessLogic/BL_Admin
+		SccLocalPath3 = BuisnessLogic\\BL_Admin
+		SccProjectUniqueName4 = BuisnessLogic\\BL_CallCenter\\BL_CallCenter.csproj
+		SccProjectName4 = BuisnessLogic/BL_CallCenter
+		SccLocalPath4 = BuisnessLogic\\BL_CallCenter
+		SccProjectUniqueName5 = BuisnessLogic\\BL_Common\\BL_Common.csproj
+		SccProjectName5 = BuisnessLogic/BL_Common
+		SccLocalPath5 = BuisnessLogic\\BL_Common
+		SccProjectUniqueName6 = BuisnessLogic\\BL_Controlling\\BL_Controlling.csproj
+		SccProjectName6 = BuisnessLogic/BL_Controlling
+		SccLocalPath6 = BuisnessLogic\\BL_Controlling
+		SccProjectUniqueName7 = BuisnessLogic\\BL_Finance\\BL_Finance.csproj
+		SccProjectName7 = BuisnessLogic/BL_Finance
+		SccLocalPath7 = BuisnessLogic\\BL_Finance
+		SccProjectUniqueName8 = BuisnessLogic\\BL_General\\BL_General.csproj
+		SccProjectName8 = BuisnessLogic/BL_General
+		SccLocalPath8 = BuisnessLogic\\BL_General
+		SccProjectUniqueName9 = BuisnessLogic\\BL_HR\\BL_HR.csproj
+		SccProjectName9 = BuisnessLogic/BL_HR
+		SccLocalPath9 = BuisnessLogic\\BL_HR
+		SccProjectUniqueName10 = BuisnessLogic\\BL_MaterialManagement\\BL_MaterialManagement.csproj
+		SccProjectName10 = BuisnessLogic/BL_MaterialManagement
+		SccLocalPath10 = BuisnessLogic\\BL_MaterialManagement
+		SccProjectUniqueName11 = BuisnessLogic\\BL_ProductionPlanning\\BL_ProductionPlanning.csproj
+		SccProjectName11 = BuisnessLogic/BL_ProductionPlanning
+		SccLocalPath11 = BuisnessLogic\\BL_ProductionPlanning
+		SccProjectUniqueName12 = BuisnessLogic\\BL_Reports\\BL_Reports.csproj
+		SccProjectName12 = BuisnessLogic/BL_Reports
+		SccLocalPath12 = BuisnessLogic\\BL_Reports
+		SccProjectUniqueName13 = BuisnessLogic\\BL_SalesDistribution\\BL_SalesDistribution.csproj
+		SccProjectName13 = BuisnessLogic/BL_SalesDistribution
+		SccLocalPath13 = BuisnessLogic\\BL_SalesDistribution
+		SccProjectUniqueName14 = BuisnessLogic\\BL_TicketManagement\\BL_TicketManagement.csproj
+		SccProjectName14 = BuisnessLogic/BL_TicketManagement
+		SccLocalPath14 = BuisnessLogic\\BL_TicketManagement
+		SccProjectUniqueName15 = BuisnessLogic\\CommunicationServiceScheduler\\CommunicationServiceScheduler.csproj
+		SccProjectName15 = BuisnessLogic/CommunicationServiceScheduler
+		SccLocalPath15 = BuisnessLogic\\CommunicationServiceScheduler
+		SccProjectUniqueName16 = WebService\\WS_DentaSoft\\WS_DentaSoft.csproj
+		SccProjectName16 = WebService/WS_DentaSoft
+		SccLocalPath16 = WebService\\WS_DentaSoft
+		SccProjectUniqueName17 = WebSite\\DentaSoft.csproj
+		SccProjectName17 = WebSite
+		SccLocalPath17 = WebSite
+		SccProjectUniqueName18 = BuisnessLogic\\FireBaseProject\\FireBaseProject.csproj
+		SccProjectName18 = BuisnessLogic/FireBaseProject
+		SccLocalPath18 = BuisnessLogic\\FireBaseProject
+		SccProjectUniqueName19 = BuisnessLogic\\BL_WarehouseManagement\\BL_WarehouseManagement.csproj
+		SccProjectName19 = BuisnessLogic/BL_WarehouseManagement
+		SccLocalPath19 = BuisnessLogic\\BL_WarehouseManagement
+		SccProjectUniqueName20 = BuisnessLogic\\BL_Aligners\\BL_Aligners.csproj
+		SccProjectName20 = BuisnessLogic/BL_Aligners
+		SccLocalPath20 = BuisnessLogic\\BL_Aligners
+		SccProjectUniqueName21 = BuisnessLogic\\BL_USA\\BL_USA.csproj
+		SccProjectName21 = BuisnessLogic/BL_USA
+		SccLocalPath21 = BuisnessLogic\\BL_USA
+	EndGlobalSection
+EndGlobal

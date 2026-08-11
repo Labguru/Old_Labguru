@@ -1,0 +1,179 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0B4D2963-AF33-4EEA-AB58-C9E5FE370FF0}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BL_Account</RootNamespace>
+    <AssemblyName>BL_Account</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Account.cs" />
+    <Compile Include="ACC_MAccountGroup.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ACC_MGeneralLedgerAccount.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ACC_MGeneralLedgerAccount_AvailabilityRule.cs" />
+    <Compile Include="ACC_MGeneralLedgerAccount_CompanyConfiguration.cs" />
+    <Compile Include="ACC_MGeneralLedgerAccount_Grouping.cs" />
+    <Compile Include="ACC_MPayTerm.cs" />
+    <Compile Include="ACC_MSubLedgerAccount.cs" />
+    <Compile Include="Acc_MToleranceGroup.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FI_ACC_MCreditNoteCategory.cs" />
+    <Compile Include="FI_ACC_TCrossCompanyAdjustment.cs" />
+    <Compile Include="FI_ACC_TLedger_MonthlySummary.cs" />
+    <Compile Include="FI_ACC_Update_fromDetail.cs" />
+    <Compile Include="PM_ACC_TSupplierDebitCreditNoteWOInvoice.cs" />
+    <Compile Include="RM_ACC_TCustomerDebitCreditNotWOInvoice.cs" />
+    <Compile Include="FI_ACC_MContractTypeAccountDefination.cs" />
+    <Compile Include="FI_ACC_MEmployeedeductionAccountDefination.cs" />
+    <Compile Include="FI_ACC_MEmployeeEarningAccountDefination.cs" />
+    <Compile Include="FI_ACC_MRevenueTypeAccountDefination.cs" />
+    <Compile Include="PM_ACC_TEmployeeEarning.cs" />
+    <Compile Include="PM_ACC_TProcessEmployeeDeduction.cs" />
+    <Compile Include="PM_ACC_TProcessEmployeeEarning.cs" />
+    <Compile Include="PM_ACC_TProcessEmployeePaymentReceipt.cs" />
+    <Compile Include="RM_ACC_TEmployeeDeduction.cs" />
+    <Compile Include="RM_ACC_TInvoiceReceipt.cs" />
+    <Compile Include="FI_aa_TAssetDepreciation.cs" />
+    <Compile Include="PM_ACC_TInvoicePayment.cs" />
+    <Compile Include="FI_ACC_MExpenseTypeAccountDefination.cs" />
+    <Compile Include="FI_Acc_MPostingAccountDefination.cs" />
+    <Compile Include="RM_ACC_TCustomerAdjustmentVoucher.cs" />
+    <Compile Include="RM_ACC_TDirectSaleReturn.cs" />
+    <Compile Include="FI_AA_TAssetAssignment.cs" />
+    <Compile Include="FI_AA_TAssetInitialBalance.cs" />
+    <Compile Include="FI_ACC_TBankCreditDetail.cs" />
+    <Compile Include="FI_ACC_TBankCreditDetail_InvoiceDetail.cs" />
+    <Compile Include="PM_ACC_TPayByBank.cs" />
+    <Compile Include="FI_ACC_MCommissionAccountDefination.cs" />
+    <Compile Include="FI_ACC_TBankReconciliation.cs" />
+    <Compile Include="PM_ACC_TPayByCash.cs" />
+    <Compile Include="FI_ACC_MBankDetails.cs" />
+    <Compile Include="FI_ACC_MCashDetail.cs" />
+    <Compile Include="FI_Acc_MExpenseType.cs" />
+    <Compile Include="FI_ACC_TContra.cs" />
+    <Compile Include="FI_ACC_MExchangeRate.cs" />
+    <Compile Include="FI_ACC_MSalaryheadAccountDefination.cs" />
+    <Compile Include="FI_MA_MBudgetDefination.cs" />
+    <Compile Include="PM_ACC_TSupplierAdjustmentVoucher.cs" />
+    <Compile Include="RM_ACC_MCreditTerm.cs" />
+    <Compile Include="RM_ACC_TCustomerAdvanceReceipt.cs" />
+    <Compile Include="RM_ACC_TDirectSale.cs" />
+    <Compile Include="RM_ACC_TSundryReceipt.cs" />
+    <Compile Include="FI_ACC_TCreateInitialBalances.cs" />
+    <Compile Include="PM_ACC_TSundryPayment.cs" />
+    <Compile Include="PM_ACC_TSupplierAdvance.cs" />
+    <Compile Include="FI_ACC_MScheduleVIMapping.cs" />
+    <Compile Include="FI_AA_MAssetInformation.cs" />
+    <Compile Include="FI_AA_MAssetLocation.cs" />
+    <Compile Include="FI_AA_MAssetRuleAssignment.cs" />
+    <Compile Include="FI_aa_mdepericiationcategory.cs" />
+    <Compile Include="FI_AA_MDepreciationRulesSetUp.cs" />
+    <Compile Include="FI_AA_MDepreciationSetUp.cs" />
+    <Compile Include="FI_AA_TAssetCapitalJournal.cs" />
+    <Compile Include="FI_AA_TAssetDepreciationAdjustment.cs" />
+    <Compile Include="FI_aa_TAssetDisposal.cs" />
+    <Compile Include="FI_ACC_MAssetAccountDefinition.cs" />
+    <Compile Include="FI_ACC_MBankCashAccountDefinition.cs" />
+    <Compile Include="FI_ACC_MCashManagementGroup.cs" />
+    <Compile Include="FI_ACC_MCustomerGroupAccountDefination.cs" />
+    <Compile Include="FI_ACC_MEmployeeLoanTypeDefinition.cs" />
+    <Compile Include="FI_ACC_MGroupTCDDetail.cs" />
+    <Compile Include="FI_ACC_MInterestIndicator.cs" />
+    <Compile Include="FI_ACC_MItemAccountDefinition.cs" />
+    <Compile Include="FI_ACC_TJournalVouchers.cs" />
+    <Compile Include="FI_ACC_TRecurringVoucherTemplate.cs" />
+    <Compile Include="FI_ACC_MSupplierGroupAccountDefination.cs" />
+    <Compile Include="FI_ACC_MTCD.cs" />
+    <Compile Include="FI_ACC_MTCDAccountDefination.cs" />
+    <Compile Include="FI_ACC_MTCDSlabDetail.cs" />
+    <Compile Include="FI_ACC_MUsageAccountDefination.cs" />
+    <Compile Include="PM_ACC_MReleaseGroup.cs" />
+    <Compile Include="RM_ACC_TCustomerDebitCreditNote.cs" />
+    <Compile Include="RM_ACC_TCustomerDirectInvoice.cs" />
+    <Compile Include="PM_ACC_TSupplierDebitCreditNote.cs" />
+    <Compile Include="PM_ACC_TSupplierDirectInvoice.cs" />
+    <Compile Include="PM_ACC_TSupplierOrderInvoice.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RM_ACC_MCreditRepresentativeGroup.cs" />
+    <Compile Include="RM_ACC_MRiskCategory.cs" />
+    <Compile Include="RM_ACC_TCustomerOrderInvoice.cs" />
+    <Compile Include="RM_ACC_TBalanceBillTransfer.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BL_Common\BL_Common.csproj">
+      <Project>{079F8665-CC61-4289-A628-3450B2228658}</Project>
+      <Name>BL_Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BL_General\BL_General.csproj">
+      <Project>{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}</Project>
+      <Name>BL_General</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

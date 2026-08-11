@@ -1,0 +1,913 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Configuration;
+using System.Data;
+using Telerik.Web.UI;
+using System.Data.SqlClient;
+using System.Collections;
+
+namespace DentaSoft.HR
+{
+    public partial class pg_HR_MEmployee_IncentiveTemplate_Mapping : System.Web.UI.Page
+    {
+        //*** Replace Admin_MUserDefinedType With the your table name
+        //*** Replace WS_HR With Your Module Name 
+        //*** Add Form related Message In Table.
+
+        #region Varibles_Declaration
+
+        WS_MetaCube.WS_HR objWS_HR;
+
+
+        const byte pconstDataSet_Table_HR_mEmployeeDepartmentmapping = 0;
+
+        //Grid New Code
+        //*** Changes required grid column uniquename constants
+        const string pconst_grdBlankSpace = "&nbsp;";
+        const string pconst_grdEmployeeInformation_Edit = "Edit";
+        const string pconst_grdEmployeeInformation_Delete = "Delete";
+        const string pconst_grdEmployeeInformation_IncentiveTemplateMappingID = "IncentiveTemplateMappingID";
+
+        const string pconst_grdEmployeeInformation_EmployeeID = "EmployeeID#";
+        const string pconst_grdEmployeeInformation_EmployeeCode = "EmployeeCode@";
+        const string pconst_grdEmployeeInformation_Employee = "Employee$";
+
+        const string pconst_grdEmployeeInformation_Createdby = "Createdby";
+        const string pconst_grdEmployeeInformation_CreationDate = "CreationDate";
+        const string pconst_grdEmployeeInformation_Modificationby = "Modificationby";
+        const string pconst_grdEmployeeInformation_ModificationDate = "ModificationDate";
+
+        const string pconst_grdEmployeeInformation_EmployeeID1 = "EmployeeID";
+        const string pconst_grdEmployeeInformation_EmployeeCode1 = "EmployeeCode";
+        const string pconst_grdEmployeeInformation_Employee1 = "Employee";
+        const string pconst_grdEmployeeInformation_Remarks = "Remarks";
+
+
+        const int pconst_grdEmployeeInformation_ColIndex_Edit = 0;
+        const int pconst_grdEmployeeInformation_ColIndex_Delete = 1;
+        const int pconst_grdEmployeeInformation_ColIndex_IncentiveTemplateMappingID = 2;
+        const int pconst_grdEmployeeInformation_ColIndex_EmployeeID = 3;
+        const int pconst_grdEmployeeInformation_ColIndex_EmployeeCode = 4;
+        const int pconst_grdEmployeeInformation_ColIndex_Employee = 5;
+        const int pconst_grdEmployeeInformation_ColIndex_IncentiveTypeID = 6;
+        const int pconst_grdEmployeeInformation_ColIndex_ParentIncentiveTemplateID = 7;
+        const int pconst_grdEmployeeInformation_ColIndex_IsActive = 8;
+        const int pconst_grdEmployeeInformation_ColIndex_Remarks = 9;
+        const int pconst_grdEmployeeInformation_ColIndex_Createdby = 10;
+        const int pconst_grdEmployeeInformation_ColIndex_CreationDate = 11;
+        const int pconst_grdEmployeeInformation_ColIndex_Modificationby = 12;
+        const int pconst_grdEmployeeInformation_ColIndex_ModificationDate = 13;
+
+        #endregion
+
+        #region Set_Atribute_For_Search_Component_And_Link_Window
+
+        protected void Set_Atribute_For_Search_Component_And_Link_Window()
+        {
+            BL_Common.Form_Common_Method.Open_Search_Component_OR_Link_Window(Session, "", BL_Common.Common.Enum_SoftwareComponent.Production_Planning, BL_Common.Common.Enum_SoftwareSubComponent.PP_MEmployee, txtEmployeeCode, txtEmployeeCode.ID, imgbtnEmployee.ID, "", 0, "");
+        }
+        #endregion
+
+        #region Saving_Validation
+
+        private BL_Common.Common.Enum_ProcedureSuccessfulUnsuccessful Saving_Validation()
+        {
+            DataSet SQL_MyDataSet_Detail_Information;
+            SQL_MyDataSet_Detail_Information = (DataSet)ViewState["HR_MEmployee_IncentiveTemplate_Mapping"];
+
+            BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+            objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+            objWS_HR = new WS_MetaCube.WS_HR();
+            try
+            {
+
+                if (BL_Common.Grid_Common_Function.Check_For_Grid_Row_Status(ajxmngr, (Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages], grdEmployeeInformation, false) == false)
+                {
+                    return BL_Common.Common.Enum_ProcedureSuccessfulUnsuccessful.Procedure_Unsuccessful;
+                }
+
+                if (BL_Common.Grid_Common_Function.Check_For_Grid_Repeated_Row_Information_New(grdEmployeeInformation, (ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] as DataSet).Tables[0], BL_Common.Common.Enum_Column_DataType.String, pconst_grdEmployeeInformation_ColIndex_Delete, false, false, ajxmngr, (Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages], pconst_grdEmployeeInformation_ColIndex_EmployeeID, pconst_grdEmployeeInformation_ColIndex_ParentIncentiveTemplateID) == false)
+                {
+                    return BL_Common.Common.Enum_ProcedureSuccessfulUnsuccessful.Procedure_Unsuccessful;
+                }
+
+                DateTime varOldEffectiveFrom = objLogin_Information.NullDate;
+                DateTime varEffectiveFrom = objLogin_Information.NullDate; ;
+                for (int i = 0; i < SQL_MyDataSet_Detail_Information.Tables[0].Rows.Count; i++)
+                {
+                }
+            }
+            catch (Exception)
+            {
+                ajxmngr.Alert((Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_ValidationFailed]["Description"].ToString());
+            }
+            finally
+            {
+                objLogin_Information = null;
+            }
+            return BL_Common.Common.Enum_ProcedureSuccessfulUnsuccessful.Procedure_Successful;
+        }
+
+        #endregion
+
+
+        #region Set_Operation_Button
+
+        private void Set_Operation_Button()
+        {
+            try
+            {
+                BL_Common.Form_Common_Method.Set_Operation_Button(Session, ajxmngr, (Session["HR_MEmployee_IncentiveTemplate_Mapping_Screen_Initial_Information_Session"] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_ScreenPrivilege], (Session["HR_MEmployee_IncentiveTemplate_Mapping_Screen_Initial_Information_Session"] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_AutomaticNumberingSystem], (Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages], (bool)ViewState["ScreenInEditMode"], false, pnlOperationButton, false);
+                //Set_Navigate_Button();
+            }
+            catch (Exception ex)
+            {
+                ajxmngr.Alert((Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_PagePropertiesSettingProblem]["Description"].ToString());
+                throw ex;
+            }
+        }
+
+        #endregion
+
+        #region Search_Detail_Information //Grid New Code
+
+        private BL_Common.Common.Enum_ProcedureSuccessfulUnsuccessful Search_Detail_Information(bool varFromPageLoad, bool varFromClearScreen)
+        {
+            BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+            objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+            BL_Common.Common.Enum_ProcedureSuccessfulUnsuccessful returnVal;
+            DataSet SQL_MyDataSet_Detail_Information = new DataSet();
+            try
+            {
+                if (varFromPageLoad == true)
+                {
+                    SQL_MyDataSet_Detail_Information = BL_Common.Grid_Common_Function.Create_EmptyDataset_OnPageLoad(grdEmployeeInformation);
+                    ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] = SQL_MyDataSet_Detail_Information;
+                    Session["HR_MEmployee_IncentiveTemplate_Mapping_Original"] = SQL_MyDataSet_Detail_Information.Copy();
+                }
+                else if (varFromClearScreen == true)
+                {
+                    (ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] as DataSet).Tables[0].Rows.Clear();
+                    Session["HR_MEmployee_IncentiveTemplate_Mapping_Original"] = (ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] as DataSet).Copy();
+                }
+                else
+                {
+                    objWS_HR = new WS_MetaCube.WS_HR();
+                    SQL_MyDataSet_Detail_Information = objWS_HR.HR_MEmployee_IncentiveTemplate_Mapping_Search_Detail_Information(Convert.ToInt32(hdfEmployeeID.Value == "" ? BL_Common.Common.Const_Zero_Value_In_String_DataType : hdfEmployeeID.Value), objLogin_Information.LoginUserID, objLogin_Information.LoginCompanyID,objLogin_Information.LoginOrganizationUnitID);
+                    if (SQL_MyDataSet_Detail_Information.Tables[0].Rows.Count != 0)
+                    {
+                        ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] = SQL_MyDataSet_Detail_Information;
+                        Session["HR_MEmployee_IncentiveTemplate_Mapping_Original"] = SQL_MyDataSet_Detail_Information.Copy();
+                    }
+                    else
+                    {
+                        ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] = SQL_MyDataSet_Detail_Information;
+                        Session["HR_MEmployee_IncentiveTemplate_Mapping_Original"] = SQL_MyDataSet_Detail_Information.Copy();
+                        ajxmngr.Alert("No Record Found.");
+                    }
+                }
+                returnVal = BL_Common.Common.Enum_ProcedureSuccessfulUnsuccessful.Procedure_Successful;
+            }
+            catch
+            {
+                returnVal = BL_Common.Common.Enum_ProcedureSuccessfulUnsuccessful.Procedure_Unsuccessful;
+            }
+            finally
+            {
+                SQL_MyDataSet_Detail_Information = null;
+            }
+            return returnVal;
+        }
+
+        #endregion
+
+        #region Set_Grid_Value_From_DataSet//Grid New Code
+
+        private void Set_Grid_Value_From_DataSet(bool varFromPageLoad, bool varFromClearScreen)
+        {
+            try
+            {
+                if (Search_Detail_Information(varFromPageLoad, varFromClearScreen) == BL_Common.Common.Enum_ProcedureSuccessfulUnsuccessful.Procedure_Successful)
+                {
+                    BL_Common.Grid_Common_Function.Clear_Grid(grdEmployeeInformation);
+                    grdEmployeeInformation.DataSource = (DataSet)ViewState["HR_MEmployee_IncentiveTemplate_Mapping"];
+                    grdEmployeeInformation.DataBind();
+
+                    if (((DataSet)ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] != null) && ((ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] as DataSet).Tables[0].Rows.Count != 0) && (((DataSet)ViewState["HR_MEmployee_IncentiveTemplate_Mapping"]).IsInitialized != false))
+                    {
+                        ViewState["ScreenInEditMode"] = true;
+                        Set_Operation_Button();
+                    }
+                    else
+                    {
+                        ViewState["ScreenInEditMode"] = false;
+                        Set_Operation_Button();
+                    }
+
+                }
+            }
+            catch
+            {
+                ajxmngr.Alert((Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_DetailInformationDisplayProblem]["Description"].ToString());
+            }
+        }
+
+        #endregion
+
+
+        #region Clear_Page_Control
+
+        private void Clear_Page_Control()
+        {
+
+            try
+            {
+                //*** Screen wise changes         
+                hdfEmployeeID.Value = "";
+                txtEmployee.Text = "";
+                txtEmployeeCode.Text = "";
+
+                lblMessage.Text = (Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_ScreenReadyForInsertNew]["Description"].ToString();
+
+                ViewState["ScreenInEditMode"] = false;
+                ViewState["Set_Edit_Delete_Column"] = true;
+                BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, txtEmployeeCode);
+                BL_Common.Grid_Common_Function.Clear_Grid(grdEmployeeInformation);
+                Set_Grid_Value_From_DataSet(false, true);
+
+            }
+            catch (Exception ex)
+            {
+
+                ajxmngr.Alert((Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_ClearScreenProblem]["Description"].ToString());
+                throw ex;
+            }
+            finally
+            {
+
+            }
+        }
+
+        #endregion
+
+        protected void imgbtnEmployee_Click(object sender, EventArgs e)
+        {
+            ViewState["ImageButtonClicked"] = true;
+            txtEmployeeCodeHeader_TextChanged(sender, e);
+        }
+        protected void txtEmployeeCodeHeader_TextChanged(object sender, EventArgs e)
+        {
+            DataRow My_DataRow;
+            BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+            objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+
+            Search.Quick_Search1(Session, (Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages], ajxmngr, (short)BL_Common.Common.Enum_SoftwareComponent.Production_Planning, (short)BL_Common.Common.Enum_SoftwareSubComponent.PP_MEmployee_QuickSearch, txtEmployeeCode.Text.ToString(), false, Convert.ToBoolean(ViewState["ImageButtonClicked"]), txtEmployeeCode.ID, out My_DataRow,
+                (byte)BL_Common.Common.Enum_SituationID.One, 0, 0, objLogin_Information.LoginOrganizationUnitID
+                , objLogin_Information.LoginUserID, objLogin_Information.LoginCompanyID);
+
+            ViewState["ImageButtonClicked"] = false;
+
+            hdfEmployeeID.Value = My_DataRow["ID"].ToString();
+            txtEmployeeCode.Text = My_DataRow["Code"].ToString();
+            txtEmployee.Text = My_DataRow["Description"].ToString();
+
+            if (hdfEmployeeID.Value != "")
+            {
+                Set_Grid_Value_From_DataSet(false, false);
+            }
+            else
+            {
+                btnClear_Click(null, null);
+                BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, txtEmployeeCode);
+            }
+        }
+
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (!Page.IsPostBack)
+            {
+                objWS_HR = new WS_MetaCube.WS_HR();
+
+                BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+                objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+
+                try
+                {
+                    ViewState["EmployeeID"] = 0;
+                    DataSet SQL_MyScreenInitialInformation_DataSet = new DataSet();
+                    //*** Screen wise changes for softwaresubcomponent
+                    SQL_MyScreenInitialInformation_DataSet = objWS_HR.Get_Screen_Initial_Information(BL_Common.Common.Enum_SoftwareSubComponent.HR_MEmployee_IncentiveTemplate_Mapping, objLogin_Information.LoginLanguageID, objLogin_Information.LoginUserID, objLogin_Information.LoginRoleTypeID);
+                    Session["HR_MEmployee_IncentiveTemplate_Mapping_Screen_Initial_Information_Session"] = SQL_MyScreenInitialInformation_DataSet;
+                    ViewState["ScreenInEditMode"] = false;
+                    ViewState["Set_Edit_Delete_Column"] = true;
+
+                    Set_Atribute_For_Search_Component_And_Link_Window();
+                    if (Request.QueryString["ModuleID"] != null)
+                    {
+                        ViewState["EmployeeID"] = Request.QueryString["ModuleID"];
+                        hdfEmployeeID.Value = Request.QueryString["ModuleID"];
+                        txtEmployeeCode.Text = Server.UrlDecode(Request.QueryString["Code"]);
+                        txtEmployee.Text = Server.UrlDecode(Request.QueryString["Description"]);
+                        Set_Grid_Value_From_DataSet(false, false);
+                    }
+                    else
+                    {
+                        Set_Grid_Value_From_DataSet(true, false);
+                    }
+                    Set_Operation_Button();
+                    BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, txtEmployeeCode);
+                    BL_Common.Grid_Common_Function.Set_Grid_Column_For_MultiLanguage(Session, grdEmployeeInformation, null);
+                    lblMessage.Text = (Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_ScreenReadyForInsertNew]["Description"].ToString();
+                    btnrdwinClose.Text = (Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_Confirmation_For_Exit]["Description"].ToString();
+                }
+                catch
+                {
+                    ajxmngr.Alert((Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_PagePropertiesSettingProblem]["Description"].ToString());
+                }
+                finally
+                {
+                    objWS_HR = null;
+                    objLogin_Information = null;
+                }
+            }
+        }
+
+        protected void btnSave_Click(object sender, EventArgs e)
+        {
+            //Grid New Code
+            if (Saving_Validation() == BL_Common.Common.Enum_ProcedureSuccessfulUnsuccessful.Procedure_Successful)
+            {
+                objWS_HR = new WS_MetaCube.WS_HR();
+
+                //string varUOMGroupCode;
+                int varError_Number = 0;
+
+                try
+                {
+                    //*** Screen wise changes for parameters
+                    varError_Number = objWS_HR.HR_MEmployee_IncentiveTemplate_Mapping_Save_Detail_Information((ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] as DataSet));
+
+                    //$$$ If insert into database is sucessful
+                    if (varError_Number == 0)
+                    {
+                        lblMessage.Text = (Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_Record_Saved_Successfully]["Description"].ToString();
+                        Set_Grid_Value_From_DataSet(false, false);
+
+                    }
+                    //$$$ If insert into database is not sucessful
+                    else
+                    {
+                        //$$$ If Unique Key Violation 
+                        if (varError_Number == BL_Common.Common.Const_Unique_Key_Violation)
+                        {
+                            ajxmngr.Alert((Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_UniqueKey]["Description"].ToString());
+                        }
+                        //$$$ If Other than Unique Key Violation 
+                        else
+                        {
+                            ajxmngr.Alert((Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_Record_Saved_Fail]["Description"].ToString());
+                        }
+                    }
+                }
+                catch
+                {
+                    ajxmngr.Alert((Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_Record_Saved_Fail]["Description"].ToString());
+                    BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, btnSave);
+                }
+                finally
+                {
+                    objWS_HR = null;
+
+                }
+            }
+        }
+
+        protected void btnClear_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                Clear_Page_Control();
+                Set_Operation_Button();
+            }
+            catch
+            {
+                ajxmngr.Alert((Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[0].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_ClearScreenProblem]["Description"].ToString());
+                BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, btnClear);
+            }
+        }
+
+        protected void btnGetDetail_Click(object sender, EventArgs e)
+        {
+            Set_Grid_Value_From_DataSet(false, false);
+            BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, txtEmployeeCode);
+        }
+
+        //Grid New Code
+        //$$$ In this readonly column information is getting set as well as if user deletes or remove delete checked any record based on this then edit column image should changed.
+        protected void grdEmployeeInformation_PreRender(object source, EventArgs e)
+        {
+            if (Convert.ToBoolean(ViewState["Set_Edit_Delete_Column"]) == true)
+            {
+                for (int i = 0; i < grdEmployeeInformation.Items.Count; i++)
+                {
+                    BL_Common.Grid_Common_Function.Set_Edit_Delete_Column(grdEmployeeInformation, (ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] as DataSet).Tables[pconstDataSet_Table_HR_mEmployeeDepartmentmapping], pconst_grdEmployeeInformation_Edit, pconst_grdEmployeeInformation_Delete, i);
+                }
+                ViewState["Set_Edit_Delete_Column"] = false;
+            }
+        }
+
+        //Grid New Code
+        protected void grdEmployeeInformation_NeedDataSource(object source, GridNeedDataSourceEventArgs e)
+        {
+            if (e.RebindReason == GridRebindReason.ExplicitRebind)
+            {
+                grdEmployeeInformation.DataSource = (DataSet)ViewState["HR_MEmployee_IncentiveTemplate_Mapping"];
+            }
+        }
+
+        //Grid New Code
+        //$$$ Sets edit grid row controls style property as per requirement.
+        protected void grdEmployeeInformation_ItemDataBound(object sender, GridItemEventArgs e)
+        {
+            BL_Common.Grid_Common_Function.Set_Grid_Column_For_MultiLanguage(Session, grdEmployeeInformation, e);
+            BL_Common.Grid_Common_Function.Set_Grid_Column_Width(grdEmployeeInformation, e, BL_Common.Common.Enum_SoftwareComponent.Production_Planning);
+            //BL_Common.Grid_Common_Function.Set_Grid_Label_Convention(grdEmployeeInformation);
+
+            BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+            objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+
+            if (e.Item is GridEditableItem && e.Item.IsInEditMode)
+            {
+                GridEditableItem item = (GridEditableItem)e.Item;
+                (item[pconst_grdEmployeeInformation_EmployeeID].Controls[0] as RadNumericTextBox).Text = hdfEmployeeID.Value;
+                (item[pconst_grdEmployeeInformation_EmployeeCode].Controls[0] as TextBox).Text = txtEmployeeCode.Text;
+                (item[pconst_grdEmployeeInformation_Employee].Controls[0] as TextBox).Text = txtEmployee.Text;
+                if ((item[pconst_grdEmployeeInformation_EmployeeID].Controls[0] as RadNumericTextBox).Text != "" && (item[pconst_grdEmployeeInformation_EmployeeID].Controls[0] as RadNumericTextBox).Text != "0")
+                {
+                    (item[pconst_grdEmployeeInformation_EmployeeCode].Controls[0] as TextBox).Enabled = false;
+                    (item[pconst_grdEmployeeInformation_Employee].Controls[0] as TextBox).Enabled = false;
+                }
+
+                else
+                {
+                    (item[pconst_grdEmployeeInformation_Remarks].Controls[0] as TextBox).Enabled = true;
+                }
+
+                if ((item[pconst_grdEmployeeInformation_IncentiveTemplateMappingID].Controls[0] as RadNumericTextBox).Text != "0" && (item[pconst_grdEmployeeInformation_IncentiveTemplateMappingID].Controls[0] as RadNumericTextBox).Text != "")
+                {
+                    (item[pconst_grdEmployeeInformation_Remarks].Controls[0] as TextBox).Enabled = true;
+                    (item["IsActive"].Controls[0] as CheckBox).Enabled = true;
+                    (item["ParentIncentiveTemplateID"].Controls[0] as RadComboBox).Enabled = false;
+                }
+
+
+                if (objLogin_Information.MultiLanguageSupported == true)
+                {
+                    BL_Common.Grid_Common_Function.Set_Grid_Column_Attribute(ajxmngr, grdEmployeeInformation, e, BL_Common.Common.Enum_SoftwareComponent.HR, (item[pconst_grdEmployeeInformation_EmployeeCode].Controls[0] as TextBox), (item[pconst_grdEmployeeInformation_Remarks].Controls[0] as TextBox));
+                }
+                else
+                {
+                    BL_Common.Grid_Common_Function.Set_Grid_Column_Attribute(ajxmngr, grdEmployeeInformation, e, BL_Common.Common.Enum_SoftwareComponent.HR, (item[pconst_grdEmployeeInformation_Employee].Controls[0] as TextBox), (item[pconst_grdEmployeeInformation_Remarks].Controls[0] as TextBox));
+                }
+            }
+            if (e.Item is GridCommandItem)
+            {
+                hdfFixedColumnText1.Value = grdEmployeeInformation.Columns[pconst_grdEmployeeInformation_ColIndex_EmployeeCode].UniqueName + "," + grdEmployeeInformation.Columns[pconst_grdEmployeeInformation_ColIndex_Employee].UniqueName + "," + ((e.Item as GridCommandItem).FindControl("lblFixedColumnValue") as Label).ClientID;
+            }
+        }
+
+        //Grid New Code
+        //$$$ binds dropdown columns combo with event.
+        protected void grdEmployeeInformation_ItemCreated(object sender, GridItemEventArgs e)
+        {
+            BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+            objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+
+            if (e.Item is GridEditableItem && e.Item.IsInEditMode)
+            {
+                Session["EmployeeInformation"] = e;
+
+                if (objLogin_Information.MultiLanguageSupported == true)
+                {
+                    ((e.Item as GridEditableItem)[pconst_grdEmployeeInformation_EmployeeCode].Controls[0] as TextBox).AutoPostBack = true;
+                    ((e.Item as GridEditableItem)[pconst_grdEmployeeInformation_EmployeeCode].Controls[0] as TextBox).TextChanged += new EventHandler(txtEmployeeCode_TextChanged);
+                    BL_Common.Form_Common_Method.Open_Search_Component_OR_Link_Window_New(((e.Item as GridEditableItem)[grdEmployeeInformation.Columns[pconst_grdEmployeeInformation_ColIndex_EmployeeCode].UniqueName].Controls[0] as TextBox), true, Session, "False", "", BL_Common.Common.Enum_SituationID.None, BL_Common.Common.Enum_Filteration_Based_ON.None, BL_Common.Common.Enum_SoftwareComponent.Production_Planning, BL_Common.Common.Enum_SoftwareSubComponent.PP_MEmployee, ((e.Item as GridEditableItem)[pconst_grdEmployeeInformation_EmployeeCode].Controls[0] as TextBox), HttpUtility.UrlEncode(pconst_grdEmployeeInformation_EmployeeCode.ToString()), btnSearchComponent.ID, hdfSearchComponent.ID, e.Item.ItemIndex, grdEmployeeInformation.ID);
+                }
+                else
+                {
+                    ((e.Item as GridEditableItem)[pconst_grdEmployeeInformation_Employee].Controls[0] as TextBox).AutoPostBack = true;
+                    ((e.Item as GridEditableItem)[pconst_grdEmployeeInformation_Employee].Controls[0] as TextBox).TextChanged += new EventHandler(txtEmployeeCode_TextChanged);
+                    BL_Common.Form_Common_Method.Open_Search_Component_OR_Link_Window_New(((e.Item as GridEditableItem)[grdEmployeeInformation.Columns[pconst_grdEmployeeInformation_ColIndex_Employee].UniqueName].Controls[0] as TextBox), true, Session, "False", "", BL_Common.Common.Enum_SituationID.None, BL_Common.Common.Enum_Filteration_Based_ON.None, BL_Common.Common.Enum_SoftwareComponent.Production_Planning, BL_Common.Common.Enum_SoftwareSubComponent.PP_MEmployee, ((e.Item as GridEditableItem)[pconst_grdEmployeeInformation_Employee].Controls[0] as TextBox), HttpUtility.UrlEncode(pconst_grdEmployeeInformation_Employee.ToString()), btnSearchComponent.ID, hdfSearchComponent.ID, e.Item.ItemIndex, grdEmployeeInformation.ID);
+                }
+
+                ((e.Item as GridEditableItem)["IncentiveTypeID"].Controls[0] as RadComboBox).AutoPostBack = true;
+                ((e.Item as GridEditableItem)["IncentiveTypeID"].Controls[0] as RadComboBox).SelectedIndexChanged += new RadComboBoxSelectedIndexChangedEventHandler(Check_IncentiveType);
+            }
+        }
+
+        //Grid New Code
+        protected void grdEmployeeInformation_ItemCommand(object source, GridCommandEventArgs e)
+        {
+
+            //if ((e.CommandName == RadGrid.EditCommandName) || (e.CommandName == RadGrid.DeleteCommandName))
+            //{
+            //    if ((grdEmployeeInformation.Items[e.Item.ItemIndex][pconst_grdEmployeeInformation_IncentiveTemplateMappingID].Text != BL_Common.Common.Const_Zero_Value_In_String_DataType) && (grdEmployeeInformation.Items[e.Item.ItemIndex][pconst_grdEmployeeInformation_IncentiveTemplateMappingID].Text != pconst_grdBlankSpace)
+            //             && ((e.CommandName == RadGrid.EditCommandName) || (e.CommandName == RadGrid.DeleteCommandName)))
+            //    {
+            //        e.Canceled = true;
+            //        ajxmngr.Alert("Edit/Delete Not Allowed.");
+            //        return;
+            //    }
+            //}
+
+            //$$$ If New row or exiting row information confirmed by user
+            if (
+                (e.CommandName == RadGrid.PerformInsertCommandName)
+                || (e.CommandName == RadGrid.UpdateCommandName)
+                || (e.CommandName == RadGrid.DeleteCommandName)
+               )
+            {
+                Update_Single_Row_In_Dataset(e);
+            }
+            else if (e.CommandName == RadGrid.RebindGridCommandName)
+            {
+                ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] = null;
+                ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] = (Session["HR_MEmployee_IncentiveTemplate_Mapping_Original"] as DataSet).Copy();
+            }
+            if (
+                    (e.CommandName == RadGrid.EditCommandName)
+                    || (e.CommandName == RadGrid.CancelCommandName)
+                    || (e.CommandName == RadGrid.UpdateCommandName)
+                    || (e.CommandName == RadGrid.InitInsertCommandName)
+                    || (e.CommandName == RadGrid.PerformInsertCommandName)
+                    || (e.CommandName == RadGrid.DeleteCommandName)
+                )
+            {
+                ViewState["Set_Edit_Delete_Column"] = true;
+
+                if (e.CommandName == RadGrid.EditCommandName)
+                {
+                    if (e.Item.OwnerTableView.IsItemInserted == true)
+                    {
+                        e.Canceled = true;
+                    }
+                }
+
+                if (e.CommandName == RadGrid.InitInsertCommandName)
+                {
+                    if (grdEmployeeInformation.EditItems.Count != 0 || grdEmployeeInformation.MasterTableView.IsItemInserted == true)
+                    {
+                        e.Canceled = true;
+                    }
+                    if (Convert.ToInt32(hdfEmployeeID.Value == "" ? BL_Common.Common.Const_Zero_Value_In_String_DataType : hdfEmployeeID.Value) == 0)
+                    {
+                        ajxmngr.Alert("Please Provide Employee.");
+                        BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, txtEmployeeCode);
+                        e.Canceled = true;
+                        return;
+                    }
+                }
+            }
+
+            if (e.CommandName == RadGrid.CancelCommandName)
+            {
+                DataSet SQL_MyDataSet_Detail_Information = new DataSet();
+                SQL_MyDataSet_Detail_Information = (DataSet)ViewState["HR_MEmployee_IncentiveTemplate_Mapping"];
+                ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] = SQL_MyDataSet_Detail_Information;
+            }
+
+        }
+
+        //Grid New Code
+        private void Display_Message_For_Compulsary_Column(string varColumnUniqueName, int varItemIndex)
+        {
+            BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+            objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+
+            try
+            {
+                if (varColumnUniqueName == pconst_grdEmployeeInformation_EmployeeID)
+                {
+                    ajxmngr.Alert((Session["HR_MEmployee_IncentiveTemplate_Mapping_Screen_Initial_Information_Session"] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_ScreenErrorMessage].Rows[(byte)BL_Common.Error_Message.Enum_ErrorMessage.Err_Msg_One]["Description"].ToString());
+                    if (objLogin_Information.MultiLanguageSupported == true)
+                    {
+                        BL_Common.Grid_Common_Function.Set_Focus_New(false, ajxmngr, grdEmployeeInformation, varItemIndex, pconst_grdEmployeeInformation_EmployeeCode, false);
+                    }
+                    else
+                    {
+                        BL_Common.Grid_Common_Function.Set_Focus_New(false, ajxmngr, grdEmployeeInformation, varItemIndex, pconst_grdEmployeeInformation_Employee, false);
+                    }
+
+                }
+            }
+            catch
+            {
+                ajxmngr.Alert((Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_DetailInformationSaveProblem]["Description"].ToString());
+            }
+        }
+
+        //Grid New Code
+        private void Update_Single_Row_In_Dataset(GridCommandEventArgs e)
+        {
+            DataSet SQL_MyDataSet_Detail_Information = new DataSet();
+            try
+            {
+                if (e.Item is GridEditableItem && e.Item.IsInEditMode)
+                {
+                    SQL_MyDataSet_Detail_Information = (DataSet)ViewState["HR_MEmployee_IncentiveTemplate_Mapping"];
+                    DataRow DataSet_Row = null;
+                    string varCompulsary_Column_UniqueName;
+
+                    if (e.Item.OwnerTableView.IsItemInserted)
+                    {
+                        DataSet_Row = SQL_MyDataSet_Detail_Information.Tables[0].NewRow();
+                    }
+                    else
+                    {
+                        DataSet_Row = SQL_MyDataSet_Detail_Information.Tables[0].Rows[e.Item.ItemIndex];
+                    }
+
+                    BL_Common.Grid_Common_Function.Check_Compulsory_column_And_Add_New_Row(e, DataSet_Row, out varCompulsary_Column_UniqueName);
+
+                    if (varCompulsary_Column_UniqueName != "")
+                    {
+                        Display_Message_For_Compulsary_Column(varCompulsary_Column_UniqueName, e.Item.ItemIndex);
+                        e.Canceled = true;
+                    }
+                    else
+                    {
+                        if (e.Canceled == false)
+                        {
+                            if (e.Item.OwnerTableView.IsItemInserted)
+                            {
+                                DataSet_Row[pconst_grdEmployeeInformation_Delete] = false;
+                                DataSet_Row[pconst_grdEmployeeInformation_IncentiveTemplateMappingID] = 0;
+                                SQL_MyDataSet_Detail_Information.Tables[0].Rows.Add(DataSet_Row);
+                                ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] = SQL_MyDataSet_Detail_Information;
+                            }
+                            else
+                            {
+                                DataSet_Row[pconst_grdEmployeeInformation_Edit] = true;
+                                ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] = SQL_MyDataSet_Detail_Information;
+                            }
+
+                            ScriptManager.RegisterStartupScript(Page, Page.GetType(), "Add New", "AddNewItem( " + e.Item.ItemIndex + ", " + grdEmployeeInformation.Items.Count + " );", true);
+                        }
+                    }
+                }
+                else
+                {
+                    SQL_MyDataSet_Detail_Information = (DataSet)ViewState["HR_MEmployee_IncentiveTemplate_Mapping"];
+                    SQL_MyDataSet_Detail_Information.Tables[0].Rows[e.Item.ItemIndex][pconst_grdEmployeeInformation_Delete] = !Convert.ToBoolean((SQL_MyDataSet_Detail_Information.Tables[0].Rows[e.Item.ItemIndex][pconst_grdEmployeeInformation_Delete].ToString() == "") ? false : Convert.ToBoolean(SQL_MyDataSet_Detail_Information.Tables[0].Rows[e.Item.ItemIndex][pconst_grdEmployeeInformation_Delete].ToString()));
+                    ViewState["HR_MEmployee_IncentiveTemplate_Mapping"] = SQL_MyDataSet_Detail_Information;
+                }
+            }
+            catch (Exception rx)
+            {
+                ajxmngr.Alert(rx.Message);
+                //ajxmngr.Alert((Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages].Rows[(byte)BL_Common.Error_Message.Enum_Common_ErrorMessage.Common_Err_Msg_DetailInformationSaveProblem]["Description"].ToString());
+            }
+            finally
+            {
+                SQL_MyDataSet_Detail_Information = null;
+            }
+        }
+
+        private void Set_Employee_Row(GridEditableItem varGridEditableItem)
+        {
+            BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+            objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+
+            if (Convert.ToInt32((varGridEditableItem[pconst_grdEmployeeInformation_EmployeeID].Controls[0] as RadNumericTextBox).Text == "" ? BL_Common.Common.Const_Zero_Value_In_String_DataType : (varGridEditableItem[pconst_grdEmployeeInformation_EmployeeID].Controls[0] as RadNumericTextBox).Text) != 0)
+            {
+                DataSet SQL_MyDataSet_For_Employee = new DataSet();
+                objWS_HR = new WS_MetaCube.WS_HR();
+
+                SQL_MyDataSet_For_Employee = objWS_HR.HR_MEmployee_IncentiveTemplate_Mapping_Search_Detail_Information(
+                    Convert.ToInt32((varGridEditableItem[pconst_grdEmployeeInformation_EmployeeID].Controls[0] as RadNumericTextBox).Text), objLogin_Information.LoginUserID, objLogin_Information.LoginCompanyID, objLogin_Information.LoginOrganizationUnitID);
+
+                if (SQL_MyDataSet_For_Employee.Tables[0].Rows.Count == 1)
+                {
+                    (varGridEditableItem[pconst_grdEmployeeInformation_Createdby].Controls[0] as TextBox).Text = SQL_MyDataSet_For_Employee.Tables[0].Rows[0][pconst_grdEmployeeInformation_Createdby].ToString();
+                    (varGridEditableItem[pconst_grdEmployeeInformation_CreationDate].Controls[0] as TextBox).Text = (SQL_MyDataSet_For_Employee.Tables[0].Rows[0][pconst_grdEmployeeInformation_CreationDate]).ToString() == "" ? Convert.ToString(objLogin_Information.NullDate) : (SQL_MyDataSet_For_Employee.Tables[0].Rows[0][pconst_grdEmployeeInformation_CreationDate]).ToString();
+                    (varGridEditableItem[pconst_grdEmployeeInformation_Modificationby].Controls[0] as TextBox).Text = SQL_MyDataSet_For_Employee.Tables[0].Rows[0][pconst_grdEmployeeInformation_Modificationby].ToString();
+                    (varGridEditableItem[pconst_grdEmployeeInformation_ModificationDate].Controls[0] as TextBox).Text = (SQL_MyDataSet_For_Employee.Tables[0].Rows[0][pconst_grdEmployeeInformation_ModificationDate]).ToString() == "" ? Convert.ToString(objLogin_Information.NullDate) : (SQL_MyDataSet_For_Employee.Tables[0].Rows[0][pconst_grdEmployeeInformation_ModificationDate]).ToString();
+                }
+                else
+                {
+                }
+            }
+        }
+
+        protected void txtEmployeeCode_TextChanged(object sender, EventArgs e)
+        {
+            GridEditableItem varGridEditableItem = (sender as TextBox).NamingContainer as GridEditableItem;
+            DataRow My_DataRow = null; DataSet My_DataSet = new DataSet();
+
+            BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+            objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+
+            Search.Quick_Search1(Session, (Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages], ajxmngr, (short)BL_Common.Common.Enum_SoftwareComponent.Production_Planning,
+                (short)BL_Common.Common.Enum_SoftwareSubComponent.PP_MEmployee, (sender as TextBox).Text.ToString(), false,
+                Convert.ToBoolean(ViewState["SearchComponentButtonClicked"]), HttpUtility.UrlEncode(pconst_grdEmployeeInformation_EmployeeCode.ToString()), out My_DataRow);
+
+            (varGridEditableItem[pconst_grdEmployeeInformation_EmployeeID].Controls[0] as RadNumericTextBox).Text = My_DataRow["ID"].ToString();
+            (varGridEditableItem[pconst_grdEmployeeInformation_EmployeeCode].Controls[0] as TextBox).Text = My_DataRow["Code"].ToString();
+            (varGridEditableItem[pconst_grdEmployeeInformation_Employee].Controls[0] as TextBox).Text = My_DataRow["Description"].ToString();
+
+            Set_Employee_Row(varGridEditableItem);
+
+            hdfSearchComponent.Value = "";
+            ViewState["SearchComponentButtonClicked"] = false;
+            if ((varGridEditableItem[pconst_grdEmployeeInformation_EmployeeID].Controls[0] as RadNumericTextBox).Text != "")
+            {
+                BL_Common.Grid_Common_Function.ShowColumnValueInHeader(Session, grdEmployeeInformation, (varGridEditableItem[grdEmployeeInformation.Columns[pconst_grdEmployeeInformation_ColIndex_EmployeeCode].UniqueName].Controls[0] as TextBox).Text, (varGridEditableItem[grdEmployeeInformation.Columns[pconst_grdEmployeeInformation_ColIndex_Employee].UniqueName].Controls[0] as TextBox).Text);
+            }
+            else
+            {
+                if (objLogin_Information.MultiLanguageSupported == true)
+                {
+                    BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, (varGridEditableItem[pconst_grdEmployeeInformation_EmployeeCode].Controls[0] as TextBox));
+                }
+                else
+                {
+                    BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, (varGridEditableItem[pconst_grdEmployeeInformation_Employee].Controls[0] as TextBox));
+                }
+            }
+        }
+
+        protected void btnrdwinClose_Click(object sender, EventArgs e)
+        {
+            ArrayList varControlArrayList = new ArrayList();
+            string[] varSearchComponent = hdfSoftwareSubComponentID.Value.Split(new Char[] { ',' });
+            string[] varSearchComponent_Grid = hdfSearchComponent.Value.Split(new Char[] { ',' });
+
+
+            BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+            objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+
+            switch (Convert.ToByte(varSearchComponent[0] == "" ? BL_Common.Common.Const_Zero_Value_In_String_DataType : varSearchComponent[0]))
+            {
+                case (byte)BL_Common.Common.Enum_CallingServerSideCodeFromClientSide.GlobalKeyPress:
+                    {
+                        BL_Common.Form_Common_Method.Open_Global_Page(Session, ajxmngr, (Session[BL_Common.Common.Const_Application_Initial_Information] as DataSet).Tables[BL_Common.Common.Const_DataSet_Table_CommonErrorMessages], Convert.ToInt16(varSearchComponent[1]));
+                        hdfSoftwareSubComponentID.Value = "";
+                    }
+                    break;
+                case (byte)BL_Common.Common.Enum_CallingServerSideCodeFromClientSide.ForExit:
+                    {
+                        BL_Common.Form_Common_Method.Remove_Page_Level_Sesstion(Session, (short)BL_Common.Common.Enum_SoftwareSubComponent.HR_MEmployee_IncentiveTemplate_Mapping);
+                        hdfSoftwareSubComponentID.Value = "";
+                        return;
+                    }
+                case (byte)BL_Common.Common.Enum_CallingServerSideCodeFromClientSide.FromSarchComponent:
+                    {
+                        if (varSearchComponent_Grid.Length == 1)
+                        {
+                            BL_Common.Form_Common_Method.AjaxRequest_Setting(ajxmngr, varSearchComponent[2].ToString(), false);
+                        }
+                        else
+                        {
+                            BL_Common.Form_Common_Method.AjaxRequest_Setting(ajxmngr, varSearchComponent_Grid[2].ToString(), false);
+                        }
+
+                        if (Session[BL_Common.Common.Const_Search_Component_Session] != null)
+                        {
+
+                            if (varSearchComponent.Length > 1)
+                            {
+                                switch (Convert.ToInt16(varSearchComponent[1]))
+                                {
+                                    case (short)BL_Common.Common.Enum_SoftwareSubComponent.PP_MEmployee_QuickSearch:
+                                    case (short)BL_Common.Common.Enum_SoftwareSubComponent.PP_MEmployee:
+                                        {
+                                            if (varSearchComponent[2].ToString() == txtEmployeeCode.ID.ToString())
+                                            {
+                                                varControlArrayList.Add(hdfEmployeeID);
+                                                varControlArrayList.Add(txtEmployeeCode);
+                                                varControlArrayList.Add(txtEmployee);
+                                                //BL_Common.Search_Component.Set_Selected_Value_On_Page_Control(Convert.ToInt16(varSearchComponent[1]), varControlArrayList, (Session[BL_Common.Common.Const_Search_Component_Session] as DataSet).Tables[0], BL_Common.Search_Component.Enum_Result_Pattern.Result_Pattern_1, varSearchComponent.Length);
+                                                BL_Common.Search_Component.Set_Selected_Value_On_Page_Control(Convert.ToInt16(varSearchComponent[1]), varControlArrayList, (Session[BL_Common.Common.Const_Search_Component_Session] as DataSet).Tables[0], BL_Common.Search_Component.Enum_Result_Pattern.Result_Pattern_5, varSearchComponent.Length);
+                                                if (hdfEmployeeID.Value != "")
+                                                {
+                                                    Set_Grid_Value_From_DataSet(false, false);
+                                                    //BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, txtCompanycode);
+                                                }
+                                                else
+                                                {
+                                                    BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, txtEmployeeCode);
+                                                }
+
+                                            }
+                                            if (hdfSearchComponent.Value != "")
+                                            {
+                                                if (varSearchComponent_Grid[2] == grdEmployeeInformation.ID)
+                                                {
+                                                    GridItemEventArgs e1 = (GridItemEventArgs)Session["EmployeeInformation"];
+                                                    if (varSearchComponent[2].ToString() == pconst_grdEmployeeInformation_EmployeeCode)
+                                                    {
+                                                        varControlArrayList.Add((e1.Item as GridEditableItem)[pconst_grdEmployeeInformation_EmployeeID].Controls[0] as RadNumericTextBox);
+                                                        varControlArrayList.Add((e1.Item as GridEditableItem)[pconst_grdEmployeeInformation_EmployeeCode].Controls[0] as TextBox);
+                                                        varControlArrayList.Add((e1.Item as GridEditableItem)[pconst_grdEmployeeInformation_Employee].Controls[0] as TextBox);
+
+                                                        BL_Common.Search_Component.Set_Selected_Value_On_Page_Control(Convert.ToInt16(varSearchComponent[1]), varControlArrayList, (Session[BL_Common.Common.Const_Search_Component_Session] as DataSet).Tables[0], BL_Common.Search_Component.Enum_Result_Pattern.Result_Pattern_1, varSearchComponent.Length);
+                                                        Session["EmployeeInformation"] = null;
+                                                        hdfSearchComponent.Value = "";
+
+                                                        Set_Employee_Row((e1.Item as GridEditableItem));
+
+                                                        if (((e1.Item as GridEditableItem)[pconst_grdEmployeeInformation_EmployeeID].Controls[0] as RadNumericTextBox).Text != "")
+                                                        {
+                                                            BL_Common.Grid_Common_Function.ShowColumnValueInHeader(Session, grdEmployeeInformation, ((e1.Item as GridEditableItem)[grdEmployeeInformation.Columns[pconst_grdEmployeeInformation_ColIndex_EmployeeCode].UniqueName].Controls[0] as TextBox).Text, ((e1.Item as GridEditableItem)[grdEmployeeInformation.Columns[pconst_grdEmployeeInformation_ColIndex_Employee].UniqueName].Controls[0] as TextBox).Text);
+                                                        }
+                                                        else
+                                                        {
+                                                            if (objLogin_Information.MultiLanguageSupported == true)
+                                                            {
+                                                                BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, ((e1.Item as GridEditableItem)[pconst_grdEmployeeInformation_EmployeeCode].Controls[0] as TextBox));
+                                                            }
+                                                            else
+                                                            {
+                                                                BL_Common.Form_Common_Method.Set_Focus_Control(ajxmngr, ((e1.Item as GridEditableItem)[pconst_grdEmployeeInformation_Employee].Controls[0] as TextBox));
+                                                            }
+                                                        }
+                                                    }
+                                                    Session["EmployeeInformation"] = null;
+                                                }
+
+                                            }
+                                        }
+                                        break;
+                                }
+
+                            }
+                            Session[BL_Common.Common.Const_Search_Component_Session] = null;
+                            hdfSoftwareSubComponentID.Value = "";
+                        }
+                    }
+                    break;
+            }
+        }
+
+        protected void btnSearchComponent_Click(object sender, EventArgs e)
+        {
+            BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+            objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+
+            if (hdfSearchComponent.Value != "")
+            {
+                string[] varGridSearchComponent = hdfSearchComponent.Value.Split(new Char[] { ',' });
+
+                if (Convert.ToInt16(varGridSearchComponent[1] == "" ? BL_Common.Common.Const_Zero_Value_In_String_DataType : varGridSearchComponent[1]) == Convert.ToInt16(BL_Common.Common.Enum_SoftwareSubComponent.PP_MEmployee))
+                {
+                    ViewState["SearchComponentButtonClicked"] = true;
+                    GridItemEventArgs e1 = (GridItemEventArgs)Session["EmployeeInformation"];
+                    if (objLogin_Information.MultiLanguageSupported == true)
+                    {
+                        txtEmployeeCode_TextChanged(((e1.Item as GridEditableItem)[pconst_grdEmployeeInformation_EmployeeCode].Controls[0] as TextBox), e);
+                    }
+                    else
+                    {
+                        txtEmployeeCode_TextChanged(((e1.Item as GridEditableItem)[pconst_grdEmployeeInformation_Employee].Controls[0] as TextBox), e);
+                    }
+                }
+            }
+        }
+
+        //<< Ajaxmanager Related and set onajaxrequest event in design of ajax manager
+        protected void ajxmngr_AjaxRequest(object sender, AjaxRequestEventArgs e)
+        {
+            BL_Common.Form_Common_Method.AjaxRequest_Setting(ajxmngr, e.Argument.ToString(), true);
+        }
+
+        protected void dsIncentiveTypeID_Init(object sender, EventArgs e)
+        {
+            BL_Common.Grid_Common_Function.Combo_Fill_For_Grid(Session, dsIncentiveTypeID, BL_Common.Common.Enum_SoftwareComponent.Auto_Tables, BL_Common.Common.Enum_SoftwareSubComponent.Auto_HR_IncentiveType);
+        }
+
+        protected void dsIncentiveID_Init(object sender, EventArgs e)
+        {
+            BL_Common.Grid_Common_Function.Combo_Fill_For_Grid(Session, dsIncentiveID, BL_Common.Common.Enum_SoftwareComponent.Auto_Tables, BL_Common.Common.Enum_SoftwareSubComponent.HR_MIncentive_Template, 0);
+        }
+
+        protected void Check_IncentiveType(object sender, EventArgs e)
+        {
+            GridEditableItem varGridEditableItem = (sender as RadComboBox).NamingContainer as GridEditableItem;
+            RadComboBox cmbIncentiveType = varGridEditableItem["IncentiveTypeID"].Controls[0] as RadComboBox;
+            RadComboBox cmbIncentiveID = varGridEditableItem["ParentIncentiveTemplateID"].Controls[0] as RadComboBox;
+            BL_Common.Login_Information objLogin_Information = new BL_Common.Login_Information();
+            objLogin_Information = (Session[BL_Common.Common.Const_Login_Information_Session] as BL_Common.Login_Information);
+
+            if (cmbIncentiveType.SelectedValue != "" && cmbIncentiveType.SelectedValue != "0")
+            {
+                //BL_Common.Grid_Common_Function.Combo_Fill_For_Grid(Session, dsIncentiveID, BL_Common.Common.Enum_SoftwareComponent.Auto_Tables, BL_Common.Common.Enum_SoftwareSubComponent.HR_MIncentiveTemplate, Convert.ToInt32(cmbIncentiveType.SelectedValue));
+                BL_Common.Form_Common_Method.Combo_Fill(Session, cmbIncentiveID, BL_Common.Common.Enum_SoftwareComponent.Auto_Tables, BL_Common.Common.Enum_SoftwareSubComponent.HR_MIncentive_Template, BL_Common.Common.Enum_ComboListType.Clt_Boundid, Convert.ToInt32(cmbIncentiveType.SelectedValue));
+            }
+        }
+        //>>        
+    }
+}

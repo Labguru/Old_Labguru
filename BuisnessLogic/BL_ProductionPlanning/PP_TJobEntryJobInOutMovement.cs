@@ -1,0 +1,64 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Data;
+using System.Data.SqlClient;
+
+namespace BL_ProductionPlanning
+{
+    public class PP_TJobEntryJobInOutMovement
+    {
+
+
+        SqlDataAdapter SQL_MyDataAdapter;
+
+
+
+        public DataSet Search_Detail_Information
+          ( byte varOrganizationLanguageID,
+            byte varLoginLanguageid,
+            int varJobEntryID,
+            int varJobEntryReferenceID)
+        {
+            DataSet returnDataSet = new DataSet();
+
+            try
+            {
+                SQL_MyDataAdapter = new SqlDataAdapter();
+                SQL_MyDataAdapter.SelectCommand = new SqlCommand();
+                SQL_MyDataAdapter.SelectCommand.CommandText = "usp_select_PP_TJobIn_OUT_Movement";
+                SQL_MyDataAdapter.SelectCommand.CommandTimeout = BL_Common.Common.Const_SQLCommand_CommandTimeout;
+                SQL_MyDataAdapter.SelectCommand.CommandType = CommandType.StoredProcedure;
+                SQL_MyDataAdapter.SelectCommand.Connection = new SqlConnection(BL_Common.Login_Information.varConnectionString);
+
+                if (SQL_MyDataAdapter.SelectCommand.Connection.State == ConnectionState.Closed)
+                {
+                    SQL_MyDataAdapter.SelectCommand.Connection.Open();
+                }
+
+                SQL_MyDataAdapter.SelectCommand.Parameters.AddWithValue("@OrganizationLanguageID", varOrganizationLanguageID);
+                SQL_MyDataAdapter.SelectCommand.Parameters.AddWithValue("@LoginLanguageid", varLoginLanguageid);
+                SQL_MyDataAdapter.SelectCommand.Parameters.AddWithValue("@JobEntryID", varJobEntryID);
+                SQL_MyDataAdapter.SelectCommand.Parameters.AddWithValue("@JobEntryReferenceID", varJobEntryReferenceID);
+
+                SQL_MyDataAdapter.Fill(returnDataSet);
+            }
+            catch (Exception ex)
+            {
+                returnDataSet = null;
+                throw ex;
+            }
+            finally
+            {
+                if (SQL_MyDataAdapter.SelectCommand.Connection.State == ConnectionState.Open)
+                {
+                    SQL_MyDataAdapter.SelectCommand.Connection.Dispose();
+                }
+            }
+            return returnDataSet;
+        }
+
+
+    }
+}

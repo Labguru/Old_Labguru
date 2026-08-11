@@ -1,0 +1,4 @@
+Select	BankReconciliationDetailID	ReferenceID	BankReconciliationID	RefDocSoftwareSubComponentID	RefDocID	RefDocReferenceID	RefDocDate	RefDocNo	Description	InstrumentNo	InstrumentDate	DebitAmount	CreditAmount	BankDate	Remark	Remark1	ReferenceEntryNumber	RefDocSoftwareSubComponent	Createdby	CreationDate	ModifyBy	ModificationDate	Reconcilled	ReceiptRoute	Bank
+False	0	0	0	12198	28	423	31-08-2017 00:00:00	SPBMR28	A.S.Industries	25	25-08-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	31	423	31-08-2017 00:00:00	SPBMR31	Suprimo dental clinic2	25	25-08-2017 00:00:00	0.00	1622.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	33	423	31-08-2017 00:00:00	SPBMR33		25	25-08-2017 00:00:00	0.00	50.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930

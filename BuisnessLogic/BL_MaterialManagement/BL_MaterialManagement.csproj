@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{7FBF9035-60A3-4F11-9DFB-5A72871DAF90}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BL_MaterialManagement</RootNamespace>
+    <AssemblyName>BL_MaterialManagement</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="MM_MDivision.cs" />
+    <Compile Include="MM_MItemSubCategory.cs" />
+    <Compile Include="MM_MPurchaseTypeGroup.cs" />
+    <Compile Include="MM_TAssets.cs" />
+    <Compile Include="MM_TDirectSaleInvoice.cs" />
+    <Compile Include="MM_TGenerateItemKit.cs" />
+    <Compile Include="MM_TGoodsReceipt_TCD.cs" />
+    <Compile Include="MM_CommonValidations.cs" />
+    <Compile Include="MM_TConsumption.cs" />
+    <Compile Include="LO_TPhysicalInventoryCount.cs" />
+    <Compile Include="LO_TPhysicalInventoryPlan.cs" />
+    <Compile Include="LO_TStockTransferReceipt.cs" />
+    <Compile Include="MM_MItemType.cs" />
+    <Compile Include="MM_MItemType_NumberingSystem.cs" />
+    <Compile Include="MM_MItem_Configuration.cs" />
+    <Compile Include="MM_MItem_InquireStock.cs" />
+    <Compile Include="MM_MItem_ReorderConfiguration.cs" />
+    <Compile Include="MM_MPurchaseCategory.cs" />
+    <Compile Include="MM_MSupplierCategory.cs" />
+    <Compile Include="MM_TItemConsumptionReturn.cs" />
+    <Compile Include="MM_TItemKitReturn.cs" />
+    <Compile Include="MM_TItemLossInTransit.cs" />
+    <Compile Include="MM_TMiscellaneousOutward.cs" />
+    <Compile Include="MM_TPackSlip.cs" />
+    <Compile Include="MM_TProcessMapping.cs" />
+    <Compile Include="MM_TProduceItem.cs" />
+    <Compile Include="MM_TPurchaseReturn.cs" />
+    <Compile Include="MM_TSchedulingAgreement.cs" />
+    <Compile Include="MaterialManagement.cs" />
+    <Compile Include="MM_MAssignPurchasingOrganizationToCompany.cs" />
+    <Compile Include="MM_MAssignPurchasingOrganizationToOrganizationUnit.cs" />
+    <Compile Include="MM_MAssignWarehouseToCompany.cs" />
+    <Compile Include="MM_MDefaultStorage.cs" />
+    <Compile Include="MM_MItem.cs" />
+    <Compile Include="MM_MItemCategory.cs" />
+    <Compile Include="MM_MItemGroup.cs" />
+    <Compile Include="MM_MItem_CompanyConfiguration.cs" />
+    <Compile Include="MM_MItem_Inherit.cs" />
+    <Compile Include="MM_MItem_OrganizationLevel.cs" />
+    <Compile Include="MM_MItem_OUConfiguration.cs" />
+    <Compile Include="MM_MItem_Purchase_Info.cs" />
+    <Compile Include="MM_MItem_SalesGeneralOrganizationUnit.cs" />
+    <Compile Include="MM_MItem_SalesInformation.cs" />
+    <Compile Include="MM_MNote.cs" />
+    <Compile Include="MM_MPointScoring.cs" />
+    <Compile Include="MM_MProcedure.cs" />
+    <Compile Include="MM_MPurchasingGroup.cs" />
+    <Compile Include="MM_MPurchasingOrganization.cs" />
+    <Compile Include="MM_MPurchasingValueKeys.cs" />
+    <Compile Include="MM_MSubcontractBOM.cs" />
+    <Compile Include="MM_MSupplier.cs" />
+    <Compile Include="MM_MSupplierEvaluationWeighting.cs" />
+    <Compile Include="MM_MSupplierItemInformation.cs" />
+    <Compile Include="MM_MSupplier_AccountingInformation.cs" />
+    <Compile Include="MM_MSupplier_BankDetail.cs" />
+    <Compile Include="MM_MSupplier_Branch_Info.cs" />
+    <Compile Include="MM_MSupplier_Control_Info.cs" />
+    <Compile Include="MM_MSupplier_CorrespondenceAccounting.cs" />
+    <Compile Include="MM_MSupplier_PaymentControl.cs" />
+    <Compile Include="MM_MSupplier_PortalInformation.cs" />
+    <Compile Include="MM_MSupplier_Purchasing_Info.cs" />
+    <Compile Include="MM_MUOM.cs" />
+    <Compile Include="MM_MUOMGroup.cs" />
+    <Compile Include="MM_TContract.cs" />
+    <Compile Include="MM_TGateEntry.cs" />
+    <Compile Include="MM_TGateExit.cs" />
+    <Compile Include="MM_TGoodsReceipt.cs" />
+    <Compile Include="MM_TItem_Locking.cs" />
+    <Compile Include="MM_TItemRequest.cs" />
+    <Compile Include="MM_TMaterialRequestProcess.cs" />
+    <Compile Include="MM_TOpeningBalanceDocument.cs" />
+    <Compile Include="MM_TOpeningStock.cs" />
+    <Compile Include="MM_TPurchaseOrder.cs" />
+    <Compile Include="MM_TPurchaseQuotation.cs" />
+    <Compile Include="MM_TReleaseSlip.cs" />
+    <Compile Include="MM_TRequest.cs" />
+    <Compile Include="MM_TRequestForQuotation.cs" />
+    <Compile Include="MM_TStockAdjustment.cs" />
+    <Compile Include="MM_TStockIssue.cs" />
+    <Compile Include="MM_TStockReturn.cs" />
+    <Compile Include="MM_TStockStatusConversion.cs" />
+    <Compile Include="MM_TDirectStockTransfer.cs" />
+    <Compile Include="MM_MStorageLocation.cs" />
+    <Compile Include="MM_TStockTransferNote.cs" />
+    <Compile Include="MM_TStockTransferOrder.cs" />
+    <Compile Include="MM_TSubContractOrder.cs" />
+    <Compile Include="MM_TTransferRequest.cs" />
+    <Compile Include="MM_TVisitorpass.cs" />
+    <Compile Include="MM_TLotCombineSplit.cs" />
+    <Compile Include="MM_TDirectPurchase.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="MM_MSupplierGroup.cs" />
+    <Compile Include="MM_TDirectSale.cs" />
+    <Compile Include="SD_MPriceList.cs" />
+    <Compile Include="WM_TStockIssue.cs" />
+    <Compile Include="WM_TStockReceipt.cs" />
+    <Compile Include="WM_TStockReturn.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BL_Common\BL_Common.csproj">
+      <Project>{079f8665-cc61-4289-a628-3450b2228658}</Project>
+      <Name>BL_Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BL_General\BL_General.csproj">
+      <Project>{e29f3850-e363-4af3-bc01-ebba8f545d3a}</Project>
+      <Name>BL_General</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,23 @@
+﻿.btn_Blue {
+    display: inline-block;
+    padding: 6px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    outline: none;
+    color: #fff;
+    background-color: #13a2dc;
+    border: none;
+    border-radius: 8px;
+}
+
+    .btn_Blue:hover {
+        background-color: #13a2dc;
+    }
+
+    .btn_Blue:active {
+        background-color: #3e8e41;
+        transform: translateY(4px);
+    }
+     

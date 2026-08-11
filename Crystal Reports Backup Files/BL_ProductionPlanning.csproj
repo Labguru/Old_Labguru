@@ -1,0 +1,259 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{DA1A9B1E-9AF3-45B4-BB5C-E66930651965}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BL_ProductionPlanning</RootNamespace>
+    <AssemblyName>BL_ProductionPlanning</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BarcodeLib.Barcode.ASP.NET">
+      <HintPath>..\..\..\..\Software Lincence\Barcode\BarcodeLib_ASP.NETBarcode_Production\BarcodeLib_ASP.NETBarcode_Production\BarcodeLib.Barcode.ASP.NET.dll</HintPath>
+    </Reference>
+    <Reference Include="BasicFrame.WebControls.BasicDatePicker">
+      <HintPath>..\..\WebSite\bin\BasicFrame.WebControls.BasicDatePicker.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Design">
+      <HintPath>..\BL_Common\bin\Release\CrystalDecisions.CrystalReports.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine">
+      <HintPath>..\BL_Common\bin\Release\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource">
+      <HintPath>..\BL_Common\bin\Release\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared">
+      <HintPath>..\BL_Common\bin\Release\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Web">
+      <HintPath>..\BL_Common\bin\Release\CrystalDecisions.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="RestSharp">
+      <HintPath>..\..\..\..\..\Dependencies\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Telerik.Web.UI">
+      <HintPath>..\..\WebSite\bin\Telerik.Web.UI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Chat_MTag.cs" />
+    <Compile Include="pg_pp_MProduct_PricelstCategroy_Mapping.cs" />
+    <Compile Include="PP_MCustomer_Coupon.cs" />
+    <Compile Include="PP_MDeliveryZone.cs" />
+    <Compile Include="PP_MEmployeeGroup.cs" />
+    <Compile Include="PP_MEvents.cs" />
+    <Compile Include="PP_ArticulatorIR.cs" />
+    <Compile Include="PP_CustomerAnalysis_New_Attempts.cs" />
+    <Compile Include="PP_CustomerFeedback_Portal.cs" />
+    <Compile Include="PP_LabguruRequirements.cs" />
+    <Compile Include="PP_MCity.cs" />
+    <Compile Include="PP_MCustomer_AddAdditionalInformation.cs" />
+    <Compile Include="PP_MCustomer_AllowWeight_AWMapping.cs" />
+    <Compile Include="PP_MCustomer_CreditConfiguration.cs" />
+    <Compile Include="PP_MCustomer_SalesManMapping.cs" />
+    <Compile Include="PP_MCustomer_Tax.cs" />
+    <Compile Include="PP_MMaterialUsedproject.cs" />
+    <Compile Include="PP_MPriceListCategory.cs" />
+    <Compile Include="PP_MProcessTargetUnits.cs" />
+    <Compile Include="PP_MProductBrand.cs" />
+    <Compile Include="PP_MProductType.cs" />
+    <Compile Include="PP_MSalesZone.cs" />
+    <Compile Include="PP_MSaleType.cs" />
+    <Compile Include="PP_MSaleTypeGroup.cs" />
+    <Compile Include="PP_MStation.cs" />
+    <Compile Include="PP_MTax.cs" />
+    <Compile Include="PP_MThirdPartyLab.cs" />
+    <Compile Include="PP_PriceList_AddAdditionalInformation.cs" />
+    <Compile Include="PP_Product_Details.cs" />
+    <Compile Include="PP_Product_ItemMapping.cs" />
+    <Compile Include="PP_TApplyCoupons.cs" />
+    <Compile Include="PP_TCaseEntry_Completed.cs" />
+    <Compile Include="PP_TCheckSMSEmailStatus.cs" />
+    <Compile Include="PP_TCourierRegister.cs" />
+    <Compile Include="PP_Common_Reports.cs" />
+    <Compile Include="PP_MShipmentRateSheet.cs" />
+    <Compile Include="PP_TCreditCases.cs" />
+    <Compile Include="HR_MLocation.cs" />
+    <Compile Include="HR_MShift.cs" />
+    <Compile Include="PP_MCreditProfile.cs" />
+    <Compile Include="PP_MCustomerContactProfile.cs" />
+    <Compile Include="PP_MEmployee_Attendance.cs" />
+    <Compile Include="PP_MProspect.cs" />
+    <Compile Include="PP_MProspect_Branch_Info.cs" />
+    <Compile Include="PP_MSendMessage.cs" />
+    <Compile Include="PP_TDataArchive.cs" />
+    <Compile Include="PP_TerritoryCity_Mapping.cs" />
+    <Compile Include="PP_TGenerateBarcodeForImpression.cs" />
+    <Compile Include="PP_TCreateInvoice.cs" />
+    <Compile Include="PP_MCustomerPortal_Branch.cs" />
+    <Compile Include="PP_MCustomerStatementNote.cs" />
+    <Compile Include="PP_MCustomer_AccountInformation.cs" />
+    <Compile Include="PP_MDownload.cs" />
+    <Compile Include="PP_MSupplier_AccountInformation.cs" />
+    <Compile Include="PP_MSupplier_PortalInformation.cs" />
+    <Compile Include="PP_MChangePassword.cs" />
+    <Compile Include="PP_MCustomerRequestType.cs" />
+    <Compile Include="PP_MCustomer_ParentBranchMapping.cs" />
+    <Compile Include="PP_MDownloadInformation.cs" />
+    <Compile Include="PP_TBulkDelivery.cs" />
+    <Compile Include="PP_TBulkInvoice.cs" />
+    <Compile Include="PP_TCustomerInvoice_ClientService.cs" />
+    <Compile Include="PP_TInternalRedo.cs" />
+    <Compile Include="PP_TJobDispatch.cs" />
+    <Compile Include="PP_TJobEntryJobInOutMovement.cs" />
+    <Compile Include="PP_TJobEntry_Preference.cs" />
+    <Compile Include="PP_TJobIssueForProcessing.cs" />
+    <Compile Include="PP_TOpeningBalanceDocument.cs" />
+    <Compile Include="PP_TPickUp.cs" />
+    <Compile Include="PP_TProductRate.cs" />
+    <Compile Include="PP_TQuality_Assurance.cs" />
+    <Compile Include="PP_TReceiveFinishedJob.cs" />
+    <Compile Include="PP_TReceivingRowJob.cs" />
+    <Compile Include="PP_Common_ImageDetail.cs" />
+    <Compile Include="PP_MCustomer_JobPreference.cs" />
+    <Compile Include="PP_MSupplier_Branch_Info.cs" />
+    <Compile Include="PP_MCourier.cs" />
+    <Compile Include="PP_MEmployee_FAMI_SPDate.cs" />
+    <Compile Include="PP_MEmployee_ID_Lang.cs" />
+    <Compile Include="PP_MEmployee_Qual_Exp_Training.cs" />
+    <Compile Include="PP_MJobDelivery.cs" />
+    <Compile Include="PP_MScanDocumentSetting.cs" />
+    <Compile Include="PP_MSearchScanDocumentDetail.cs" />
+    <Compile Include="PP_MSupplier.cs" />
+    <Compile Include="PP_MFeedback.cs" />
+    <Compile Include="PP_MUploadScanDocument.cs" />
+    <Compile Include="PP_TComments.cs" />
+    <Compile Include="PP_TCustomerReferenceMapping.cs" />
+    <Compile Include="PP_TJobInquiry.cs" />
+    <Compile Include="PP_TMaterial_OpeningInformation.cs" />
+    <Compile Include="PP_TJobReceivedForProcessing.cs" />
+    <Compile Include="PP_TScanRx.cs" />
+    <Compile Include="PP_TStageConfiguration.cs" />
+    <Compile Include="PP_TSupplierWarrantyInformation.cs" />
+    <Compile Include="PP_TSupply.cs" />
+    <Compile Include="PP_TWarrantyCard_Configuration.cs" />
+    <Compile Include="ProductionPlanning_Reports.cs" />
+    <Compile Include="PP_MCustomerArea.cs" />
+    <Compile Include="PP_MCustomerCredit.cs" />
+    <Compile Include="PP_MCustomerTerritory.cs" />
+    <Compile Include="PP_MQualityCode.cs" />
+    <Compile Include="PP_TAlloyRate.cs" />
+    <Compile Include="PP_TJobEntry.cs" />
+    <Compile Include="PP_TJobProcess.cs" />
+    <Compile Include="PP_MAlloy.cs" />
+    <Compile Include="PP_MCustomer.cs" />
+    <Compile Include="PP_MCustomerGroup.cs" />
+    <Compile Include="PP_MDayWiseColorCoding.cs" />
+    <Compile Include="PP_MDepartment.cs" />
+    <Compile Include="PP_MEmployee.cs" />
+    <Compile Include="PP_MGroupTCD.cs" />
+    <Compile Include="PP_MJobDesign.cs" />
+    <Compile Include="PP_MJobStage.cs" />
+    <Compile Include="PP_MMaterial.cs" />
+    <Compile Include="PP_MPayTerm.cs" />
+    <Compile Include="PP_MPriceList.cs" />
+    <Compile Include="PP_MProcess.cs" />
+    <Compile Include="PP_MProcessPlan.cs" />
+    <Compile Include="PP_MProduct.cs" />
+    <Compile Include="PP_MProductCategory.cs" />
+    <Compile Include="PP_MProductGroup.cs" />
+    <Compile Include="PP_MPurchaseType.cs" />
+    <Compile Include="PP_TSetNumberingSystem.cs" />
+    <Compile Include="PP_MReason.cs" />
+    <Compile Include="PP_MShade.cs" />
+    <Compile Include="PP_MShadeGuide.cs" />
+    <Compile Include="PP_MSystemConfiguration_OU.cs" />
+    <Compile Include="PP_MTeethNumberingSystem.cs" />
+    <Compile Include="PP_TJobIn.cs" />
+    <Compile Include="PP_TJobOut.cs" />
+    <Compile Include="PP_TMiscellaneousPurchase.cs" />
+    <Compile Include="ProductionPlanning.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PP_TCustomerInvoice.cs" />
+    <Compile Include="PP_MCustomer_PortalInformation.cs" />
+    <Compile Include="PP_MCustomer_Branch_Info.cs" />
+    <Compile Include="PP_TJobEntryProgressdetail.cs" />
+    <Compile Include="ReportComponent.cs" />
+    <Compile Include="SMSCOMMS.cs" />
+    <Compile Include="varClspp_LabguruRequirements.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BL_Common\BL_Common.csproj">
+      <Project>{079f8665-cc61-4289-a628-3450b2228658}</Project>
+      <Name>BL_Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BL_General\BL_General.csproj">
+      <Project>{e29f3850-e363-4af3-bc01-ebba8f545d3a}</Project>
+      <Name>BL_General</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\BL_ProductionPlanning.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

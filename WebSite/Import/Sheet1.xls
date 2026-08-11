@@ -1,0 +1,123 @@
+Select	BankReconciliationDetailID	ReferenceID	BankReconciliationID	RefDocSoftwareSubComponentID	RefDocID	RefDocReferenceID	RefDocDate	RefDocNo	Description	InstrumentNo	InstrumentDate	DebitAmount	CreditAmount	BankDate	Remark	Remark1	ReferenceEntryNumber	RefDocSoftwareSubComponent	Createdby	CreationDate	ModifyBy	ModificationDate	Reconcilled	ReceiptRoute	Bank
+False	0	0	0	12198	3	423	29-07-2017 00:00:00	SPBMR3	Sanjay Panchal	25	25-07-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12018	17	423	02-08-2017 00:00:00	SAIMR-17	Aesthetic Press	25	25-08-2017 00:00:00	0.00	25.00					Supplier Advance					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12018	26	423	03-08-2017 00:00:00	SAIMR-26	Aesthetic Press	25	25-08-2017 00:00:00	0.00	555555.00					Supplier Advance					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12018	27	423	03-08-2017 00:00:00	SAIMR-27	Aesthetic Press	25	25-08-2017 00:00:00	0.00	522200.00					Supplier Advance					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12018	28	423	03-08-2017 00:00:00	SAIMR-28	Aesthetic Press	25	25-08-2017 00:00:00	0.00	25.00					Supplier Advance					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12018	29	423	03-08-2017 00:00:00	SAIMR-29	Aesthetic Press	25	25-08-2017 00:00:00	0.00	25.00					Supplier Advance					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	5	423	03-08-2017 00:00:00	SPBMR5	A.S.Industries	12345	03-08-2017 00:00:00	0.00	2000.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	6	423	04-08-2017 00:00:00	SPBMR6	Glaze Dental Depo Pvt.Ltd.	123	02-08-2017 00:00:00	0.00	200.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	3	423	16-08-2017 00:00:00	IPIMR-3	Aesthetic Press	25	12-08-2017 00:00:00	0.00	25.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	4	423	16-08-2017 00:00:00	IPIMR-4	A.S.Industries	123456	16-08-2017 00:00:00	0.00	83025.50					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	9	423	18-08-2017 00:00:00	SPBMR9		25	25-08-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	10	423	18-08-2017 00:00:00	SPBMR10		25	15-08-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	11	423	18-08-2017 00:00:00	SPBMR11		13	13-08-2017 00:00:00	0.00	240.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	12	423	18-08-2017 00:00:00	SPBMR12		12	13-08-2017 00:00:00	0.00	2500.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	13	423	18-08-2017 00:00:00	SPBMR13		13	13-08-2017 00:00:00	0.00	343.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	14	423	18-08-2017 00:00:00	SPBMR14		25	13-08-2017 00:00:00	0.00	165.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7779	423	18-08-2017 00:00:00	SP-IDLMR4771	Roshan Ghadge	15	15-08-2017 00:00:00	0.00	1550.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	15	423	19-08-2017 00:00:00	SPBMR15		25	12-08-2017 00:00:00	0.00	165.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	16	423	19-08-2017 00:00:00	SPBMR16	USD swapnil	25	13-08-2017 00:00:00	0.00	106.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	17	423	19-08-2017 00:00:00	SPBMR17		33	13-08-2017 00:00:00	0.00	274.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	18	423	19-08-2017 00:00:00	SPBMR18	Sanjay Panchal	35	13-08-2017 00:00:00	0.00	500.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	20	423	19-08-2017 00:00:00	SPBMR20	Sanjay Panchal	13	13-08-2017 00:00:00	0.00	50.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	21	423	19-08-2017 00:00:00	SPBMR21	Roshan Ghadge 007	dd	15-08-2017 00:00:00	0.00	50.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	23	423	23-08-2017 00:00:00	SPBMR23	Suprimo dental clinic1	25	13-08-2017 00:00:00	0.00	250.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	24	423	30-08-2017 00:00:00	SPBMR24		10	25-08-2017 00:00:00	0.00	100.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	25	423	30-08-2017 00:00:00	SPBMR25	A.S.Industries	25	25-08-2017 00:00:00	0.00	100.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	26	423	30-08-2017 00:00:00	SPBMR26	Suprimo dental clinic1	25	25-08-2017 00:00:00	0.00	50.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	6	423	30-08-2017 00:00:00	IPIMR-6	A.S.Industries	25	25-08-2017 00:00:00	0.00	1400.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	28	423	31-08-2017 00:00:00	SPBMR28	A.S.Industries	25	25-08-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	29	423	31-08-2017 00:00:00	SPBMR29	A.S.Industries	25	25-08-2017 00:00:00	0.00	50.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	30	423	31-08-2017 00:00:00	SPBMR30	Suprimo dental clinic1	25	25-08-2017 00:00:00	0.00	356.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	31	423	31-08-2017 00:00:00	SPBMR31	Suprimo dental clinic1	25	25-08-2017 00:00:00	0.00	1622.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	32	423	31-08-2017 00:00:00	SPBMR32		25	25-08-2017 00:00:00	0.00	50.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	33	423	31-08-2017 00:00:00	SPBMR33		25	25-08-2017 00:00:00	0.00	50.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	34	423	31-08-2017 00:00:00	SPBMR34	Suprimo dental clinic1	25	25-08-2017 00:00:00	0.00	51.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	35	423	31-08-2017 00:00:00	SPBMR35	Suprimo dental clinic1	25	25-08-2017 00:00:00	0.00	72.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	36	423	31-08-2017 00:00:00	SPBMR36		25	25-08-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7794	423	01-09-2017 00:00:00	SP-IDLMR4786	A.S.Industries	25	25-09-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	37	423	02-09-2017 00:00:00	SPBMR37	A.S.Industries	25	25-09-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	38	423	03-09-2017 00:00:00	SPBMR38	A.S.Industries	25	25-09-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	9	423	03-09-2017 00:00:00	IPIMR-9	A.S.Industries	25	25-09-2017 00:00:00	0.00	40.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	39	423	04-09-2017 00:00:00	SPBMR39		25	25-09-2017 00:00:00	0.00	1500.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	40	423	04-09-2017 00:00:00	SPBMR40	Sanjay Panchal	25	25-09-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7795	423	05-09-2017 00:00:00	SP-IDLMR4787	A.S.Industries	25	25-09-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7810	423	05-09-2017 00:00:00	SP-IDLMR4802	Roshan Ghadge	12	12-09-2017 00:00:00	0.00	2000.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7812	423	05-09-2017 00:00:00	SP-IDLMR4804	Sanjay Panchal	25	25-09-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	42	423	05-09-2017 00:00:00	SPBMR42		12	12-09-2017 00:00:00	0.00	16000.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	43	423	06-09-2017 00:00:00	SPBMR43		25	25-09-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	44	423	06-09-2017 00:00:00	SPBMR44	Aesthetic Press	25	25-09-2017 00:00:00	0.00	255.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	45	423	06-09-2017 00:00:00	SPBMR45	Aesthetic Press	25	25-09-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	46	423	06-09-2017 00:00:00	SPBMR46	Dr. Firdaus Battivala	11	12-09-2017 00:00:00	0.00	1400.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7816	423	06-09-2017 00:00:00	SP-IDLMR4808	Aesthetic Press	25	25-09-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7821	423	06-09-2017 00:00:00	SP-IDLMR4813	Aesthetic Press	25	25-09-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7822	423	06-09-2017 00:00:00	SP-IDLMR4814	LAB4	25	25-09-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7827	423	07-09-2017 00:00:00	SP-IDLMR4819	tetet	11	11-09-2017 00:00:00	0.00	500.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	41	423	10-09-2017 00:00:00	SPBMR41	Dr. Firdaus Battivala	12	12-09-2017 00:00:00	0.00	13400.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	19	423	12-09-2017 00:00:00	IPIMR-19	Aesthetic Press	1234565	25-09-2017 00:00:00	0.00	500.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	20	423	12-09-2017 00:00:00	IPIMR-20	A.S.Industries	25	03-09-2017 00:00:00	0.00	15000.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	22	423	12-09-2017 00:00:00	IPIMR-22	A.S.Industries	12	12-09-2017 00:00:00	0.00	500.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	23	423	14-09-2017 00:00:00	IPIMR-23	A.S.Industries	11	12-09-2017 00:00:00	0.00	10.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	24	423	14-09-2017 00:00:00	IPIMR-24	A.S.Industries	12	12-09-2017 00:00:00	0.00	8.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	25	423	14-09-2017 00:00:00	IPIMR-25	A.S.Industries	11	12-09-2017 00:00:00	0.00	2.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7830	423	15-09-2017 00:00:00	SP-IDLMR4822	Dr. Chhaya D. S. - Santacruz	111	11-09-2017 00:00:00	0.00	250.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7831	423	15-09-2017 00:00:00	SP-IDLMR4823	Dr. Chhaya D. S. - Santacruz	111	11-09-2017 00:00:00	0.00	300.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	26	423	16-09-2017 00:00:00	IPIMR-26	A.S.Industries	4	04-09-2017 00:00:00	0.00	10.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	27	423	21-09-2017 00:00:00	IPIMR-27	A.S.Industries	21	21-09-2017 00:00:00	0.00	1000.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12079	548	423	23-09-2017 00:00:00	CIMR-251	ICICI – Illusion Dental A/c No. 102805000930	111	23-09-2017 00:00:00	0.00	100.00					Contra					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7834	423	03-10-2017 00:00:00	SP-IDLMR4826	Payee	25	25-10-2017 00:00:00	0.00	255.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7837	423	05-10-2017 00:00:00	SP-IDLMR4829	Sanjay Panchal	5252	25-10-2017 00:00:00	0.00	1000.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	49	423	05-10-2017 00:00:00	SPBMR49	Sanjay Panchal	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	50	423	09-10-2017 00:00:00	SPBMR50	Suprimo dental clinic1	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	51	423	10-10-2017 00:00:00	SPBMR51	Suprimo dental clinic1	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	52	423	10-10-2017 00:00:00	SPBMR52	Suprimo dental clinic1	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	53	423	10-10-2017 00:00:00	SPBMR53	LAB2	50	25-10-2017 00:00:00	0.00	50.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	54	423	11-10-2017 00:00:00	SPBMR54	MD022 - Sabka Dentist - Powai ART	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7854	423	11-10-2017 00:00:00	SP-IDLMR4846	Suprimo dental clinic1	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7856	423	11-10-2017 00:00:00	SP-IDLMR4848	25	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7858	423	11-10-2017 00:00:00	SP-IDLMR4850	25	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7859	423	11-10-2017 00:00:00	SP-IDLMR4851	Suprimo dental clinic1	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7861	423	12-10-2017 00:00:00	SP-IDLMR4853	Dr. Firdaus Battivala	12	12-10-2017 00:00:00	0.00	1000.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	55	423	12-10-2017 00:00:00	SPBMR55	Sujit Shirke	12	12-10-2017 00:00:00	0.00	1500.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	29	423	13-10-2017 00:00:00	IPIMR-29	A.S.Industries	25	25-10-2017 00:00:00	0.00	10818.74					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	31	423	13-10-2017 00:00:00	IPIMR-31	A.S.Industries	25	25-10-2017 00:00:00	0.00	1124.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	32	423	13-10-2017 00:00:00	IPIMR-32	A.S.Industries	25	25-10-2017 00:00:00	0.00	266.10					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	33	423	13-10-2017 00:00:00	IPIMR-33	A.S.Industries	25	25-10-2017 00:00:00	0.00	3750.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	34	423	13-10-2017 00:00:00	IPIMR-34	A.S.Industries	25	25-10-2017 00:00:00	0.00	2.46					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	35	423	13-10-2017 00:00:00	IPIMR-35	A.S.Industries	25	10-10-2017 00:00:00	0.00	1000.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7864	423	13-10-2017 00:00:00	SP-IDLMR4856	A.S.Industries	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7865	423	13-10-2017 00:00:00	SP-IDLMR4857	Suprimo dental clinic1	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	38	423	14-10-2017 00:00:00	IPIMR-38	A.S.Industries	25	25-10-2017 00:00:00	0.00	50.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	40	423	14-10-2017 00:00:00	IPIMR-40	A.S.Industries	re	25-10-2017 00:00:00	0.00	50.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12084	41	423	14-10-2017 00:00:00	IPIMR-41	A.S.Industries	]\	25-10-2017 00:00:00	0.00	30.00					Invoice Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	56	423	16-10-2017 00:00:00	SPBMR56	Suprimo dental clinic1	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7866	423	16-10-2017 00:00:00	SP-IDLMR4858	25	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7867	423	16-10-2017 00:00:00	SP-IDLMR4859	Roshan	12	12-10-2017 00:00:00	0.00	100.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7868	423	16-10-2017 00:00:00	SP-IDLMR4860	Suprimo dental clinic1	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7873	423	16-10-2017 00:00:00	SP-IDLMR4865	A.S.Industries	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7874	423	16-10-2017 00:00:00	SP-IDLMR4866	Dr. Firdaus Battivala	12	12-10-2017 00:00:00	0.00	1000.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7875	423	16-10-2017 00:00:00	SP-IDLMR4867	Roshan	12	12-10-2017 00:00:00	0.00	500.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7876	423	16-10-2017 00:00:00	SP-IDLMR4868	Roshan Ghadge	12	12-10-2017 00:00:00	0.00	100.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7877	423	16-10-2017 00:00:00	SP-IDLMR4869	Sanjay Panchal	25	25-10-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7878	423	16-10-2017 00:00:00	SP-IDLMR4870	Roshan Ghadge	12	12-10-2017 00:00:00	0.00	500.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7879	423	16-10-2017 00:00:00	SP-IDLMR4871	A.S.Industries	12	12-10-2017 00:00:00	0.00	600.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12018	47	423	23-10-2017 00:00:00	SAIMR-47	A.S.Industries	54621326	23-10-2017 00:00:00	0.00	200.00					Supplier Advance					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12018	50	423	27-10-2017 00:00:00	SAIMR-50	A.S.Industries	25	12-10-2017 00:00:00	0.00	689.12					Supplier Advance					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12018	53	423	27-10-2017 00:00:00	SAIMR-53	A.S.Industries	25	18-10-2017 00:00:00	0.00	1280.00					Supplier Advance					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12018	58	423	27-10-2017 00:00:00	SAIMR-58	A.S.Industries	40	14-10-2017 00:00:00	0.00	40.00					Supplier Advance					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12018	60	423	30-10-2017 00:00:00	SAIMR-60	A.S.Industries	252	25-10-2017 00:00:00	0.00	100.00					Supplier Advance					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12018	63	423	31-10-2017 00:00:00	SAIMR-63	A.S.Industries	25	25-10-2017 00:00:00	0.00	25.00					Supplier Advance					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7881	423	31-10-2017 00:00:00	SP-IDLMR4873	100	255	31-10-2017 00:00:00	0.00	100.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	61	423	07-11-2017 00:00:00	SPBMR61		25	01-11-2017 00:00:00	0.00	25.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	62	423	07-11-2017 00:00:00	SPBMR62	Sanjay Panchal	50	01-11-2017 00:00:00	0.00	50.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	63	423	07-11-2017 00:00:00	SPBMR63	test11	25	01-11-2017 00:00:00	0.00	100.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12198	65	423	08-11-2017 00:00:00	SPBMR65	Dr. Pravina  Godhia	9	09-11-2017 00:00:00	0.00	400.00					Sundry Payment Bulk					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7889	423	08-11-2017 00:00:00	SP-IDLMR4881	jkljhjkl	54554	09-11-2017 00:00:00	0.00	500.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7890	423	08-11-2017 00:00:00	SP-IDLMR4882	jklhjklh	JHDJLHL	09-11-2017 00:00:00	0.00	2400.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7891	423	08-11-2017 00:00:00	SP-IDLMR4883	joyhjkh	417474	09-11-2017 00:00:00	0.00	600.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	12015	7894	423	09-11-2017 00:00:00	SP-IDLMR4886	dfdsf	25	01-11-2017 00:00:00	0.00	25.00					Sundry Payment					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	1028	4397	423	09-11-2017 00:00:00	SPPIMR-17	ICICI – Illusion Dental A/c No. 102805000930	jjjjj	09-11-2017 00:00:00	0.00	2999.00					Voucher					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	1028	4407	423	09-11-2017 00:00:00	SPPIMR-18	ICICI – Illusion Dental A/c No. 102805000930	JHGG	09-11-2017 00:00:00	0.00	189.00					Voucher					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	1028	4411	423	10-11-2017 00:00:00	SPPIMR-19	ICICI – Illusion Dental A/c No. 102805000930	ddd	10-11-2017 00:00:00	0.00	2000.00					Voucher					False	Bank	ICICI – Illusion Dental A/c No. 102805000930
+False	0	0	0	1028	4423	423	10-11-2017 00:00:00	SPPIMR-20	ICICI – Illusion Dental A/c No. 102805000930	dddd	10-11-2017 00:00:00	0.00	200.00					Voucher					False	Bank	ICICI – Illusion Dental A/c No. 102805000930

@@ -1,0 +1,948 @@
+﻿
+/* <<<<<<<< Lines Added by Sanjay to Avoid Resize problem of text boxes in google chrome*/
+textarea
+{
+    resize:none;
+}
+/*>>>>>>>>>*/
+.Test
+{
+    border-color:White;
+    background-color:White;
+    color:Purple;
+    font-weight:bold;
+}
+body
+{
+    font-family:Tahoma;
+    font-size:11px;
+}
+.header_table 
+{
+	width:100%;
+	height:100%;
+	float:left;
+}
+
+.page_border_table
+{
+	width:100%;
+	height: 100%;
+	float:left;	
+}
+
+.user_info
+{
+    vertical-align:middle;
+	width:auto;
+	margin:0 8px 0 0;
+	font-size:11px;
+	font-weight:bold;
+}
+
+.main_outer_container 
+{
+	width:100%;
+	float:left;
+}
+
+.header_top 
+{
+	width:100%;
+	float:left;
+	text-align:right;
+	background:#A1CBDD;
+}
+
+.Login
+{
+    background-image:url(image/Login.JPG);
+}
+
+.Button_SignOut
+{
+	font-family:Tahoma;
+	border-style: none;
+	border-color: inherit;
+	border-width: medium;
+	background: transparent;
+	bottom: 0;
+	right: 0;
+	height:25px;
+	font-style:oblique;
+	font-weight:bold;
+}
+
+.Button
+{
+	font-family:Tahoma;
+	border-style: none;
+	border-color: inherit;
+	border-width: medium;
+	bottom: 0;
+	right: 0;
+	background: transparent url('../../Image/Operation_Button.gif') no-repeat left center;
+	height:25px;
+	font-style:oblique;
+	width:122px;
+}
+
+.Button:hover
+{
+    font-family:Tahoma;
+	background: transparent url('../../Image/Operation_Button_MouseOver.gif') no-repeat left center;
+    font-weight:bold;
+    font-style:italic;
+}
+
+.Button_Large
+{
+	font-family:Tahoma;
+	border-style: none;
+	border-color: inherit;
+	border-width: medium;
+	bottom: 0;
+	right: 0;
+	background: transparent url('../../Image/Operation_Button_Large.gif') no-repeat left center;
+	height:25px;
+	font-style:oblique;
+	width:340px;
+}
+
+.Button_Large:hover
+{
+    font-family:Tahoma;
+	background: transparent url('../../Image/Operation_Button_MouseOver_Large.gif') no-repeat left center;
+    font-weight:bold;
+    font-style:italic;
+}
+
+.Button_Dot
+{
+	font-family:Tahoma;
+	border-style: none;
+	border-color: inherit;
+	border-width: medium;
+	bottom: 0;
+	right: 0;
+	height:25px;
+	font-style:oblique;
+	width:15px;
+}
+
+.Button_Dot:hover
+{
+    font-family:Tahoma;
+	background: transparent url('../../Image/Operation_Button_MouseOver.gif') no-repeat left center;
+    font-weight:bold;
+    font-style:italic;
+}
+ 
+/* -------------------------------------------- Rad Menu ------------------------------------------ */
+
+.RadMenu_MetaCubeSkin .rmLink,
+.RadMenu_MetaCubeSkin .rmText,
+.RadMenu_MetaCubeSkin .rmLeftArrow,
+.RadMenu_MetaCubeSkin .rmRightArrow,
+.RadMenu_MetaCubeSkin .rmTopArrow,
+.RadMenu_MetaCubeSkin .rmBottomArrow
+{
+	background-image: url('Menu/rmSprite.png');
+	background-color: transparent;
+}
+
+.RadMenu_MetaCubeSkin .rmRootGroup
+{
+	border: 1px solid #D8D7AF;
+	background-color: #D8D7AF;/*#adc9f7;*/
+}
+
+/* <Root items> */
+
+.RadMenu_MetaCubeSkin,
+.RadMenu_MetaCubeSkin .rmLink
+{
+	font: normal 11px/23px Tahoma, Shruti, sans-serif;
+	color: #000;
+	text-decoration: none;
+}
+
+.RadMenu_MetaCubeSkin .rmLink,
+.RadMenu_MetaCubeSkin .rmText
+{
+	background-position: 0 1050px;
+	background-repeat: no-repeat;
+}
+
+.RadMenu_MetaCubeSkin .rmLink:hover,
+.RadMenu_MetaCubeSkin .rmFocused,
+.RadMenu_MetaCubeSkin .rmSelected
+{
+	background-position: 0 -72px;
+}
+
+.RadMenu_MetaCubeSkin .rmLink:hover .rmText,
+.RadMenu_MetaCubeSkin .rmFocused .rmText,
+.RadMenu_MetaCubeSkin .rmSelected .rmText
+{
+	background-position: 100% -96px;
+}
+
+.RadMenu_MetaCubeSkin .rmExpanded,
+.RadMenu_MetaCubeSkin .rmExpanded:hover
+{
+	background-position: 0 -120px;
+}
+
+.RadMenu_MetaCubeSkin .rmExpanded .rmText,
+.RadMenu_MetaCubeSkin .rmExpanded:hover .rmText
+{
+	background-position: 100% -144px;
+}
+
+.RadMenu_MetaCubeSkin .rmDisabled,
+.RadMenu_MetaCubeSkin .rmDisabled:hover
+{
+	color: #7d7d7d;
+}
+
+.RadMenu_MetaCubeSkin .rmDisabled:hover,
+.RadMenu_MetaCubeSkin .rmDisabled:hover .rmText
+{
+	background: none;
+}
+
+/* </Root items> */
+
+
+/* <Submenu items> */
+
+.RadMenu_MetaCubeSkin .rmGroup,
+.RadMenu_MetaCubeSkin .rmMultiColumn,
+.RadMenu_MetaCubeSkin .rmGroup .rmVertical
+{
+	border: 1px solid #b7bdcd; /*changes done by trupti menu outer border*/
+	background: #f6f6f6 url('Menu/rmVSprite.png') repeat-y 0 0;
+}
+
+.RadMenu_MetaCubeSkin .rmSlide .rmScrollWrap
+{
+	background-image: none;
+}
+
+.RadMenu_MetaCubeSkin_rtl .rmGroup,
+.RadMenu_MetaCubeSkin_rtl .rmMultiColumn,
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmVertical
+{
+	background-position: 100% 0;
+}
+
+.RadMenu_MetaCubeSkin .rmRootGroup .rmHorizontal
+{
+	background-image: none;
+}
+
+.RadMenu_MetaCubeSkin .rmScrollWrap .rmVertical
+{
+	border: 0;
+}
+
+.RadMenu_MetaCubeSkin .rmGroup .rmFirst,
+.RadMenu_MetaCubeSkin .rmGroup .rmLast
+{
+	background: none;
+}
+
+.RadMenu_MetaCubeSkin .rmGroup .rmLast
+{
+	padding-bottom: 1px;
+}
+
+.RadMenu_MetaCubeSkin .rmGroup .rmLink:hover,
+.RadMenu_MetaCubeSkin .rmGroup .rmFocused,
+.RadMenu_MetaCubeSkin .rmGroup .rmSelected,
+.RadMenu_MetaCubeSkin .rmGroup .rmExpanded
+{
+	background-position: 0 -168px;
+}
+
+.RadMenu_MetaCubeSkin .rmGroup .rmLink:hover .rmText,
+.RadMenu_MetaCubeSkin .rmGroup .rmFocused .rmText,
+.RadMenu_MetaCubeSkin .rmGroup .rmSelected .rmText,
+.RadMenu_MetaCubeSkin .rmGroup .rmExpanded .rmText
+{
+	background-position: 100% -192px;
+}
+
+/* <expand arrows> */
+
+.RadMenu_MetaCubeSkin .rmGroup .rmExpandRight,
+.RadMenu_MetaCubeSkin .rmGroup .rmExpandDown
+{
+	background-position: 100% -216px;
+}
+
+.RadMenu_MetaCubeSkin .rmGroup .rmLink:hover .rmExpandRight,
+.RadMenu_MetaCubeSkin .rmGroup .rmFocused .rmExpandRight,
+.RadMenu_MetaCubeSkin .rmGroup .rmSelected .rmExpandRight,
+.RadMenu_MetaCubeSkin .rmGroup .rmExpanded .rmExpandRight,
+.RadMenu_MetaCubeSkin .rmGroup .rmLink:hover .rmExpandDown,
+.RadMenu_MetaCubeSkin .rmGroup .rmFocused .rmExpandDown,
+.RadMenu_MetaCubeSkin .rmGroup .rmSelected .rmExpandDown,
+.RadMenu_MetaCubeSkin .rmGroup .rmExpanded .rmExpandDown
+{
+	background-position: 100% -240px;
+}
+
+.RadMenu_MetaCubeSkin .rmGroup .rmDisabled:hover .rmExpandRight,
+.RadMenu_MetaCubeSkin .rmGroup .rmDisabled:hover .rmExpandDown
+{
+	background-image: url('Menu/rmSprite.png');
+	background-position: 100% -216px;
+}
+
+/* </expand arrows> */
+
+/* <rtl> */
+
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmLink:hover,
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmFocused,
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmSelected,
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmExpanded
+{
+	background-position: 100% -264px;
+}
+
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmLink:hover .rmText,
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmFocused .rmText,
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmSelected .rmText,
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmExpanded .rmText
+{
+	background-position: 0 -288px;
+}
+
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmExpandLeft
+{
+	background-position: 0 -310px;
+}
+
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmLink:hover .rmExpandLeft,
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmFocused .rmExpandLeft,
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmSelected .rmExpandLeft,
+.RadMenu_MetaCubeSkin_rtl .rmGroup .rmExpanded .rmExpandLeft
+{
+	background-position: 0 -336px;
+}
+
+/* </rtl> */
+
+/* </Submenu items> */
+
+/* <Submenu offsets (Outlook - specific, overlapping submenus)> */
+
+.RadMenu_MetaCubeSkin .rmSlide
+{
+	margin: -3px 0 0 1px;
+}
+
+.RadMenu_MetaCubeSkin .rmVertical .rmSlide,
+.RadMenu_MetaCubeSkin .rmSlide .rmSlide,
+.RadMenu_MetaCubeSkin_Context .rmGroup .rmSlide
+{
+	margin: 0 0 0 -5px;
+}
+
+.RadMenu_MetaCubeSkin_rtl .rmSlide
+{
+	margin: -3px 0 0 -1px;
+}
+
+.RadMenu_MetaCubeSkin_rtl .rmVertical .rmSlide,
+.RadMenu_MetaCubeSkin_rtl .rmSlide .rmSlide,
+.RadMenu_MetaCubeSkin_Context_rtl .rmGroup .rmSlide
+{
+	margin: 0 0 0 5px;
+}
+
+/* </Submenu offsets> */
+
+/* <Scrolling arrows> */
+
+.RadMenu_MetaCubeSkin .rmLeftArrow,
+.RadMenu_MetaCubeSkin .rmRightArrow
+{
+	background-color: #E0E5F5;
+}
+
+.RadMenu_MetaCubeSkin .rmLeftArrow { background-position: -8px -310px; border-right: 1px solid #B7BDCD; }
+.RadMenu_MetaCubeSkin .rmRightArrow { background-position: -482px -216px; border-left: 1px solid #B7BDCD; }
+
+.RadMenu_MetaCubeSkin .rmTopArrow,
+.RadMenu_MetaCubeSkin .rmBottomArrow,
+.RadMenu_MetaCubeSkin .rmGroup .rmLeftArrow,
+.RadMenu_MetaCubeSkin .rmGroup .rmRightArrow
+{
+	background-color: #f0f0f0;
+}
+
+.RadMenu_MetaCubeSkin .rmTopArrow { background-position: 50% -367px; border-bottom: 1px solid #B7BDCD; }
+.RadMenu_MetaCubeSkin .rmBottomArrow { background-position: 50% -391px; border-top: 1px solid #B7BDCD; }
+
+/* </Scrolling arrows> */
+
+/* <Separators> */
+
+.RadMenu_MetaCubeSkin .rmVertical .rmSeparator .rmText,
+.RadMenu_MetaCubeSkin .rmHorizontal .rmVertical .rmSeparator .rmText
+{
+	background-position: 0 -406px;
+}
+
+.RadMenu_MetaCubeSkin .rmHorizontal .rmSeparator .rmText,
+.RadMenu_MetaCubeSkin .rmVertical .rmHorizontal .rmSeparator .rmText
+{
+	background-position: 0 -386px;
+}
+
+/* </Separators> */
+
+/* -------------------------------------------- Rad Menu ------------------------------------------ */
+
+/*---------------------------------------------------Rad ComboBox -------------------------------------------*/
+/*global*/
+
+.RadComboBox_MetaCubeSkin,
+.RadComboBox_MetaCubeSkin .rcbInput,
+.RadComboBoxDropDown_MetaCubeSkin
+{
+	font: 11px Tahoma; /* Changes by trupti */
+	color: #000;        /* #333 Changes by trupti */
+}
+
+/* combobox */
+
+.RadComboBox_MetaCubeSkin .rcbInputCellLeft,
+.RadComboBox_MetaCubeSkin .rcbInputCellRight,
+.RadComboBox_MetaCubeSkin .rcbArrowCellLeft,
+.RadComboBox_MetaCubeSkin .rcbArrowCellRight
+{
+	background-image: url('ComboBox/rcbSprite.png');
+}
+
+* html .RadComboBox_MetaCubeSkin .rcbInputCellLeft,
+* html .RadComboBox_MetaCubeSkin .rcbInputCellRight,
+* html .RadComboBox_MetaCubeSkin .rcbArrowCellLeft,
+* html .RadComboBox_MetaCubeSkin .rcbArrowCellRight
+{
+	background-image: url('ComboBox/rcbSpriteIE6.png');
+}
+
+.RadComboBox_MetaCubeSkin td.rcbInputCellLeft { background-position: 0 0; }
+.RadComboBox_MetaCubeSkin td.rcbInputCellRight { background-position: 100% 0; }
+
+.RadComboBox_MetaCubeSkin .rcbHovered .rcbInputCellLeft { background-position: 0 0; }
+.RadComboBox_MetaCubeSkin .rcbHovered .rcbInputCellRight { background-position: 100% 0; }
+
+.RadComboBox_MetaCubeSkin .rcbFocused .rcbInputCellLeft { background-position: 0 0; }
+.RadComboBox_MetaCubeSkin .rcbFocused .rcbInputCellRight { background-position: 100% 0; }
+
+.RadComboBox_MetaCubeSkin .rcbHovered .rcbReadOnly td.rcbInputCellLeft { background-position: 0 -22px; }
+.RadComboBox_MetaCubeSkin .rcbHovered .rcbReadOnly td.rcbInputCellRight { background-position: 100% -22px; }
+
+.RadComboBox_MetaCubeSkin .rcbFocused .rcbReadOnly td.rcbInputCellLeft { background-position: 0 -44px; }
+.RadComboBox_MetaCubeSkin .rcbFocused .rcbReadOnly td.rcbInputCellRight { background-position: 100% -44px; }
+
+.RadComboBox_MetaCubeSkin .rcbInputCell .rcbEmptyMessage
+{
+	color: #666;
+}
+
+.RadComboBox_MetaCubeSkin .rcbHovered .rcbInputCell .rcbInput
+{
+	color: #333;     /* #000 Changes by trupti */
+}
+
+.RadComboBox_MetaCubeSkin td.rcbArrowCellLeft { background-position: -18px -88px; }
+.RadComboBox_MetaCubeSkin td.rcbArrowCellRight { background-position: 0 -88px; }
+
+.RadComboBox_MetaCubeSkin .rcbHovered .rcbArrowCellLeft { background-position: -54px -88px; }
+.RadComboBox_MetaCubeSkin .rcbHovered .rcbArrowCellRight { background-position: -36px -88px; }
+
+.RadComboBox_MetaCubeSkin .rcbFocused .rcbArrowCellLeft { background-position: -90px -88px; }
+.RadComboBox_MetaCubeSkin .rcbFocused .rcbArrowCellRight { background-position: -72px -88px; }
+
+.RadComboBox_MetaCubeSkin td.rcbArrowCellHidden,
+.RadComboBox_MetaCubeSkin .rcbHovered td.rcbArrowCellHidden,
+.RadComboBox_MetaCubeSkin .rcbFocused td.rcbArrowCellHidden { background-position: -15px -88px; }
+
+.RadComboBox_MetaCubeSkin .rcbHovered .rcbReadOnly td.rcbArrowCellHidden { background-position: -51px -88px; }
+.RadComboBox_MetaCubeSkin .rcbFocused .rcbReadOnly td.rcbArrowCellHidden { background-position: -87px -88px; }
+
+/* Read-only styles */
+
+.RadComboBox_MetaCubeSkin .rcbReadOnly td.rcbArrowCellLeft { background-position: -18px -88px; }
+.RadComboBox_MetaCubeSkin .rcbReadOnly td.rcbArrowCellRight { background-position: -2px -88px; }
+
+.RadComboBox_MetaCubeSkin .rcbHovered .rcbReadOnly .rcbArrowCellLeft { background-position: -54px -88px; }
+.RadComboBox_MetaCubeSkin .rcbHovered .rcbReadOnly .rcbArrowCellRight { background-position: -38px -88px; }
+
+.RadComboBox_MetaCubeSkin .rcbFocused .rcbReadOnly .rcbArrowCellLeft { background-position: -90px -88px; }
+.RadComboBox_MetaCubeSkin .rcbFocused .rcbReadOnly .rcbArrowCellRight { background-position: -74px -88px; }
+
+.RadComboBox_MetaCubeSkin .rcbReadOnly td.rcbArrowCellHidden { background-position: -15px -88px; }
+.RadComboBox_MetaCubeSkin .rcbHovered .rcbReadOnly td.rcbArrowCellHidden { background-position: -51px -88px; }
+.RadComboBox_MetaCubeSkin .rcbFocused .rcbReadOnly td.rcbArrowCellHidden { background-position: -87px -88px; }
+
+/* dropdown */
+
+.RadComboBoxDropDown_MetaCubeSkin .rcbHeader,
+.RadComboBoxDropDown_MetaCubeSkin .rcbFooter,
+.RadComboBoxDropDown_MetaCubeSkin .rcbMoreResults a
+{
+	background-image: url('ComboBox/rcbSprite.png');
+}
+
+* html .RadComboBoxDropDown_MetaCubeSkin .rcbHeader,
+* html .RadComboBoxDropDown_MetaCubeSkin .rcbFooter,
+* html .RadComboBoxDropDown_MetaCubeSkin .rcbMoreResults a
+{
+	background-image: url('ComboBox/rcbSpriteIE6.png');
+}
+
+.RadComboBoxDropDown_MetaCubeSkin
+{
+	background: #fff;
+	border-color: #00628b; /*changes done by trupti combo drop down oter border*/
+	color: #000;
+}
+
+.RadComboBoxDropDown_MetaCubeSkin .rcbHeader,
+.RadComboBoxDropDown_MetaCubeSkin .rcbFooter
+{
+	background-color: #f1f2f4;
+	background-position: 0 -110px;
+}
+
+.RadComboBoxDropDown_MetaCubeSkin .rcbHeader
+{
+	border-bottom-color: #d5d5d5;
+}
+
+.RadComboBoxDropDown_MetaCubeSkin .rcbFooter
+{
+	border-top-color: #d5d5d5;
+}
+
+.RadComboBoxDropDown_MetaCubeSkin .rcbItem em
+{
+	background: #e5e5e5;
+}
+
+.RadComboBoxDropDown_MetaCubeSkin .rcbHovered
+{
+	background: #00628b; /*trupti item selection color*/
+	color: #fff;
+}
+
+.RadComboBoxDropDown_MetaCubeSkin .rcbSeparator
+{
+    background: #ffeec2;
+    color: #000;
+}
+
+.RadComboBox_MetaCubeSkin .rcbDisabled .rcbInputCell .rcbInput,
+.RadComboBoxDropDown_MetaCubeSkin .rcbDisabled
+{
+	color: #8d8d8d;
+}
+
+.RadComboBox_MetaCubeSkin .rcbDisabled td.rcbInputCellLeft { background-position: 0 -66px; }
+.RadComboBox_MetaCubeSkin .rcbDisabled td.rcbInputCellRight { background-position: 100% -66px; }
+.RadComboBox_MetaCubeSkin .rcbDisabled td.rcbArrowCellLeft { background-position: -126px -88px; }
+.RadComboBox_MetaCubeSkin .rcbDisabled td.rcbArrowCellRight { background-position: -108px -88px; }
+.RadComboBox_MetaCubeSkin .rcbDisabled .rcbReadOnly td.rcbArrowCellRight { background-position: -110px -88px; }
+.RadComboBox_MetaCubeSkin table.rcbDisabled td.rcbArrowCellHidden,
+.RadComboBox_MetaCubeSkin .rcbDisabled .rcbReadOnly td.rcbArrowCellHidden { background-position: -123px -88px; }
+
+.RadComboBoxDropDown_MetaCubeSkin .rcbLoading
+{
+	background: #f0f0f0;
+}
+
+.RadComboBoxDropDown_MetaCubeSkin .rcbMoreResults
+{
+	border-top-color: #6a8ccb;
+	background-color: #fff;
+	color: #8d8d8d;
+}
+
+.RadComboBoxDropDown_MetaCubeSkin .rcbMoreResults a
+{
+	background-position: -157px -94px;
+}
+/*---------------------------------------------------Rad ComboBox -------------------------------------------*/
+
+/*---------------------------------------------------Rad TextBox -------------------------------------------*/
+
+/*global*/
+
+.RadInput_MetaCubeSkin,
+.RadInputMgr_MetaCubeSkin
+{
+	font:11px Tahoma;
+}
+
+/*textbox states*/
+
+html body .RadInput_MetaCubeSkin .riTextBox,
+html body .RadInputMgr_MetaCubeSkin
+{
+    border-color:#C1DCE6; /* #c3d9f9 changes done by trupti*/
+	background:#fff;
+	color:#000;
+	font:11px Tahoma;
+}
+
+html body .RadInput_MetaCubeSkin .riEmpty,
+html body .RadInput_Empty_MetaCubeSkin
+{
+	color:#8d8d8d;
+}
+
+html body .RadInput_MetaCubeSkin .riHover,
+html body .RadInput_Hover_MetaCubeSkin,
+html body .RadInput_MetaCubeSkin .riFocused,
+html body .RadInput_Focused_MetaCubeSkin
+{
+	border-color:#00628b; /* #305090 changes done by trupti*/
+}
+
+html body .RadInput_MetaCubeSkin .riRead,
+html body .RadInput_Read_MetaCubeSkin
+{
+	border-color:#ccdbed;
+}
+
+html body .RadInput_MetaCubeSkin .riDisabled,
+html body .RadInput_Disabled_MetaCubeSkin
+{
+	border-color:#C1DCE6; /* #ccdbed changes done by trupti*/
+	color:#8d8d8d;
+	cursor:default;
+}
+
+html body .RadInput_MetaCubeSkin .riError,
+html body .RadInput_Error_MetaCubeSkin
+{
+	border-color:#b32d34 #dc643f #ea8541;
+	background:#fff 100% -298px no-repeat url('Input/sprite.gif');
+	color:#b32d34;
+}
+
+.RadForm.rfdTextbox .RadInput_MetaCubeSkin .riError[type="text"],
+.RadForm.rfdTextbox .RadInput_Error_MetaCubeSkin[type="text"]
+{
+	border-color:#b32d34 #dc643f #ea8541;
+	background:#fff 100% -298px no-repeat url('Input/sprite.gif');
+	color:#b32d34;
+}
+
+html body .RadInput_MetaCubeSkin .riNegative,
+html body .RadInput_Negative_MetaCubeSkin
+{
+	color:#565656;
+}
+
+/*buttons*/
+
+.RadInput_MetaCubeSkin a
+{
+	background:transparent no-repeat url('Input/sprite.gif');
+}
+
+/*go*/
+
+.RadInput_MetaCubeSkin .riBtn a
+{
+	width:20px;
+	height:18px;
+	line-height:18px;
+	background-position:3px 5px;
+}
+
+.RadInput_MetaCubeSkin .riBtn a:hover
+{
+	background-position:3px -45px;
+}
+
+/*spin*/
+
+.RadInput_MetaCubeSkin .riSpin a
+{
+	width:15px;
+	height:7px;
+	line-height:7px;
+}
+
+.RadInput_MetaCubeSkin .riUp
+{
+	background-position:4px -98px;
+}
+
+.RadInput_MetaCubeSkin .riUp:hover
+{
+	background-position:4px -148px;
+}
+
+.RadInput_MetaCubeSkin a.riDown
+{
+	background-position:4px -199px;
+}
+
+.RadInput_MetaCubeSkin a.riDown:hover
+{
+	background-position:4px -249px;
+}
+
+/*label*/
+
+.RadInput_MetaCubeSkin .riLabel
+{
+	color:#000;
+}
+
+/*---------------------------------------------------Rad TextBox -------------------------------------------*/
+
+/*---------------------------------------------------Rad Window -------------------------------------------*/
+.RadWindow_MetaCubeSkin .rwTopLeft,
+.RadWindow_MetaCubeSkin .rwTopRight,
+.RadWindow_MetaCubeSkin .rwTitlebar,
+.RadWindow_MetaCubeSkin .rwFooterLeft,
+.RadWindow_MetaCubeSkin .rwFooterRight,
+.RadWindow_MetaCubeSkin .rwFooterCenter,
+.RadWindow_MetaCubeSkin .rwTopResize,
+.RadWindow_MetaCubeSkin .rwStatusbar div,
+.RadWindow_MetaCubeSkin .rwStatusbar,
+.RadWindow_MetaCubeSkin .rwPopupButton,
+.RadWindow_MetaCubeSkin .rwPopupButton span,
+.RadWindow_MetaCubeSkin.rwMinimizedWindow .rwCorner
+{
+    background-image: url('Window/WindowHorizontalSprites.gif');
+}
+
+.RadWindow_MetaCubeSkin .rwBodyLeft,
+.RadWindow_MetaCubeSkin .rwBodyRight,
+.RadWindow_MetaCubeSkin .rwStatusbarRow .rwCorner
+{
+	background-image: url('Window/WindowVerticalSprites.gif');
+}
+
+.RadWindow_MetaCubeSkin .rwStatusbar input
+{
+    background-color: #f7f3e9;
+}
+
+.RadWindow_MetaCubeSkin .rwControlButtons a
+{
+    background-image: url('Window/CommandButtonSprites.gif');
+}
+
+.RadWindow_MetaCubeSkin a.rwIcon
+{
+	background-image: url('Window/WindowHorizontalSprites.gif');
+}
+
+div.RadWindow_MetaCubeSkin .rwTitlebarControls em
+{
+	color: black;
+}
+
+div.RadWindow_MetaCubeSkin .rwDialogInput
+{
+	border-top: solid 1px #abadb3;
+	border-right: solid 1px #dbdfe6;
+	border-bottom: solid 1px #e3e9ef;
+	border-left: solid 1px #e2e3ea;
+}
+
+div.RadWindow_MetaCubeSkin .rwDialogInput:hover
+{
+	border-top: solid 1px #5794bf;
+	border-right: solid 1px #b7d5ea;
+	border-bottom: solid 1px #c7e2f1;
+	border-left: solid 1px #c5daed;
+	color: #565656;
+}
+
+div.RadWindow_MetaCubeSkin td.rwLoading
+{
+    background-color: #fff;
+}
+
+.RadWindow_MetaCubeSkin td.rwWindowContent
+{
+    background-color: #fff;
+}
+
+/* Loading Indicators */
+
+/* When ShowContentDuringLoad="true" */
+.RadWindow_MetaCubeSkin td.rwWindowContent.rwLoading
+{
+    background-image: url('Common/loading.gif');
+}
+
+/* When ShowContentDuringLoad="false" */
+.RadWindow_MetaCubeSkin input.rwLoading
+{
+    background-image: url('Common/loading_small.gif');
+}
+
+div.RadWindow_MetaCubeSkin a.rwCancel,
+div.RadWindow_MetaCubeSkin a.rwCancel span
+{
+    background: none;
+    cursor: pointer;
+    cursor: hand;
+}
+
+div.RadWindow_MetaCubeSkin a.rwCancel span span
+{
+    color: #000000;
+    text-decoration: underline;
+}
+/*---------------------------------------------------Rad Window -------------------------------------------*/
+
+/*---------------------------------------------------Rad Tooltip -------------------------------------------*/
+/* RadToolTip Forest Skin */
+
+.RadToolTip_MetaCubeSkin.rtLoading
+{	
+	background: url('ToolTip/Loading.gif') no-repeat center;
+}
+
+div.RadToolTip_MetaCubeSkin table.rtWrapper td.rtWrapperTopLeft,
+div.RadToolTip_MetaCubeSkin table.rtWrapper td.rtWrapperTopRight,
+div.RadToolTip_MetaCubeSkin table.rtWrapper td.rtWrapperBottomLeft,
+div.RadToolTip_MetaCubeSkin table.rtWrapper td.rtWrapperBottomRight
+{
+	background-image: url('ToolTip/ToolTipSprites.gif');
+}
+
+div.RadToolTip_MetaCubeSkin table.rtWrapper td.rtWrapperTopCenter,
+div.RadToolTip_MetaCubeSkin table.rtWrapper td.rtWrapperBottomCenter
+{
+	background-image: url('ToolTip/ToolTipSprites.gif') ;
+}
+
+div.RadToolTip_MetaCubeSkin table.rtWrapper td.rtWrapperLeftMiddle,
+div.RadToolTip_MetaCubeSkin table.rtWrapper td.rtWrapperRightMiddle
+{
+	background-image:  url('ToolTip/ToolTipVerticalSprites.gif');
+}
+
+div.RadToolTip_MetaCubeSkin table.rtWrapper td.rtWrapperContent
+{
+	background-color: #dce5bf;	
+	color: #272722;
+}
+
+div.RadToolTip_MetaCubeSkin div.rtTitlebar
+{	
+	color: #272722;
+}
+
+div.RadToolTip_MetaCubeSkin a.rtCloseButton
+{
+	background-image: url('ToolTip/ToolTipSprites.gif');
+}
+
+div.RadToolTip_MetaCubeSkin div.rtCallout
+{
+	background-image: url('ToolTip/Callouts.gif');
+}
+/*---------------------------------------------------Rad Tooltip -------------------------------------------*/
+
+
+/*---------------------------------------------BUTTONS BY SANJAY ON 13-07-2019 */
+.btn_Blue {
+    display: inline-block;
+    padding: 6px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    outline: none;
+    color: #fff;
+    background-color: #13a2dc;
+    border: none;
+    border-radius: 8px;
+}
+
+    .btn_Blue:hover {
+        background-color: #13a2dc;
+    }
+
+    .btn_Blue:active {
+        background-color: #3e8e41;
+        transform: translateY(4px);
+    }
+
+
+ .btn_Red {  /*Export to excel all grid only*/
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff; 
+            border: none;
+            border-radius: 8px;
+            background-color: #ff6c6c;
+            box-shadow: 0 2px 6px 0 rgba(0,0,0,0.2), 0 3px 2px 0 rgba(0,0,0,0.19);
+        }
+  .btn_LightBlue { /*Get Details MM*/
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            background-color: #5098bd;
+            box-shadow: 0 2px 6px 0 rgba(0,0,0,0.2), 0 3px 2px 0 rgba(0,0,0,0.19);
+        }
+  .btn_TurGreen {/*Get Details PP*/
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff; 
+            border: none;
+            border-radius: 8px;
+            background-color: #36bda4;
+            box-shadow: 0 2px 6px 0 rgba(0,0,0,0.2), 0 3px 2px 0 rgba(0,0,0,0.19);
+        }
+  
+ .btn_Yellow {  /*Export to excel all grid HR grid*/
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff; 
+            border: none;
+            border-radius: 8px;
+            background-color: #d4ef68;
+            box-shadow: 0 2px 6px 0 rgba(0,0,0,0.2), 0 3px 2px 0 rgba(0,0,0,0.19);
+        }

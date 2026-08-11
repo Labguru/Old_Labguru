@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{CF0FF39F-A7D7-436A-9CC8-639F812DE4A0}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BL_SalesDistribution</RootNamespace>
+    <AssemblyName>BL_SalesDistribution</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="SD_MAssignCommissionGroupToSalesOrg.cs" />
+    <Compile Include="SD_MSaleType.cs" />
+    <Compile Include="SD_TItemLossInTransit.cs" />
+    <Compile Include="SD_TPackSlip.cs" />
+    <Compile Include="SD_MCommissionGroup.cs" />
+    <Compile Include="SD_MCustomerCategory.cs" />
+    <Compile Include="SD_MAssignSOToDistributionChannel.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SalesDistribution.cs" />
+    <Compile Include="SD_MCustomer.cs" />
+    <Compile Include="SD_MCustomerGroup.cs" />
+    <Compile Include="SD_MCustomerItemInformation.cs" />
+    <Compile Include="SD_MCustomerOpeningBalanceDocument.cs" />
+    <Compile Include="SD_MCustomer_AccountInformation.cs" />
+    <Compile Include="SD_MCustomer_Branch_Info.cs" />
+    <Compile Include="SD_MCustomer_CreditConfiguration.cs" />
+    <Compile Include="SD_MCustomer_PortalInformation.cs" />
+    <Compile Include="SD_MCustomer_SalesManMapping.cs" />
+    <Compile Include="SD_MCustomer_SalesOrganization_Mapping.cs" />
+    <Compile Include="SD_MDistributionChannel.cs" />
+    <Compile Include="SD_MDivision.cs" />
+    <Compile Include="SD_MPriceList.cs" />
+    <Compile Include="SD_MSaleArea.cs" />
+    <Compile Include="SD_MSalesOrganization.cs" />
+    <Compile Include="SD_MSalesTerritory.cs" />
+    <Compile Include="SD_MShippingPoint.cs" />
+    <Compile Include="SD_MVolumeRebateGroup.cs" />
+    <Compile Include="SD_TCustomerInquiry.cs" />
+    <Compile Include="SD_TContractSaleOrder.cs" />
+    <Compile Include="SD_TCustomerComplaints.cs" />
+    <Compile Include="SD_TDropShipReceipt.cs" />
+    <Compile Include="SD_TDropshipSaleOrder.cs" />
+    <Compile Include="SD_TSaleOrder.cs" />
+    <Compile Include="SD_TSaleReturn.cs" />
+    <Compile Include="SD_TSaleQuotation.cs" />
+    <Compile Include="SD_TSalesTarget.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BL_Common\BL_Common.csproj">
+      <Project>{079f8665-cc61-4289-a628-3450b2228658}</Project>
+      <Name>BL_Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BL_General\BL_General.csproj">
+      <Project>{e29f3850-e363-4af3-bc01-ebba8f545d3a}</Project>
+      <Name>BL_General</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

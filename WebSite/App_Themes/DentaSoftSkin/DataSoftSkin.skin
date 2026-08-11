@@ -1,0 +1,2429 @@
+﻿
+<%--
+Default skin template. The following skins are provided as examples only.
+
+1. Named control skin. The SkinId should be uniquely defined because
+   duplicate SkinId's per control type are not allowed in the same theme.
+
+<asp:GridView runat="server" SkinId="gridviewSkin" BackColor="White" >
+   <AlternatingRowStyle BackColor="Blue" />
+</asp:GridView>
+
+2. Default skin. The SkinId is not defined. Only one default 
+   control skin per control type is allowed in the same theme.
+
+<asp:Image runat="server" ImageUrl="~/image/image1.jpg" />
+--%>
+
+<%@ Register Assembly="Telerik.Web.UI" Namespace="Telerik.Web.UI" TagPrefix="telerik" %>
+
+<%---------------- MetaCube ---------------------------------%>
+
+<%--Pages_Tiny_TextBox_Mid_Without_Width
+<telerik:RadToolTip
+    runat="server"  
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    EnableEmbeddedSkins="false"
+    Skin="MetaCubeSkin"
+    >
+</telerik:RadToolTip>--%>
+
+<telerik:radeditor runat="server" SkinId="BasicSetOfTools">
+    <Tools>    
+    <telerik:EditorToolGroup Tag="MainToolbar">
+		<telerik:EditorSeparator Visible="true" />
+		<telerik:EditorTool name="Undo" />
+		<telerik:EditorTool name="Redo" />
+		<telerik:EditorSeparator Visible="true" />
+		<telerik:EditorTool name="Copy" />
+		<telerik:EditorTool name="Paste" shortcut="CTRL+!"/>
+	
+		<telerik:EditorTool name="ImageManager"   />
+        <telerik:EditorTool name="DocumentManager"   />  
+        
+	</telerik:EditorToolGroup>
+	<telerik:EditorToolGroup Tag="Formatting">
+		<telerik:EditorTool name="Bold" />
+		<telerik:EditorTool name="Italic" />
+		<telerik:EditorTool name="Underline" />
+		<telerik:EditorSeparator Visible="true" />
+		<telerik:EditorTool name="ForeColor" />
+		<telerik:EditorTool name="BackColor"/>
+		<telerik:EditorSeparator Visible="true" />
+		<telerik:EditorTool name="FontName"/>
+		<telerik:EditorTool name="RealFontSize"/>
+	
+	</telerik:EditorToolGroup>
+	</Tools>
+</telerik:radeditor>
+
+
+
+
+<telerik:RadWindow
+    runat="server"  
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    Skin="DentaSoftSkin" 
+    EnableEmbeddedSkins="false"
+    SkinID="DentaSoft_Window" 
+    >
+</telerik:RadWindow>
+
+<telerik:RadMenu 
+    runat="server"  
+    Font-Names="Tahoma"
+    Font-Size="15px"
+    Skin="DentaSoftSkin" 
+    EnableEmbeddedSkins="false"
+    >
+</telerik:RadMenu>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="80%" 
+    SkinID="DentaSoft_Max_Text"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="DentaSoftSkin" 
+    EnableEmbeddedSkins="false"
+    
+    >
+</telerik:RadTextBox>
+<telerik:RadTextBox 
+    runat="server"  
+    Width="80%" 
+    SkinID="DentaSoft_Max_Text_Password"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="DentaSoftSkin" 
+    EnableEmbeddedSkins="false"
+    
+    >
+</telerik:RadTextBox>
+<telerik:RadTextBox 
+    SkinID="Pages_Tiny_TextBox_Mid_Without_Width"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    OnKeyDown="HandleKeyDown_For_NegativeSign()"
+    OnKeyPress="return IsNumeric(this,event,true)"
+    Font-Names="Tahoma"
+    Font-Size="11px"    
+    ForeColor="Black"
+    MinValue="0"
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadTextBox>
+<telerik:RadComboBox
+    runat="server"  
+    Width="98%" 
+    SkinID="DentaSoft_Max_Combo"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="DentaSoftSkin" 
+    EnableEmbeddedSkins="false"
+    >
+</telerik:RadComboBox>
+<telerik:RadTextBox
+    runat="server"  
+    Width="80%" 
+    SkinID="Pages_Text_Mid_CommissionPercantage_2"
+    OnKeyPress="return IsNumeric(this,event,true)"   
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="HRSkin" 
+    EnableEmbeddedSkins="false"
+    >
+</telerik:RadTextBox>
+<telerik:RadTextBox
+    runat="server"  
+    Width="80%" 
+    SkinID="Pages_Text_For_Byte"
+    OnKeyPress="return IsNumeric(this,event,true)"   
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="HRSkin" 
+    EnableEmbeddedSkins="false"
+    >
+</telerik:RadTextBox>
+
+<%---------------- MetaCube ---------------------------------%>
+
+<%---------------- Pages ---------------------------------%> 
+
+<asp:Calendar
+    runat="server" 
+    SkinID="Pages_Calendar"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    DayNameFormat="Shortest"
+    SelectedDayStyle-BackColor="#FFFF99"
+    SelectedDayStyle-Font-Bold="true"
+    SelectedDayStyle-ForeColor="Black"
+    TodayDayStyle-ForeColor="Black"
+    TodayDayStyle-BackColor="#FFE493"
+    OtherMonthDayStyle-ForeColor="#808080"
+    DayStyle-BackColor="White"
+    NextPrevStyle-VerticalAlign="Bottom"
+    DayHeaderStyle-BackColor="#dbeaf0"
+    DayHeaderStyle-Font-Names="Tahoma"
+    DayHeaderStyle-Font-Size="11px"
+    DayHeaderStyle-Font-Bold="false"
+    TitleStyle-Font-Names="Tahoma"
+    TitleStyle-Font-Size="11px"
+    TitleStyle-BorderColor="White"
+    TitleStyle-Font-Bold="True"
+    TitleStyle-BackColor="#00628b"
+    TitleStyle-ForeColor="White"
+    NextPrevStyle-ForeColor="White"
+    Width="200px" >
+</asp:Calendar>
+
+<asp:FileUpload
+    runat="server"  
+    Width="100%"
+    SkinID="Pages_FileUpload"
+    Font-Names="Tahoma"
+    Font-Size="13px"
+    ForeColor="Black"
+    Skin="PagesSkin"    
+    EnableEmbeddedSkins="false"
+    
+    >
+</asp:FileUpload>
+
+
+<telerik:RadTabStrip
+    Skin="PagesSkin"
+    SkinID="Pages_RadTabStrip_Mid"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="98%"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadTabStrip>    
+
+<telerik:RadTabStrip
+    Skin="PagesSkin"
+    SkinID="Pages_RadTabStrip"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="99%"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadTabStrip>    
+
+<telerik:RadPageView
+    Skin="PagesSkin"
+    SkinID="Pages_RadPageView_Mid"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="98%"
+    BorderStyle="Solid" 
+    BorderWidth="1px"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadPageView>
+
+<asp:ValidationSummary
+    runat="server"
+    SkinID="DentaSoft_vSummary"
+    ShowMessageBox="true" 
+    ShowSummary="false" 
+    DisplayMode="List">
+</asp:ValidationSummary>
+
+<telerik:RadPageView
+    Skin="PagesSkin"
+    SkinID="Pages_RadPageView"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="100%"
+    BorderStyle="Solid" 
+    BorderWidth="1px"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadPageView>
+
+<telerik:RadPageView
+    Skin="PagesSkin"
+    SkinID="Pages_RadPageView_Without_Border"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="100%"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadPageView>
+
+<telerik:RadPageView
+    Skin="PagesSkin"
+    SkinID="Pages_RadPageView_Mid_Without_Border"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="98%"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadPageView>
+
+<telerik:RadMultiPage
+    runat="server"
+    Width="99%"
+    SkinID="Pages_MultiPage"
+    BorderWidth="1px"
+    BorderColor="#00628B"
+    >
+</telerik:RadMultiPage>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="97%"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"    
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-ClientEvents-OnKeyPress="UpdateClick" 
+    ClientSettings-ClientEvents-OnGridCreated="GetGridObject"
+    ClientSettings-ClientEvents-OnActiveRowChanged="SetItemCode"
+    ClientSettings-ClientEvents-OnRowClick="SetItemCode"
+        
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_Paging"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="97%"
+    
+    AllowPaging="true" 
+    AllowCustomPaging="true"
+    GridLines="None" 
+    PagerStyle-Visible="true"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"    
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-ClientEvents-OnKeyPress="UpdateClick" 
+    ClientSettings-ClientEvents-OnGridCreated="GetGridObject"
+    ClientSettings-ClientEvents-OnActiveRowChanged="SetItemCode"
+    ClientSettings-ClientEvents-OnRowClick="SetItemCode"
+        
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_Print"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="97%"
+    
+    AllowPaging="true" 
+    AllowCustomPaging="true"
+    GridLines="Both" 
+    BorderStyle="Solid"
+    PagerStyle-Visible="true"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"    
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+        
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_DI"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="100%"
+    
+    AllowPaging="true" 
+    AllowCustomPaging="true"
+    GridLines="Both" 
+    BorderStyle="Solid"
+    PagerStyle-Visible="true"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"    
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="false"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+        
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_AutoResizeFalse_DIO"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="100%"
+    GridLines="Both" 
+    PagerStyle-Visible="true" 
+    MasterTableView-NoMasterRecordsText=""
+
+	MasterTableView-TableLayout="Auto"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+
+	ClientSettings-AllowKeyboardNavigation="true"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="true"
+    ClientSettings-KeyboardNavigationSettings-FocusKey ="G"
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+	ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false" 
+	>
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_OK"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="97%"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"    
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"   
+            
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_Max_Width"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="100%"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-ClientEvents-OnKeyPress="UpdateClick" 
+    ClientSettings-ClientEvents-OnGridCreated="GetGridObject"
+    ClientSettings-ClientEvents-OnActiveRowChanged="SetItemCode"
+    ClientSettings-ClientEvents-OnRowClick="SetItemCode"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="BarCodeGrid"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="18px"
+    
+    Width="100%"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"   
+    
+    
+    ClientSettings-Resizing-AllowColumnResize="false" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Width_NoAddNewRow_Paging"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    PageSize="10"
+    AllowPaging="true"     
+    AllowCustomPaging="true"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="false"
+    ClientSettings-KeyboardNavigationSettings-FocusKey ="G"
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    ClientSettings-Selecting-AllowRowSelect="true"    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false" 
+    onkeydown="NoEvent();">
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Width_Height"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px" 
+    AllowPaging="false"     
+    AllowCustomPaging="false"
+    GridLines="both" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText="" 
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="false"
+    ClientSettings-KeyboardNavigationSettings-FocusKey ="G"
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-UseStaticHeaders="false"
+    ClientSettings-Selecting-AllowRowSelect="true"    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false" 
+    >
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_Max_Width_NoAddRow"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="97%"
+    
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="true"
+    ClientSettings-KeyboardNavigationSettings-FocusKey ="G"
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false" 
+    onkeydown="NoEvent();">
+</telerik:RadGrid>
+
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_Max_Width_NoAddRow_1"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="97%"
+    
+    GridLines="Both" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="true"
+    ClientSettings-KeyboardNavigationSettings-FocusKey ="G"
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false" 
+    onkeydown="NoEvent();">
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Reports"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+   
+    
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+     
+   >
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_Export"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Times New Roman"
+    Font-Size="11px"
+    
+    
+    
+    GridLines="Both" 
+    PagerStyle-Visible="true" 
+    MasterTableView-NoMasterRecordsText=""
+    
+    
+    MasterTableView-TableLayout="Auto"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="true"
+    ClientSettings-KeyboardNavigationSettings-FocusKey ="G"
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    ClientSettings-Selecting-AllowRowSelect="false"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false" 
+     >
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_ForExport"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="8px"
+    
+    Width="97%"    
+    GridLines="Both" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "true"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle" 
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="true" 
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false" 
+    
+    >
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_WT_HW"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="8px"
+    
+   
+    GridLines="Both" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle" 
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="true" 
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false" 
+    
+    >
+</telerik:RadGrid>
+
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_ForExport_AutoColumn"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="8px"
+    
+    Width="97%"    
+    GridLines="both" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle" 
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="true" 
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="false" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false" 
+    
+    >
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_Max_Width_NoAddRow_New"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    Width="97%"
+    
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="true"
+    ClientSettings-KeyboardNavigationSettings-FocusKey ="G"
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false" 
+    onkeydown="NoEvent();">
+</telerik:RadGrid>
+
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_Max_Width_NoAddRow_ok"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="97%"
+    
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="true"
+    ClientSettings-KeyboardNavigationSettings-FocusKey ="G"
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false" 
+    onkeydown="NoEvent();">
+</telerik:RadGrid>
+
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_NoAddRow_WithShortCut"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="99%"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"    
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    ClientSettings-ClientEvents-OnGridCreated="GetGridObject"
+    ClientSettings-ClientEvents-OnActiveRowChanged="SetItemCode"
+    ClientSettings-ClientEvents-OnRowClick="SetItemCode"
+        
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="99%"
+    Height="260px"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false"
+    
+    ClientSettings-ClientEvents-OnKeyPress="UpdateClick" 
+    ClientSettings-ClientEvents-OnGridCreated="GetGridObject"
+    ClientSettings-ClientEvents-OnActiveRowChanged="SetItemCode"
+    ClientSettings-ClientEvents-OnRowClick="SetItemCode"
+    >
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Max"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="100%"
+    Height="260px"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_AutoResizeFalse"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="100%"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="false"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle ="false"
+    ClientSettings-KeyboardNavigationSettings-FocusKey ="G"
+    ClientSettings-Scrolling-AllowScroll="false"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="false"
+    ClientSettings-Selecting-AllowRowSelect="false"
+    
+    ClientSettings-Resizing-AllowColumnResize="false" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+
+<telerik:RadNumericTextBox 
+    Skin="PagesSkin" 
+    SkinID="Pages_Tiny_TextBox_For_RecordCount"
+    EnableEmbeddedSkins="false"
+    runat="server"  
+    Width="50px" 
+    Font-Names="Tahoma"
+    Font-Size="11px"    
+    ForeColor="Black"
+    MinValue="1"
+    MaxValue="2147483647"    
+    OnKeyDown="HandleKeyDown_Record_Count_Changed()"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    NumberFormat-DecimalDigits="0" 
+    NumberFormat-AllowRounding="false" 
+    NumberFormat-GroupSeparator="" 
+    NumberFormat-DecimalSeparator=" "
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadNumericTextBox 
+    Skin="PagesSkin" 
+    SkinID="Pages_Tiny_TextBox"
+    OnKeyDown="HandleKeyDown_For_NegativeSign()"
+    EnableEmbeddedSkins="false"
+    runat="server"  
+    Width="25%" 
+    Font-Names="Tahoma"
+    Font-Size="11px"    
+    ForeColor="Black"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadNumericTextBox 
+    Skin="PagesSkin" 
+    SkinID="Pages_Tiny_TextBox_For_Byte"
+    OnKeyDown="HandleKeyDown_For_NegativeSign()"
+    EnableEmbeddedSkins="false"
+    runat="server"  
+    Width="25%" 
+    Font-Names="Tahoma"
+    Font-Size="11px"    
+    ForeColor="Black"
+    
+    MaxValue = "255"
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadNumericTextBox
+    runat="server"  
+    Width="80%" 
+    SkinID="Pages_Text_Mid"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    OnKeyDown="HandleKeyDown_For_NegativeSign()"
+    EnableEmbeddedSkins="false"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+
+<telerik:RadNumericTextBox
+    runat="server"  
+    SkinID="Pages_Text_WithOutWidth"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    OnKeyDown="HandleKeyDown_For_NegativeSign()"
+    EnableEmbeddedSkins="false"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+
+<telerik:RadNumericTextBox
+    runat="server"   
+    SkinID="Pages_Text_Mid_WithoutWidth"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    OnKeyDown="HandleKeyDown_For_NegativeSign()"
+    EnableEmbeddedSkins="false"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+
+<telerik:RadNumericTextBox
+    runat="server"  
+    Width="92.5%" 
+    SkinID="Pages_Text"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    OnKeyDown="HandleKeyDown_For_NegativeSign()"
+    EnableEmbeddedSkins="false"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadNumericTextBox 
+    Skin="PagesSkin" 
+    SkinID="Pages_Tiny_TextBox_AllowNegativeValues"
+    EnableEmbeddedSkins="false"
+    runat="server"  
+    Width="25%" 
+    Font-Names="Tahoma"
+    Font-Size="11px"    
+    ForeColor="Black"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadNumericTextBox
+    runat="server"  
+    Width="80%" 
+    SkinID="Pages_Text_Mid_AllowNegativeValues"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadNumericTextBox
+    runat="server"  
+    Width="92.5%" 
+    SkinID="Pages_Text_AllowNegativeValues"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="100%" 
+    SkinID="Pages_Text_ReadOnly_Max"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    BackColor = "#DBEAF0"
+    BorderColor = "#00628B"
+    OnKeyDown="HandleKeyDown_For_ReadOnlyText()"
+    >
+</telerik:RadTextBox>
+<telerik:RadTextBox 
+    runat="server"  
+    SkinID="Pages_Text_ReadOnly_WidthoutWidth"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    BackColor = "#DBEAF0"
+    BorderColor = "#00628B"
+    OnKeyDown="HandleKeyDown_For_ReadOnlyText()"
+    >
+</telerik:RadTextBox>
+<telerik:RadTextBox 
+    runat="server"  
+    SkinID="Pages_Text_Withoutwidth"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false">
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="84%" 
+    SkinID="Pages_Text_ReadOnly"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    BackColor = "#DBEAF0"
+    BorderColor = "#00628B"
+    OnKeyDown="HandleKeyDown_For_ReadOnlyText()"
+    >
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="80%" 
+    SkinID="Pages_Text_ReadOnly_Mid"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    BackColor = "#DBEAF0"
+    BorderColor = "#00628B"
+    OnKeyDown="HandleKeyDown_For_ReadOnlyText()"
+    
+    >
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="70%" 
+    SkinID="Pages_Text_ReadOnly_Mid_Width"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    BackColor = "#DBEAF0"
+    BorderColor = "#00628B"
+    OnKeyDown="HandleKeyDown_For_ReadOnlyText()"
+    
+    >
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="80%" 
+    SkinID="Pages_Text_Mid"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    
+    >
+</telerik:RadTextBox>
+<asp:TextBox 
+    runat="server"  
+    Width="80%" 
+    SkinID="Pages_Text_Mid"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"    
+    >
+</asp:TextBox >
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="83%" 
+    SkinID="Pages_Text_Tiny"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    
+    >
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="92.5%" 
+    SkinID="Pages_Text"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    
+    >
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="95%" 
+    SkinID="Pages_Text_Desc_Remark_Equal"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    
+    >
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="95%" 
+    SkinID="Pages_Text_Remark"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin"    
+    TextMode = "MultiLine"
+    EnableEmbeddedSkins="false"
+    
+    >
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    SkinID="Pages_Text_Remark_WithoutWidth"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin"    
+    TextMode = "MultiLine"
+    EnableEmbeddedSkins="false"
+    
+    >
+</telerik:RadTextBox>
+
+<telerik:RadComboBox
+    runat="server"  
+    SkinID="Pages_Combo_WithoutWidth"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    >
+</telerik:RadComboBox>
+
+<telerik:RadComboBox
+    runat="server"  
+    Width="80.5%" 
+    SkinID="Pages_Combo"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    >
+</telerik:RadComboBox>
+
+<telerik:RadComboBox
+    runat="server"  
+    Width="54%" 
+    SkinID="Pages_Combo_Mid"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false">
+</telerik:RadComboBox>
+
+<telerik:RadDatePicker
+    runat="server"  
+    Width="84%" 
+    SkinID="Pages_DTP"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Calendar-ClientEvents-OnDateSelected="SetDTPFocus"
+    Skin="PagesSkin" 
+    DateInput-DisabledStyle-ForeColor="Black"
+    EnableEmbeddedSkins="false">
+<DateInput DateFormat="dd-MM-yyyy" DisplayDateFormat="dd-MM-yyyy" runat="server"> </DateInput>
+</telerik:RadDatePicker>
+
+<telerik:RadDatePicker
+    runat="server"
+    SkinID="Pages_DTP_WW"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Calendar-ClientEvents-OnDateSelected="SetDTPFocus"
+    Skin="PagesSkin" 
+    DateInput-DisabledStyle-ForeColor="Black"
+    EnableEmbeddedSkins="false">
+<DateInput DateFormat="dd-MM-yyyy" DisplayDateFormat="dd-MM-yyyy" runat="server"> </DateInput>
+</telerik:RadDatePicker>
+
+
+<telerik:RadDateTimePicker
+    runat="server"  
+    Width="84%" 
+    SkinID="Pages_DTP_DT"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Calendar-ClientEvents-OnDateSelected="SetDTPFocus"
+    Skin="PagesSkin" 
+    DateInput-DisabledStyle-ForeColor="Black"
+     
+    EnableEmbeddedSkins="false">
+<DateInput DateFormat="dd-MM-yyyy HH:mm" DisplayDateFormat="dd-MM-yyyy HH:mm" runat="server"> </DateInput>
+</telerik:RadDateTimePicker>
+
+<telerik:RadDateTimePicker
+    runat="server"  
+    Width="65%" 
+    SkinID="Pages_DTP_DT_Mid"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Calendar-ClientEvents-OnDateSelected="SetDTPFocus"
+    Skin="PagesSkin" 
+    DateInput-DisabledStyle-ForeColor="Black"
+    EnableEmbeddedSkins="false">
+<DateInput DateFormat="dd-MM-yyyy HH:mm" DisplayDateFormat="dd-MM-yyyy HH:mm" runat="server"> </DateInput>
+</telerik:RadDateTimePicker>
+
+<telerik:RadDateTimePicker
+    runat="server"  
+    Width="83%" 
+    SkinID="Pages_DTP_DT_Miid"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Calendar-ClientEvents-OnDateSelected="SetDTPFocus"
+    Skin="PagesSkin" 
+    DateInput-DisabledStyle-ForeColor="Black"
+    EnableEmbeddedSkins="false">
+<DateInput DateFormat="dd-MM-yyyy HH:mm" DisplayDateFormat="dd-MM-yyyy HH:mm" runat="server"> </DateInput>
+</telerik:RadDateTimePicker>
+
+
+
+<telerik:RadTimePicker
+    runat="server"  
+    Width="84%" 
+    MinDate="1-1-1900"
+    SkinID="Pages_DTP"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="PagesSkin" 
+    DateInput-DisabledStyle-ForeColor="Black"
+    EnableEmbeddedSkins="false">
+</telerik:RadTimePicker>
+
+
+
+<telerik:RadNumericTextBox
+    runat="server"  
+    Width="80%" 
+    SkinID="Pages_Text_ReadOnly"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    OnKeyDown="HandleKeyDown_For_ReadOnlyText()"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    
+    BackColor = "#DBEAF0"
+    BorderColor = "#00628B"
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadNumericTextBox
+    runat="server"  
+    Width="50%" 
+    SkinID="Pages_Text_ReadOnly_Min"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    OnKeyDown="HandleKeyDown_For_ReadOnlyText()"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    
+    BackColor = "#DBEAF0"
+    BorderColor = "#00628B"
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+<asp:CheckBox
+    runat="server" 
+    Font-Names="Tahoma"
+    SkinID="Pages_CheckBox_NotAvalilableSearchFieldIndicator"
+    Font-Size="11px"
+    ForeColor="Black"
+    Font-Italic="true">
+</asp:CheckBox>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_NoAddRow"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="99%"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"    
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_Width97%_NoAddRow"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="97%"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"    
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+
+
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_NoAddRow"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="99%"
+    Height="260px"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Max_NoAddRow"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="100%"
+    Height="260px"
+    
+    AllowPaging="false"
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+<%---------------- Pages ---------------------------------%> 
+
+
+
+<asp:Label 
+    runat="server" 
+    Font-Names="verdana"
+    Font-Size="11px"
+    ForeColor="Black"
+    Height="18px" 
+    BorderColor="#00628b"
+    BorderStyle="Solid"
+    BorderWidth="1px"
+    Width="80%" 
+    SkinID="Pages_Tiny_Label"
+    Skin="PagesSkin" 
+    EnableEmbeddedSkins="false"
+    >
+</asp:Label>
+
+<asp:Label 
+    runat="server" 
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Font-Bold="true" 
+    SkinID = "RequiredField"
+    >
+</asp:Label>
+
+<asp:Label 
+    runat="server" 
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    SkinID = "RequiredAndUniqueField"
+    Font-Bold="true" 
+    Font-Italic="true"
+    >
+</asp:Label>
+
+<asp:Label 
+    runat="server" 
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Font-Italic="true"
+    SkinID = "NotAvalilableSearchFieldIndicator"
+    >
+</asp:Label>
+
+<asp:Label 
+    runat="server" 
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="White"
+    SkinID = "ScreenInformation"
+    Font-Bold="true"
+    >
+</asp:Label>
+
+<asp:Label 
+    runat="server" 
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black">
+</asp:Label>
+
+<asp:Label 
+    runat="server" 
+    Font-Names="Tahoma"
+    SkinID="lblMessage"
+    Font-Size="11px"
+    ForeColor="Red">
+</asp:Label>
+
+<asp:HyperLink
+    runat="server" 
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    Font-Bold="true"
+    ForeColor="White"
+    CssClass="Help_CSS">
+</asp:HyperLink>
+
+<asp:CheckBox
+    runat="server" 
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black">
+</asp:CheckBox>
+
+<%--<asp:Button
+    runat="server" 
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black">
+</asp:Button>--%>
+
+<asp:TextBox
+    runat="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    BorderStyle="Solid" 
+    BorderWidth="1px">
+</asp:TextBox>
+
+<asp:TextBox
+    runat="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    SkinID="Logistic_Text_Mid"
+    BorderColor = "#97947F"
+    BorderStyle="Solid" 
+    BorderWidth="1px">
+</asp:TextBox>
+
+
+
+
+
+<%---------------- Finance ---------------------------------%> 
+
+<telerik:RadTabStrip
+    Skin="FinanceSkin"
+    SkinID="Finance_RadTabStrip_Mid"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="98%"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadTabStrip>    
+
+<telerik:RadTabStrip
+    Skin="FinanceSkin"
+    SkinID="Finance_RadTabStrip"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="99%"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadTabStrip>    
+
+<telerik:RadPageView
+    Skin="FinanceSkin"
+    SkinID="Finance_RadPageView_Mid"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="98%"
+    BorderStyle="Solid" 
+    BorderWidth="1px"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadPageView>
+
+<telerik:RadPageView
+    Skin="FinanceSkin"
+    SkinID="Finance_RadPageView"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="100%"
+    BorderStyle="Solid" 
+    BorderWidth="1px"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadPageView>
+
+<telerik:RadPageView
+    Skin="FinanceSkin"
+    SkinID="Finance_RadPageView_Without_Border"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="100%"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadPageView>
+
+<telerik:RadPageView
+    Skin="FinanceSkin"
+    SkinID="Finance_RadPageView_Mid_Without_Border"
+    EnableEmbeddedSkins="false"
+    runat="server"
+    Width="98%"
+    Font-Names="Tahoma"
+    Font-Size="11px">
+</telerik:RadPageView>
+
+<telerik:RadMultiPage
+    runat="server"
+    Width="99%"
+    SkinID="Finance_MultiPage"
+    BorderWidth="1px"
+    BorderColor="#00628B"
+    >
+</telerik:RadMultiPage>
+
+<telerik:RadGrid 
+    Skin="FinanceSkin"
+    SkinID="Finance_Grid_Without_Height"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="99%"
+    
+    AllowPaging="false" 
+    Financeize="10" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="FinanceSkin"
+    SkinID="Finance_Grid_Without_Height_Max_Width"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="99.8%"
+    
+    AllowPaging="false" 
+    Financeize="10" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="FinanceSkin"
+    SkinID="Finance_Grid"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="99%"
+    Height="260px"
+    
+    AllowPaging="false" 
+    Financeize="10" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+<telerik:RadGrid 
+    Skin="FinanceSkin"
+    SkinID="Finance_Grid_Max"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    
+    Width="99.8%"
+    Height="260px"
+    
+    AllowPaging="false" 
+    Financeize="10" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    
+    ClientSettings-AllowKeyboardNavigation="true"
+    
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="false"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+
+<telerik:RadNumericTextBox 
+    Skin="FinanceSkin" 
+    SkinID="Finance_Tiny_TextBox_For_RecordCount"
+    EnableEmbeddedSkins="false"
+    runat="server"  
+    Width="50px" 
+    Font-Names="Tahoma"
+    Font-Size="11px"    
+    ForeColor="Black"
+    MinValue="1"
+    OnKeyDown="HandleKeyDown_Record_Count_Changed()"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    NumberFormat-DecimalDigits="0" 
+    NumberFormat-AllowRounding="false" 
+    NumberFormat-GroupSeparator="" 
+    NumberFormat-DecimalSeparator=" "
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadNumericTextBox 
+    Skin="FinanceSkin" 
+    SkinID="Finance_Tiny_TextBox"
+    EnableEmbeddedSkins="false"
+    runat="server"  
+    Width="25%" 
+    Font-Names="Tahoma"
+    Font-Size="11px"    
+    ForeColor="Black"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadNumericTextBox
+    runat="server"  
+    Width="80%" 
+    SkinID="Finance_Text_Mid"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="FinanceSkin" 
+    EnableEmbeddedSkins="false"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadNumericTextBox
+    runat="server"  
+    Width="92.5%" 
+    SkinID="Finance_Text"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="FinanceSkin" 
+    EnableEmbeddedSkins="false"
+    
+    IncrementSettings-InterceptArrowKeys="false" 
+    IncrementSettings-InterceptMouseWheel="false"
+    >
+</telerik:RadNumericTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="87%" 
+    SkinID="Finance_Text_ReadOnly"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="FinanceSkin" 
+    EnableEmbeddedSkins="false"
+    BackColor = "#DBEAF0"
+    BorderColor = "#00628B"
+    OnKeyDown="HandleKeyDown_For_ReadOnlyText()"
+    >
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="80%" 
+    SkinID="Finance_Text_ReadOnly_Mid"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="FinanceSkin" 
+    EnableEmbeddedSkins="false"
+    BackColor = "#DBEAF0"
+    BorderColor = "#00628B"
+    OnKeyDown="HandleKeyDown_For_ReadOnlyText()"
+    
+    >
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="80%" 
+    SkinID="Finance_Text_Mid"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="FinanceSkin" 
+    EnableEmbeddedSkins="false"
+    
+    >
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="92.5%" 
+    SkinID="Finance_Text"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="FinanceSkin" 
+    EnableEmbeddedSkins="false"
+    
+    >
+</telerik:RadTextBox>
+
+<telerik:RadTextBox 
+    runat="server"  
+    Width="95%" 
+    SkinID="Finance_Text_Remark"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="FinanceSkin"    
+    TextMode = "MultiLine"
+    EnableEmbeddedSkins="false"
+    
+    >
+</telerik:RadTextBox>
+
+<telerik:RadComboBox
+    runat="server"  
+    Width="82%" 
+    SkinID="Finance_Combo"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="FinanceSkin" 
+    EnableEmbeddedSkins="false"
+    >
+</telerik:RadComboBox>
+
+<telerik:RadComboBox
+    runat="server"  
+    Width="54%" 
+    SkinID="Finance_Combo_Mid"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="FinanceSkin" 
+    EnableEmbeddedSkins="false">
+</telerik:RadComboBox>
+
+<telerik:RadDatePicker
+    runat="server"  
+    Width="84%" 
+    SkinID="Finance_DTP"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="FinanceSkin" 
+    EnableEmbeddedSkins="false">
+<DateInput DateFormat="dd-MM-yyyy" DisplayDateFormat="dd-MM-yyyy" runat="server"> </DateInput>
+</telerik:RadDatePicker>
+
+<telerik:RadTimePicker
+    runat="server"  
+    Width="84%" 
+    SkinID="Finance_DTP"
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    ForeColor="Black"
+    Skin="FinanceSkin" 
+    EnableEmbeddedSkins="false">
+</telerik:RadTimePicker>
+
+<asp:LinkButton 
+    Font-Names="Tahoma"
+    Font-Size="11px"
+    runat="server" 
+    ForeColor="#003851"
+    SkinID="Finance_Navigate_Button">
+</asp:LinkButton>
+
+
+<asp:Label 
+    runat="server" 
+   
+    SkinID="LoginCaption"
+    Font-Size="15px"
+    >
+</asp:Label>
+
+
+
+<%---------------- Finance ---------------------------------%>
+
+<%--Start...Srinivas--%>
+<telerik:RadGrid 
+    Skin="PagesSkin"
+    SkinID="Pages_Grid_Without_Height_ForLiveQuery"
+    EnableEmbeddedSkins="false"
+    runat ="server"
+    Font-Names="Cambria"
+    Font-Size="11px"
+    
+    Width="97%"
+    
+    AllowPaging="false" 
+    AllowCustomPaging="false"
+    GridLines="None" 
+    PagerStyle-Visible="false"
+    AutoGenerateColumns = "false"
+    MasterTableView-NoMasterRecordsText=""
+    
+    MasterTableView-Width="100%"
+    MasterTableView-TableLayout="Fixed"
+    MasterTableView-EditMode="InPlace"
+    MasterTableView-HeaderStyle-HorizontalAlign="Center"
+    MasterTableView-HeaderStyle-VerticalAlign="Middle"
+    MasterTableView-HeaderStyle-Font-Size="18px"
+    MasterTableView-HeaderStyle-Font-Name="Cambria"
+    MasterTableView-HeaderStyle-Font-Bold="true"
+
+    ClientSettings-AllowKeyboardNavigation="true"        
+    ClientSettings-Scrolling-AllowScroll="true"
+    ClientSettings-Scrolling-EnableVirtualScrollPaging="false"
+    ClientSettings-Scrolling-SaveScrollPosition="true"
+    ClientSettings-Scrolling-UseStaticHeaders="true"
+    
+    ClientSettings-Selecting-AllowRowSelect="true"
+    
+    ClientSettings-KeyboardNavigationSettings-FocusKey="G"
+    ClientSettings-KeyboardNavigationSettings-InitInsertKey="H"
+    ClientSettings-KeyboardNavigationSettings-AllowActiveRowCycle="true"
+    ClientSettings-KeyboardNavigationSettings-EnableKeyboardShortcuts="true"
+    
+    ClientSettings-ClientEvents-OnKeyPress="UpdateClick" 
+    ClientSettings-ClientEvents-OnGridCreated="GetGridObject"
+    ClientSettings-ClientEvents-OnActiveRowChanged="SetItemCode"
+    ClientSettings-ClientEvents-OnRowClick="SetItemCode"
+        
+    ClientSettings-Resizing-AllowColumnResize="true" 
+    ClientSettings-Resizing-ResizeGridOnColumnResize="false">
+</telerik:RadGrid>
+<%--End...Srinivas--%>

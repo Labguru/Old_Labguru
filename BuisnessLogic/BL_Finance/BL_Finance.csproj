@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{7DAB0BD4-F822-4DF0-AD1C-F4D61D3068A1}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BL_Finance</RootNamespace>
+    <AssemblyName>BL_Finance</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="FI_ACC_MAccountGroup.cs" />
+    <Compile Include="FI_ACC_MExchangeRate.cs" />
+    <Compile Include="FI_ACC_MGeneralLedgerAccount.cs" />
+    <Compile Include="FI_ACC_MGeneralLedgerAccount_CompanyConfiguration.cs" />
+    <Compile Include="FI_ACC_MItemAccountDefinition.cs" />
+    <Compile Include="FI_ACC_MPayTerm.cs" />
+    <Compile Include="Finance.cs" />
+    <Compile Include="FI_ACC_MBankCashAccountDefinition.cs" />
+    <Compile Include="FI_ACC_MCustomerGroupAccountDefination.cs" />
+    <Compile Include="FI_ACC_MGroupTCDDetail.cs" />
+    <Compile Include="FI_Acc_MPostingAccountDefination.cs" />
+    <Compile Include="FI_ACC_MTCD.cs" />
+    <Compile Include="FI_ACC_MTCDSlabDetail.cs" />
+    <Compile Include="FI_ACC_MVoucherSetting.cs" />
+    <Compile Include="FI_ACC_TJournalVouchers.cs" />
+    <Compile Include="FI_ACC_MSupplierGroupAccountDefination.cs" />
+    <Compile Include="FI_ACC_MTCDAccountDefination.cs" />
+    <Compile Include="FI_ACC_TContra.cs" />
+    <Compile Include="FI_ACC_TCreateInitialBalances.cs" />
+    <Compile Include="Fi_acc_TPageLockingSystem.cs" />
+    <Compile Include="FI_ACC_TPurchaseAccountDefination.cs" />
+    <Compile Include="FI_ACC_TRecurringVoucherTemplate.cs" />
+    <Compile Include="FI_ACC_MChartOfAccount.cs" />
+    <Compile Include="FI_ACC_TVoucher.cs" />
+    <Compile Include="FI_ACC_TYearEndProcess.cs" />
+    <Compile Include="FI_TYearEndProcess.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BL_Common\BL_Common.csproj">
+      <Project>{079f8665-cc61-4289-a628-3450b2228658}</Project>
+      <Name>BL_Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BL_General\BL_General.csproj">
+      <Project>{e29f3850-e363-4af3-bc01-ebba8f545d3a}</Project>
+      <Name>BL_General</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

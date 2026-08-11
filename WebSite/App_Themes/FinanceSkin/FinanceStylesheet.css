@@ -1,0 +1,2070 @@
+﻿a[disabled]{color:Gray;}
+body{background-color:#dbeaf0;}
+.Screen_HeaderTable{background-color:#00628b;height:30px;width :100%;}
+.Screen_Information{width:70%;vertical-align:middle;text-align:center;margin: 5px;}
+.Screen_HeaderInformation{cursor:default;}
+.Screen_DataHistory_Image{cursor:pointer;}
+.Screen_Help{width:8%;background:url('../../Image/Finance_Screen_Help_Background.gif')  repeat;}
+.Control_Holder_Head{width: 100%;margin: 0px;overflow: hidden;}
+h3.trigger{padding:0px 0px 2px 5px;margin:0px;line-height: 20px;width: 100%;font-family:Tahoma;font-size:11px;color:#FFF;font-weight:bold;float: left;background:url('../../Image/Finance_Section_Background.gif') repeat-x;border:none;cursor:url('../Image/Mouse_Pointer.cur');}
+h3.trigger a{color:#003851;font-style:normal;display: block;border:none;}
+h3.trigger:hover{border:none;background:url('../../Image/Finance_Section_background_OnHover.gif') repeat-x;}
+h3.trigger a:hover{border:none;background:url('../../Image/Finance_Section_background_OnHover.gif') repeat-x;color:White;}
+h3.active{background:url('../../Image/Finance_Section_background_OnHover.gif')  repeat-x;border:none;}
+h3.active a{color:White;}
+.Control_Holder{overflow: hidden;clear: both;}
+.PanelTable{margin:5px;width:99%;font-family:Tahoma;font-size:11px;color:Black;table-layout:fixed;}
+.PanelTable_1{margin-left:5px;font-family:Tahoma;font-size:11px;color:Black;table-layout:fixed;width:99%;}
+.TD1{width:12%;}
+.TD2{width:21%;}
+.TD3{width:12%;}
+.TD4{width:22%;}
+.TD5{width:12%;}
+.TD6{width:21%;}
+.TD1_1{width:10%;}
+.TD1_2{width:15%;}
+.TD1_3{width:10%;}
+.TD1_4{width:15%;}
+.TD1_5{width:10%;}
+.TD1_6{width:15%;}
+.TD1_7{width:10%;}
+.TD1_8{width:15%;}
+.trWidth{width:35%;}
+.Button{font-family:Tahoma;border-style: none;border-color: inherit;border-width: medium;bottom: 0;right: 0;background: transparent url('../../Image/Operation_Button.gif') no-repeat left center;height:25px;font-style:oblique;}
+.Button:hover{font-family:Tahoma;background: transparent url('../../Image/Operation_Button_MouseOver.gif') no-repeat left center;font-weight:bold;font-style:italic;}
+.Button_Small{font-family:Tahoma;border-style: none;border-color: inherit;border-width: medium;bottom: 0;right: 0;background: transparent url('../../Image/Operation_Button_Middle.gif') no-repeat left center;height:20px;width:5%;font-style:oblique;}
+.Button_Small:hover{font-family:Tahoma;background: transparent url('../../Image/Operation_Button_MouseOver_Middle.gif') no-repeat left center;font-weight:bold;font-style:italic;}
+.OperationButton_Table{margin:3px;width:99%;font-family:Tahoma;font-size:11px;background-color:#C1DCE6;table-layout:fixed;text-align:center;vertical-align:middle;}
+.Operation_Button{font-family:Tahoma;font-size:11px;font-style:italic;border-style: none;border-color: inherit;background: transparent;cursor:pointer;color:#003851;}
+.Operation_Button:disabled{color:Gray;}
+.Operation_Button:hover{font-family:Tahoma;font-size:11px;font-weight:bold;font-style:italic;}
+.RecordLable{Height:12px;vertical-align:middle;}
+.Navigation_Button{border-style: none;border-color: inherit;border-width: medium;bottom: 0;right: 0;background: transparent url('../../Image/Navigation_Button.gif') no-repeat left center;}
+.Asp_TextBox{border: Solid 1px #dbeaf0;}
+.calendar A:link{text-decoration: none;}
+.calendar A:visited{text-decoration: none;}
+.calendar A:hover{text-decoration: none;font-weight: bold;}
+/*---------------------------------------------------Rad ComboBox -------------------------------------------*/
+.RadComboBox_FinanceSkin,
+.RadComboBox_FinanceSkin .rcbInput,
+.RadComboBoxDropDown_FinanceSkin
+{
+	font: 11px Tahoma; /* Changes by trupti */
+	color: #000;        /* #333 Changes by trupti */
+}
+
+/* combobox */
+
+.RadComboBox_FinanceSkin .rcbInputCellLeft,
+.RadComboBox_FinanceSkin .rcbInputCellRight,
+.RadComboBox_FinanceSkin .rcbArrowCellLeft,
+.RadComboBox_FinanceSkin .rcbArrowCellRight
+{
+	background-image: url('ComboBox/rcbSprite.png');
+}
+
+* html .RadComboBox_FinanceSkin .rcbInputCellLeft,
+* html .RadComboBox_FinanceSkin .rcbInputCellRight,
+* html .RadComboBox_FinanceSkin .rcbArrowCellLeft,
+* html .RadComboBox_FinanceSkin .rcbArrowCellRight
+{
+	background-image: url('ComboBox/rcbSpriteIE6.png');
+}
+
+.RadComboBox_FinanceSkin td.rcbInputCellLeft { background-position: 0 0; }
+.RadComboBox_FinanceSkin td.rcbInputCellRight { background-position: 100% 0; }
+
+.RadComboBox_FinanceSkin .rcbHovered .rcbInputCellLeft { background-position: 0 0; }
+.RadComboBox_FinanceSkin .rcbHovered .rcbInputCellRight { background-position: 100% 0; }
+
+.RadComboBox_FinanceSkin .rcbFocused .rcbInputCellLeft { background-position: 0 0; }
+.RadComboBox_FinanceSkin .rcbFocused .rcbInputCellRight { background-position: 100% 0; }
+
+.RadComboBox_FinanceSkin .rcbHovered .rcbReadOnly td.rcbInputCellLeft { background-position: 0 -22px; }
+.RadComboBox_FinanceSkin .rcbHovered .rcbReadOnly td.rcbInputCellRight { background-position: 100% -22px; }
+
+.RadComboBox_FinanceSkin .rcbFocused .rcbReadOnly td.rcbInputCellLeft { background-position: 0 -44px; }
+.RadComboBox_FinanceSkin .rcbFocused .rcbReadOnly td.rcbInputCellRight { background-position: 100% -44px; }
+
+.RadComboBox_FinanceSkin .rcbInputCell .rcbEmptyMessage
+{
+	color: #666;
+}
+
+.RadComboBox_FinanceSkin .rcbHovered .rcbInputCell .rcbInput
+{
+	color: #333;     /* #000 Changes by trupti */
+}
+
+.RadComboBox_FinanceSkin td.rcbArrowCellLeft { background-position: -18px -88px; }
+.RadComboBox_FinanceSkin td.rcbArrowCellRight { background-position: 0 -88px; }
+
+.RadComboBox_FinanceSkin .rcbHovered .rcbArrowCellLeft { background-position: -54px -88px; }
+.RadComboBox_FinanceSkin .rcbHovered .rcbArrowCellRight { background-position: -36px -88px; }
+
+.RadComboBox_FinanceSkin .rcbFocused .rcbArrowCellLeft { background-position: -90px -88px; }
+.RadComboBox_FinanceSkin .rcbFocused .rcbArrowCellRight { background-position: -72px -88px; }
+
+.RadComboBox_FinanceSkin td.rcbArrowCellHidden,
+.RadComboBox_FinanceSkin .rcbHovered td.rcbArrowCellHidden,
+.RadComboBox_FinanceSkin .rcbFocused td.rcbArrowCellHidden { background-position: -15px -88px; }
+
+.RadComboBox_FinanceSkin .rcbHovered .rcbReadOnly td.rcbArrowCellHidden { background-position: -51px -88px; }
+.RadComboBox_FinanceSkin .rcbFocused .rcbReadOnly td.rcbArrowCellHidden { background-position: -87px -88px; }
+
+/* Read-only styles */
+
+.RadComboBox_FinanceSkin .rcbReadOnly td.rcbArrowCellLeft { background-position: -18px -88px; }
+.RadComboBox_FinanceSkin .rcbReadOnly td.rcbArrowCellRight { background-position: -2px -88px; }
+
+.RadComboBox_FinanceSkin .rcbHovered .rcbReadOnly .rcbArrowCellLeft { background-position: -54px -88px; }
+.RadComboBox_FinanceSkin .rcbHovered .rcbReadOnly .rcbArrowCellRight { background-position: -38px -88px; }
+
+.RadComboBox_FinanceSkin .rcbFocused .rcbReadOnly .rcbArrowCellLeft { background-position: -90px -88px; }
+.RadComboBox_FinanceSkin .rcbFocused .rcbReadOnly .rcbArrowCellRight { background-position: -74px -88px; }
+
+.RadComboBox_FinanceSkin .rcbReadOnly td.rcbArrowCellHidden { background-position: -15px -88px; }
+.RadComboBox_FinanceSkin .rcbHovered .rcbReadOnly td.rcbArrowCellHidden { background-position: -51px -88px; }
+.RadComboBox_FinanceSkin .rcbFocused .rcbReadOnly td.rcbArrowCellHidden { background-position: -87px -88px; }
+
+/* dropdown */
+
+.RadComboBoxDropDown_FinanceSkin .rcbHeader,
+.RadComboBoxDropDown_FinanceSkin .rcbFooter,
+.RadComboBoxDropDown_FinanceSkin .rcbMoreResults a
+{
+	background-image: url('ComboBox/rcbSprite.png');
+}
+
+* html .RadComboBoxDropDown_FinanceSkin .rcbHeader,
+* html .RadComboBoxDropDown_FinanceSkin .rcbFooter,
+* html .RadComboBoxDropDown_FinanceSkin .rcbMoreResults a
+{
+	background-image: url('ComboBox/rcbSpriteIE6.png');
+}
+
+.RadComboBoxDropDown_FinanceSkin
+{
+	background: #fff;
+	border-color: #00628b; /*changes done by trupti combo drop down oter border*/
+	color: #000;
+}
+
+.RadComboBoxDropDown_FinanceSkin .rcbHeader,
+.RadComboBoxDropDown_FinanceSkin .rcbFooter
+{
+	background-color: #f1f2f4;
+	background-position: 0 -110px;
+}
+
+.RadComboBoxDropDown_FinanceSkin .rcbHeader
+{
+	border-bottom-color: #d5d5d5;
+}
+
+.RadComboBoxDropDown_FinanceSkin .rcbFooter
+{
+	border-top-color: #d5d5d5;
+}
+
+.RadComboBoxDropDown_FinanceSkin .rcbItem em
+{
+	background: #e5e5e5;
+}
+
+.RadComboBoxDropDown_FinanceSkin .rcbHovered
+{
+	background: #00628b; /*trupti item selection color*/
+	color: #fff;
+}
+
+.RadComboBoxDropDown_FinanceSkin .rcbSeparator
+{
+    background: #ffeec2;
+    color: #000;
+}
+
+.RadComboBox_FinanceSkin .rcbDisabled .rcbInputCell .rcbInput,
+.RadComboBoxDropDown_FinanceSkin .rcbDisabled
+{
+	color: #8d8d8d;
+}
+
+.RadComboBox_FinanceSkin .rcbDisabled td.rcbInputCellLeft { background-position: 0 -66px; }
+.RadComboBox_FinanceSkin .rcbDisabled td.rcbInputCellRight { background-position: 100% -66px; }
+.RadComboBox_FinanceSkin .rcbDisabled td.rcbArrowCellLeft { background-position: -126px -88px; }
+.RadComboBox_FinanceSkin .rcbDisabled td.rcbArrowCellRight { background-position: -108px -88px; }
+.RadComboBox_FinanceSkin .rcbDisabled .rcbReadOnly td.rcbArrowCellRight { background-position: -110px -88px; }
+.RadComboBox_FinanceSkin table.rcbDisabled td.rcbArrowCellHidden,
+.RadComboBox_FinanceSkin .rcbDisabled .rcbReadOnly td.rcbArrowCellHidden { background-position: -123px -88px; }
+
+.RadComboBoxDropDown_FinanceSkin .rcbLoading
+{
+	background: #f0f0f0;
+}
+
+.RadComboBoxDropDown_FinanceSkin .rcbMoreResults
+{
+	border-top-color: #6a8ccb;
+	background-color: #fff;
+	color: #8d8d8d;
+}
+
+.RadComboBoxDropDown_FinanceSkin .rcbMoreResults a
+{
+	background-position: -157px -94px;
+}
+/*---------------------------------------------------Rad ComboBox -------------------------------------------*/
+
+/*---------------------------------------------------Rad TextBox -------------------------------------------*/
+
+/*global*/
+
+.RadInput_FinanceSkin,
+.RadInputMgr_FinanceSkin
+{
+	font:11px Tahoma;
+}
+
+/*textbox states*/
+
+html body .RadInput_FinanceSkin .riTextBox,
+html body .RadInputMgr_FinanceSkin
+{
+    border-color:#C1DCE6; /* #c3d9f9 changes done by trupti*/
+	background:#fff;
+	color:#000;
+	font:11px Tahoma;
+}
+
+html body .RadInput_FinanceSkin .riEmpty,
+html body .RadInput_Empty_FinanceSkin
+{
+	color:#8d8d8d;
+}
+
+html body .RadInput_FinanceSkin .riHover,
+html body .RadInput_Hover_FinanceSkin,
+html body .RadInput_FinanceSkin .riFocused,
+html body .RadInput_Focused_FinanceSkin
+{
+	border-color:#00628b; /* #305090 changes done by trupti*/
+}
+
+html body .RadInput_FinanceSkin .riRead,
+html body .RadInput_Read_FinanceSkin
+{
+	border-color:#ccdbed;
+}
+
+html body .RadInput_FinanceSkin .riDisabled,
+html body .RadInput_Disabled_FinanceSkin
+{
+	border-color:#C1DCE6; /* #ccdbed changes done by trupti*/
+	color:#8d8d8d;
+	cursor:default;
+}
+
+html body .RadInput_FinanceSkin .riError,
+html body .RadInput_Error_FinanceSkin
+{
+	border-color:#b32d34 #dc643f #ea8541;
+	background:#fff 100% -298px no-repeat url('Input/sprite.gif');
+	color:#b32d34;
+}
+
+.RadForm.rfdTextbox .RadInput_FinanceSkin .riError[type="text"],
+.RadForm.rfdTextbox .RadInput_Error_FinanceSkin[type="text"]
+{
+	border-color:#b32d34 #dc643f #ea8541;
+	background:#fff 100% -298px no-repeat url('Input/sprite.gif');
+	color:#b32d34;
+}
+
+html body .RadInput_FinanceSkin .riNegative,
+html body .RadInput_Negative_FinanceSkin
+{
+	color:#565656;
+}
+
+/*buttons*/
+
+.RadInput_FinanceSkin a
+{
+	background:transparent no-repeat url('Input/sprite.gif');
+}
+
+/*go*/
+
+.RadInput_FinanceSkin .riBtn a
+{
+	width:20px;
+	height:18px;
+	line-height:18px;
+	background-position:3px 5px;
+}
+
+.RadInput_FinanceSkin .riBtn a:hover
+{
+	background-position:3px -45px;
+}
+
+/*spin*/
+
+.RadInput_FinanceSkin .riSpin a
+{
+	width:15px;
+	height:7px;
+	line-height:7px;
+}
+
+.RadInput_FinanceSkin .riUp
+{
+	background-position:4px -98px;
+}
+
+.RadInput_FinanceSkin .riUp:hover
+{
+	background-position:4px -148px;
+}
+
+.RadInput_FinanceSkin a.riDown
+{
+	background-position:4px -199px;
+}
+
+.RadInput_FinanceSkin a.riDown:hover
+{
+	background-position:4px -249px;
+}
+
+/*label*/
+
+.RadInput_FinanceSkin .riLabel
+{
+	color:#000;
+}
+
+/*---------------------------------------------------Rad TextBox -------------------------------------------*/
+
+/*---------------------------------------------------Rad Grid -------------------------------------------*/
+
+/*global*/
+
+.RadGrid_FinanceSkin
+{
+    border:1px solid #3b84aa; /* grid outer border changes done by trupti */
+    background:#fff;
+    color:#000;
+}
+
+.RadGrid_FinanceSkin,
+.RadGrid_FinanceSkin .rgMasterTable,
+.RadGrid_FinanceSkin .rgDetailTable,
+.RadGrid_FinanceSkin .rgGroupPanel table,
+.RadGrid_FinanceSkin .rgCommandRow table,
+.RadGrid_FinanceSkin .rgEditForm table,
+.RadGrid_FinanceSkin .rgPager table,
+.GridToolTip_FinanceSkin
+{
+    font:11px/16px Tahoma;
+}
+
+.RadGrid_FinanceSkin .rgMasterTable,
+.RadGrid_FinanceSkin .rgDetailTable
+{
+    border-collapse:separate;
+}
+
+.RadGrid_FinanceSkin .rgRow,
+.RadGrid_FinanceSkin .rgAltRow,
+.RadGrid_FinanceSkin .rgHeader,
+.RadGrid_FinanceSkin .rgResizeCol,
+.RadGrid_FinanceSkin .rgPager,
+.RadGrid_FinanceSkin .rgGroupPanel,
+.RadGrid_FinanceSkin .rgGroupHeader
+{
+	cursor:default;
+}
+
+.RadGrid_FinanceSkin input[type="image"]
+{
+	cursor:pointer;
+}
+
+.RadGrid_FinanceSkin .rgRow td,
+.RadGrid_FinanceSkin .rgAltRow td,
+.RadGrid_FinanceSkin .rgEditRow td,
+.RadGrid_FinanceSkin .rgFooter td,
+.RadGrid_FinanceSkin .rgFilterRow td,
+.RadGrid_FinanceSkin .rgHeader,
+.RadGrid_FinanceSkin .rgResizeCol,
+.RadGrid_FinanceSkin .rgGroupHeader td
+{
+	padding-left:7px;
+	padding-right:7px;
+}
+
+.RadGrid_FinanceSkin .rgClipCells .rgHeader,
+.RadGrid_FinanceSkin .rgClipCells .rgFilterRow>td,
+.RadGrid_FinanceSkin .rgClipCells .rgRow>td,
+.RadGrid_FinanceSkin .rgClipCells .rgAltRow>td,
+.RadGrid_FinanceSkin .rgClipCells .rgEditRow>td,
+.RadGrid_FinanceSkin .rgClipCells .rgFooter>td
+{
+	overflow:hidden;
+}
+
+.RadGrid_FinanceSkin .rgHeader:first-child,
+.RadGrid_FinanceSkin th.rgResizeCol:first-child,
+.RadGrid_FinanceSkin .rgFilterRow>td:first-child,
+.RadGrid_FinanceSkin .rgRow>td:first-child,
+.RadGrid_FinanceSkin .rgAltRow>td:first-child
+{
+	border-left:0;
+	padding-left:8px;
+}
+
+.RadGrid_FinanceSkin .rgAdd,
+.RadGrid_FinanceSkin .rgRefresh,
+.RadGrid_FinanceSkin .rgEdit,
+.RadGrid_FinanceSkin .rgDel,
+.RadGrid_FinanceSkin .rgFilter,
+.RadGrid_FinanceSkin .rgPagePrev,
+.RadGrid_FinanceSkin .rgPageNext,
+.RadGrid_FinanceSkin .rgPageFirst,
+.RadGrid_FinanceSkin .rgPageLast,
+.RadGrid_FinanceSkin .rgExpand,
+.RadGrid_FinanceSkin .rgCollapse,
+.RadGrid_FinanceSkin .rgSortAsc,
+.RadGrid_FinanceSkin .rgSortDesc,
+.RadGrid_FinanceSkin .rgUpdate,
+.RadGrid_FinanceSkin .rgCancel,
+.RadGrid_FinanceSkin .rgUngroup,
+.RadGrid_FinanceSkin .rgExpXLS,
+.RadGrid_FinanceSkin .rgExpDOC,
+.RadGrid_FinanceSkin .rgExpPDF,
+.RadGrid_FinanceSkin .rgExpCSV
+{
+	width:16px;
+	height:16px;
+	border:0;
+	margin:0;
+	padding:0;
+	background-color:transparent;
+	background-image:url('Grid/sprite.gif');
+	background-repeat:no-repeat;
+	vertical-align:middle;
+	font-size:1px;
+	cursor:pointer;
+}
+
+.RadGrid_FinanceSkin .rgGroupItem input,
+.RadGrid_FinanceSkin .rgCommandRow img,
+.RadGrid_FinanceSkin .rgHeader input,
+.RadGrid_FinanceSkin .rgFilterRow img,
+.RadGrid_FinanceSkin .rgFilterRow input,
+.RadGrid_FinanceSkin .rgPager img
+{
+	vertical-align:middle;
+}
+
+/*header*/
+
+.RadGrid_FinanceSkin .rgHeaderDiv
+{
+	background:#d6e5f3 0 -7750px repeat-x url('Grid/sprite.gif');
+}
+.rgTwoLines .rgHeaderDiv
+{
+	background-position:0 -7250px;
+}
+
+.rgNoScrollImage .rgHeaderDiv
+{
+	background-image:none;
+}
+
+.RadGrid_FinanceSkin .rgHeader,
+.RadGrid_FinanceSkin th.rgResizeCol
+{
+	border:0;
+	/*border-left:1px solid #89aee5;
+	border-bottom:1px solid #5d8cc9;          trupti*/
+	border-left:1px solid #3b84aa;
+	border-bottom:1px solid #3b84aa;
+	padding-top:5px;
+	padding-bottom:4px;
+	/*background:0 -2300px repeat-x #7da5e0 url('Grid/sprite.gif');   trupti*/
+	background:0 -2300px repeat-x #3b84aa url('Grid/sprite.gif');
+	text-align:left;
+	font-weight:normal;
+}
+
+.RadGrid_FinanceSkin th.rgSorted
+{
+	background-color:#ef9718;
+	background-position:0 -2600px;
+}
+
+.RadGrid_FinanceSkin .rgHeader,
+.RadGrid_FinanceSkin .rgHeader a
+{
+    color:White; /*grid header font color changes done by trupti */
+    text-decoration:none;
+}
+
+.RadGrid_FinanceSkin .rgCheck
+{
+	height:15px;
+	margin-top:0;
+	margin-bottom:0;
+	padding:0;
+	cursor:default;
+}
+
+/*rows*/
+
+.RadGrid_FinanceSkin .rgRow td,
+.RadGrid_FinanceSkin .rgAltRow td,
+.RadGrid_FinanceSkin .rgEditRow td,
+.RadGrid_FinanceSkin .rgFooter td
+{
+	border:1px solid;
+	border-top:0;
+	border-right:0;
+	padding-top:4px;
+	padding-bottom:3px;
+}
+
+.RadGrid_FinanceSkin .rgRow td,
+.RadGrid_FinanceSkin .rgAltRow td
+{
+	/*border-color:#d0d7e5;          trupti*/
+	border-color:#3b84aa;
+}
+
+.RadGrid_FinanceSkin .rgRow .rgSorted,
+.RadGrid_FinanceSkin .rgAltRow .rgSorted
+{
+	background-color:#f2f2f2;
+}
+
+.RadGrid_FinanceSkin .rgSelectedRow .rgSorted,
+.RadGrid_FinanceSkin .rgActiveRow .rgSorted,
+.RadGrid_FinanceSkin .rgHoveredRow .rgSorted,
+.RadGrid_FinanceSkin .rgEditRow .rgSorted
+{
+	background-color:transparent;
+}
+
+.RadGrid_FinanceSkin .rgRow a,
+.RadGrid_FinanceSkin .rgAltRow a,
+.RadGrid_FinanceSkin .rgEditRow a,
+.RadGrid_FinanceSkin .rgFooter a,
+.RadGrid_FinanceSkin .rgEditForm a
+{
+	color:#000;
+}
+
+.RadGrid_FinanceSkin .rgSelectedRow
+{
+    background:#97b8e8 0 -3900px repeat-x url('Grid/sprite.gif');
+}
+*+html .RadGrid_FinanceSkin .rgSelectedRow .rgSorted{background-color:#97b8e8}
+* html .RadGrid_FinanceSkin .rgSelectedRow .rgSorted{background-color:#97b8e8}
+
+.RadGrid_FinanceSkin .rgActiveRow,
+.RadGrid_FinanceSkin .rgHoveredRow
+{
+    background:#ffd192 0 -2900px repeat-x url('Grid/sprite.gif');
+}
+*+html .RadGrid_FinanceSkin .rgActiveRow .rgSorted,
+*+html .RadGrid_FinanceSkin .rgHoveredRow .rgSorted{background-color:#ffd192}
+* html .RadGrid_FinanceSkin .rgActiveRow .rgSorted,
+* html .RadGrid_FinanceSkin .rgHoveredRow .rgSorted{background-color:#ffd192}
+
+.RadGrid_FinanceSkin .rgEditRow
+{
+	/*background:#c8dbf6;             trupti*/
+	background:White;
+}
+/**+html .RadGrid_LogisticSkin .rgEditRow .rgSorted{background-color:#c8dbf6}        trupti*/
+*+html .RadGrid_FinanceSkin .rgEditRow .rgSorted{background-color:White}
+/** html .RadGrid_FinanceSkin .rgEditRow .rgSorted{background-color:#c8dbf6}               trupti*/
+* html .RadGrid_FinanceSkin .rgEditRow .rgSorted{background-color:White}
+
+.RadGrid_FinanceSkin .rgSelectedRow td,
+.RadGrid_FinanceSkin .rgActiveRow td,
+.RadGrid_FinanceSkin .rgHoveredRow td,
+.RadGrid_FinanceSkin .rgEditRow td
+{
+	border-left:0;
+	padding-left:8px;
+}
+
+.RadGrid_FinanceSkin .rgSelectedRow td
+{
+	/*border-bottom-color:#002d96;                  trupti*/
+	border-bottom-color:#3b84aa;
+}
+
+.RadGrid_FinanceSkin .rgActiveRow td,
+.RadGrid_FinanceSkin .rgHoveredRow td
+{
+	/*border-color:#d0d7e5;                trupti*/
+	border-color:#3b84aa;
+}
+
+/*footer*/
+
+.RadGrid_FinanceSkin .rgFooterDiv,
+.RadGrid_FinanceSkin .rgFooter
+{
+	/*background:#d5e4f3 0 -6500px repeat-x url('Grid/sprite.gif');  trupti*/
+	background:#bcd1ee 0 -6500px repeat-x url('Grid/sprite.gif');
+}
+
+.RadGrid_FinanceSkin .rgFooter td
+{
+	border-width:1px 0;
+	/*border-color:#567db0 #fff #fff;           trupti */
+	border-color:#3b84aa #bcd1ee #bcd1ee;
+	padding-left:8px;
+}
+
+/*status*/
+
+.RadGrid_FinanceSkin .rgPager .rgStatus
+{
+	width:35px;
+	border:0;
+	border-top:1px solid;
+	border-right:1px solid;
+	border-color:#5d8cc9 #9cb9dc;
+	padding:3px;
+}
+
+.RadGrid_FinanceSkin .rgStatus div
+{
+	width:24px;
+	height:24px;
+	overflow:hidden;
+	border:0;
+	margin:0 auto;
+	padding:0;
+	background:transparent center center no-repeat url('Common/loading_small.gif');
+	text-indent:-2222px;
+}
+
+/*pager*/
+
+.RadGrid_FinanceSkin .rgPager
+{
+	background:#bcd1ee; /*Page footer changes done by trupti */
+}
+
+.RadGrid_FinanceSkin .rgPager td
+{
+	padding:0;
+}
+
+.RadGrid_FinanceSkin .rgPager .rgPagerCell
+{
+	border:0;
+	/*border-top:1px solid #5d8cc9;
+	border-left:1px solid #fff;        trupti*/
+    border-top:1px solid #bcd1ee;
+	border-left:1px solid #bcd1ee;
+	padding:6px 0 4px;
+}
+
+.RadGrid_FinanceSkin .rgWrap
+{
+	float:left;
+	padding:0 10px;
+	line-height:22px;
+	white-space:nowrap;
+}
+
+.RadGrid_FinanceSkin .rgArrPart1
+{
+	padding-right:0;
+}
+
+.RadGrid_FinanceSkin .rgArrPart2
+{
+	padding-left:0;
+}
+
+.RadGrid_FinanceSkin .rgInfoPart
+{
+	float:right;
+	color:#333;
+}
+
+.RadGrid_FinanceSkin .rgInfoPart strong
+{
+	font-weight:normal;
+	color:#000;
+}
+
+.RadGrid_FinanceSkin .rgArrPart1 img,
+.RadGrid_FinanceSkin .rgArrPart2 img
+{
+	margin:0 8px;
+}
+
+.RadGrid_FinanceSkin .rgPageFirst,
+.RadGrid_FinanceSkin .rgPagePrev,
+.RadGrid_FinanceSkin .rgPageNext,
+.RadGrid_FinanceSkin .rgPageLast
+{
+	width:17px;
+	height:22px;
+	vertical-align:top;
+}
+
+.RadGrid_FinanceSkin .NextPrev .rgPageFirst,
+.RadGrid_FinanceSkin .NextPrev .rgPagePrev,
+.RadGrid_FinanceSkin .NextPrev .rgPageNext,
+.RadGrid_FinanceSkin .NextPrev .rgPageLast
+{
+	vertical-align:middle;
+}
+
+.RadGrid_FinanceSkin .rgPageFirst
+{
+	margin:0 3px 0 0;
+	background-position:0 -548px;
+}
+.RadGrid_FinanceSkin .rgPageFirst:hover
+{
+	background-position:0 -598px;
+}
+.RadGrid_FinanceSkin .rgPagePrev
+{
+	margin:0 3px 0 0;
+	background-position:0 -698px;
+}
+.RadGrid_FinanceSkin .rgPagePrev:hover
+{
+	background-position:0 -748px;
+}
+.RadGrid_FinanceSkin .rgPageNext
+{
+	margin:0 0 0 3px;
+	background-position:0 -848px;
+}
+.RadGrid_FinanceSkin .rgPageNext:hover
+{
+	background-position:0 -898px;
+}
+.RadGrid_FinanceSkin .rgPageLast
+{
+	margin:0 0 0 3px;
+	background-position:0 -998px;
+}
+.RadGrid_FinanceSkin .rgPageLast:hover
+{
+	background-position:0 -1048px;
+}
+
+.RadGrid_FinanceSkin .rgPager .rgPagerButton
+{
+	height:22px;
+	border:1px solid #003c74;
+	margin:0 14px 0 0;
+	padding:0 4px 2px;
+	background:#ebe8e3 repeat-x 0 -1550px url('Grid/sprite.gif');
+	color:#000;
+	font:11px/12px Tahoma;
+	vertical-align:middle;
+	cursor:pointer;
+}
+
+.RadGrid_FinanceSkin .rgNumPart
+{
+	padding:0;
+}
+
+.RadGrid_FinanceSkin .NumericPages .rgNumPart
+{
+	padding:0 10px;
+}
+
+.RadGrid_FinanceSkin .rgNumPart a:hover,
+.RadGrid_FinanceSkin .rgNumPart a:hover span,
+.RadGrid_FinanceSkin .rgNumPart a.rgCurrentPage,
+.RadGrid_FinanceSkin .rgNumPart a.rgCurrentPage span
+{
+	background:no-repeat url('Grid/sprite.gif');
+}
+
+.RadGrid_FinanceSkin .rgNumPart a
+{
+	float:left;
+	margin:0;
+	padding:0 5px 0 0;
+	color:#000;
+	text-decoration:none;
+}
+
+.RadGrid_FinanceSkin .rgNumPart span
+{
+	float:left;
+	padding:0 0 0 5px;
+}
+
+.RadGrid_FinanceSkin .rgNumPart a:hover
+{
+	background-position:100% -1248px;
+}
+
+.RadGrid_FinanceSkin .rgNumPart a:hover span
+{
+	background-position:0 -1148px;
+	cursor:pointer;
+}
+
+.RadGrid_FinanceSkin .rgNumPart a.rgCurrentPage,
+.RadGrid_FinanceSkin .rgNumPart a.rgCurrentPage:hover
+{
+	background-position:100% -1448px;
+	cursor:default;
+}
+
+.RadGrid_FinanceSkin .rgNumPart a.rgCurrentPage span,
+.RadGrid_FinanceSkin .rgNumPart a.rgCurrentPage:hover span
+{
+	background-position:0 -1348px;
+	cursor:default;
+}
+
+.RadGrid_FinanceSkin .NextPrevNumericAndAdvanced .rgAdvPart
+{
+	float:none;
+	text-align:center;
+}
+
+.RadGrid_FinanceSkin .rgPager .RadSlider
+{
+	float:left;
+	margin:0 10px 0 0;
+}
+
+.RadGrid_FinanceSkin .rgPager .rgPagerLabel,
+.RadGrid_FinanceSkin .rgPager .RadComboBox,
+.RadGrid_FinanceSkin .rgPager .RadInput_FinanceSkin
+{
+	margin:0 4px 0 0;
+	vertical-align:middle;
+}
+
+*+html .RadGrid_FinanceSkin .rgPager .RadComboBox{margin-top:-1px;}
+* html .RadGrid_FinanceSkin .rgPager .RadComboBox{margin-top:-1px;padding:1px 0;}
+
+.RadGrid_FinanceSkin .rgPagerTextBox
+{
+	text-align:center;
+}
+
+/*sorting, reordering*/
+
+.RadGrid_FinanceSkin .rgHeader .rgSortAsc
+{
+	background-position:3px -146px;
+	height:10px;
+}
+
+.RadGrid_FinanceSkin .rgHeader .rgSortDesc
+{
+	background-position:3px -96px;
+	height:10px;
+}
+
+.GridReorderTop_FinanceSkin,
+.GridReorderBottom_FinanceSkin
+{
+	width:9px !important;
+	height:9px !important;
+	margin-left:-5px;
+	background:0 0 no-repeat url('Grid/sprite.gif');
+}
+
+.GridReorderBottom_FinanceSkin
+{
+	background-position:0 -50px;
+}
+
+/*filtering*/
+
+.RadGrid_FinanceSkin .rgFilterRow
+{
+	background:#d6e5f3;
+}
+
+.RadGrid_FinanceSkin .rgFilterRow td
+{
+    padding-top:5px;
+    padding-bottom:6px;
+    border:solid #89aee5;
+    border-width:0 0 1px 1px;
+}
+
+.RadGrid_FinanceSkin .rgFilter
+{
+	width:22px;
+	height:22px;
+	margin:0 0 0 2px;
+	background-position:0 -300px;
+}
+
+.RadGrid_FinanceSkin .rgFilter:hover
+{
+	background-position:0 -350px;
+}
+
+.RadGrid_FinanceSkin .rgFilterActive,
+.RadGrid_FinanceSkin .rgFilterActive:hover
+{
+	background-position:0 -400px;
+}
+
+.RadGrid_FinanceSkin .rgFilterBox
+{
+	border:1px solid #c3d9f9;
+	padding:2px 1px 3px;
+	font:11px Tahoma;
+	color:#000;
+	vertical-align:middle;
+}
+
+/*grouping*/
+
+.RadGrid_FinanceSkin .rgGroupPanel
+{
+	height:24px;
+	border:0;
+	border-bottom:1px solid #002d96;
+	background:#d5e4f3 -1900px repeat-x url('Grid/sprite.gif');
+}
+
+.RadGrid_FinanceSkin .rgGroupPanel td
+{
+	border:0;
+	padding:3px 4px;
+	vertical-align:middle;
+}
+
+.RadGrid_FinanceSkin .rgGroupPanel td td
+{
+	padding:0;
+}
+
+.RadGrid_FinanceSkin .rgGroupPanel .rgSortAsc
+{
+	height:12px;
+	background-position:4px -146px;
+}
+
+.RadGrid_FinanceSkin .rgGroupPanel .rgSortDesc
+{
+	height:12px;
+	background-position:4px -96px;
+}
+
+.RadGrid_FinanceSkin .rgUngroup
+{
+	background-position:0 -7200px;
+}
+
+.RadGrid_FinanceSkin .rgGroupItem
+{
+	border:1px solid #4b78ca;
+	padding:0 2px 1px 3px;
+	background:#eae7e2 0 -7000px repeat-x url('Grid/sprite.gif');
+	color:#000;
+	line-height:20px;
+	font-weight:normal;
+	vertical-align:middle;
+}
+
+.RadGrid_FinanceSkin .rgGroupHeader
+{
+    background:#d7e6f7;
+    font-size:1.1em;
+    line-height:21px;
+	color:#0045d6;
+}
+
+.RadGrid_FinanceSkin .rgGroupHeader td
+{
+	border-top:1px solid #fcfdfe;
+	border-bottom:1px solid #8fb2e6;
+    padding:0 7px 0 8px;
+}
+
+.RadGrid_FinanceSkin td.rgGroupCol,
+.RadGrid_FinanceSkin td.rgExpandCol
+{
+	background:#d7e6f7 none;
+	border-color:#d7e6f7;
+}
+
+.RadGrid_FinanceSkin .rgGroupHeader .rgExpand
+{
+	background-position:5px -495px;
+}
+
+.RadGrid_FinanceSkin .rgGroupHeader .rgCollapse
+{
+	background-position:3px -93px;
+}
+
+.RadGrid_FinanceSkin .rgGroupHeader td p
+{
+    display:inline;
+    margin:0;
+    padding:0 10px;
+}
+
+.RadGrid_FinanceSkin .rgGroupHeader td div div
+{
+	top:-0.8em;
+	padding:0 10px;
+}
+
+.RadGrid_FinanceSkin .rgGroupHeader td div div div
+{
+	top:0;
+	padding:0;
+	border:0;
+}
+
+/*editing*/
+
+.RadGrid_FinanceSkin .rgEditForm
+{
+	border-bottom:1px solid #d0d7e5;
+}
+
+.RadGrid_FinanceSkin .rgUpdate
+{
+	background-position:0 -1800px;
+}
+
+.RadGrid_FinanceSkin .rgCancel
+{
+	background-position:2px -1848px;
+}
+
+/*hierarchy*/
+
+.RadGrid_FinanceSkin .rgDetailTable
+{
+	border:1px solid #002d96;
+	border-right-width:0;
+}
+
+.RadGrid_FinanceSkin .rgExpand
+{
+	background-position:5px -496px;
+}
+
+.RadGrid_FinanceSkin .rgCollapse
+{
+	background-position:3px -94px;
+}
+
+/*command row*/
+
+.RadGrid_FinanceSkin .rgCommandRow
+{
+	background:#033098 0 -2100px repeat-x url('Grid/sprite.gif');
+	color:#fff;
+	font-weight:bold; /*trupti*/
+}
+
+.RadGrid_FinanceSkin .rgCommandCell
+{
+	border:0;
+	padding:4px 7px 6px;
+}
+
+.RadGrid_FinanceSkin thead .rgCommandCell
+{
+	/*border-bottom:1px solid #002d96;     trupti*/
+	border-bottom:1px solid #3b84aa;                   
+}
+
+.RadGrid_FinanceSkin tfoot .rgCommandCell
+{
+	/*border-top:1px solid #002d96;           trupti*/
+	border-top:1px solid #3b84aa;
+}
+
+.RadGrid_FinanceSkin .rgCommandTable,
+.RadGrid_FinanceSkin .rgCommandTable td
+{
+	border:0;
+	padding:0;
+}
+
+.RadGrid_FinanceSkin .rgCommandRow a
+{
+	color:#fff;
+	font-weight:bold; /*trupti*/
+	text-decoration:none;
+}
+
+.RadGrid_FinanceSkin .rgAdd
+{
+	margin-right:3px;
+	background-position:0 -1650px;
+}
+
+.RadGrid_FinanceSkin .rgRefresh
+{
+	margin-right:3px;
+	background-position:0 -1600px;
+}
+
+.RadGrid_FinanceSkin .rgEdit
+{
+	background-position:0 -1700px;
+}
+
+.RadGrid_FinanceSkin .rgDel
+{
+	background-position:0 -1750px;
+}
+
+.RadGrid_FinanceSkin .rgExpXLS,
+.RadGrid_FinanceSkin .rgExpDOC,
+.RadGrid_FinanceSkin .rgExpPDF,
+.RadGrid_FinanceSkin .rgExpCSV
+{
+	background-image:url('../Common/Grid/export.gif');
+}
+
+.RadGrid_FinanceSkin .rgExpXLS
+{
+	background-position:0 0;
+}
+.RadGrid_FinanceSkin .rgExpDOC
+{
+	background-position:0 -50px;
+}
+.RadGrid_FinanceSkin .rgExpPDF
+{
+	background-position:0 -100px;
+}
+.RadGrid_FinanceSkin .rgExpCSV
+{
+	background-position:0 -150px;
+}
+
+/*multirow select*/
+
+.GridRowSelector_FinanceSkin
+{
+	background:#002d96;
+}
+
+/*row drag n drop*/
+
+.GridItemDropIndicator_FinanceSkin
+{
+    border-top:1px dashed #002d96;
+}
+
+/*tooltip*/
+
+.GridToolTip_FinanceSkin
+{
+	border:1px solid #6187b8;
+	padding:3px;
+	background:#ccddf5;
+	color:#000;
+}
+
+/*rtl*/
+
+.RadGridRTL_FinanceSkin .rgHeader,
+.RadGridRTL_FinanceSkin .rgResizeCol
+{
+	text-align:right;
+}
+
+.RadGridRTL_FinanceSkin .rgHeader:first-child,
+.RadGridRTL_FinanceSkin th.rgResizeCol:first-child,
+.RadGridRTL_FinanceSkin .rgFilterRow>td:first-child,
+.RadGridRTL_FinanceSkin .rgRow>td:first-child,
+.RadGridRTL_FinanceSkin .rgAltRow>td:first-child
+{
+	border-left:1px solid;
+	padding-left:7px;
+}
+
+.RadGridRTL_FinanceSkin .rgPager .rgStatus
+{
+	border-right:0;
+	border-left-width:1px;
+}
+
+.RadGridRTL_FinanceSkin .rgWrap
+{
+	float:right;
+}
+
+.RadGridRTL_FinanceSkin .rgInfoPart
+{
+	float:left;
+}
+
+.RadGridRTL_FinanceSkin .rgNumPart
+{
+	width:220px;
+}
+
+.RadGridRTL_FinanceSkin .rgNumPart a
+{
+	float:right;
+}
+
+.RadGridRTL_FinanceSkin .rgPageFirst
+{
+	background-position:0 -998px;
+}
+.RadGridRTL_FinanceSkin .rgPageFirst:hover
+{
+	background-position:0 -1048px;
+}
+.RadGridRTL_FinanceSkin .rgPagePrev
+{
+	background-position:0 -848px;
+}
+.RadGridRTL_FinanceSkin .rgPagePrev:hover
+{
+	background-position:0 -898px;
+}
+.RadGridRTL_FinanceSkin .rgPageNext
+{
+	background-position:0 -698px;
+}
+.RadGridRTL_FinanceSkin .rgPageNext:hover
+{
+	background-position:0 -748px;
+}
+.RadGridRTL_FinanceSkin .rgPageLast
+{
+	background-position:0 -548px;
+}
+.RadGridRTL_FinanceSkin .rgPageLast:hover
+{
+	background-position:0 -598px;
+}
+
+.RadGridRTL_FinanceSkin .rgDetailTable
+{
+	border-right-width:1px;
+	border-left-width:0;
+}
+/*---------------------------------------------------Rad Grid -------------------------------------------*/
+
+
+/*---------------------------------------------------Rad TabStrip -------------------------------------------*/
+
+.RadTabStrip_FinanceSkin .rtsLI,
+.RadTabStrip_FinanceSkin .rtsLink
+{
+	color: #000;
+	font: 11px/26px Tahoma;
+}
+
+.RadTabStrip_FinanceSkin .rtsLink:hover
+{
+	color: #4477dd;
+}
+
+.RadTabStrip_FinanceSkin .rtsSelected:hover
+{
+	color: #000;
+}
+
+.RadTabStripLeft_FinanceSkin .rtsSeparator,
+.RadTabStripRight_FinanceSkin .rtsSeparator
+{
+	background: #003C74;
+}
+
+/* <disabled tabs> */
+.RadTabStrip_FinanceSkin .rtsLevel .rtsDisabled,
+.RadTabStrip_FinanceSkin .rtsLevel .rtsDisabled:hover
+{
+	color: #aaa;
+}
+/* </disabled tabs> */
+
+/* <scrolling arrows> */
+.RadTabStrip_FinanceSkin .rtsNextArrow,
+.RadTabStrip_FinanceSkin .rtsPrevArrow,
+.RadTabStrip_FinanceSkin .rtsPrevArrowDisabled,
+.RadTabStrip_FinanceSkin .rtsNextArrowDisabled
+{
+	background-image: url('TabStrip/TabStripStates.png');
+}
+/* </scrolling arrows> */
+
+/* <tab backgrounds> */
+
+.RadTabStripTop_FinanceSkin .rtsLevel { background-color: transparent; }
+
+.RadTabStripTop_FinanceSkin .rtsLevel .rtsLink,
+.RadTabStripTop_FinanceSkin .rtsLevel .rtsOut,
+.RadTabStripBottom_FinanceSkin .rtsLevel .rtsLink,
+.RadTabStripBottom_FinanceSkin .rtsLevel .rtsOut,
+.RadTabStripTop_FinanceSkin_Baseline .rtsLevel,
+.RadTabStripBottom_FinanceSkin_Baseline .rtsLevel { background-image: url('TabStrip/TabStripStates.png'); }
+
+.RadTabStripLeft_FinanceSkin .rtsLink,
+.RadTabStripRight_FinanceSkin .rtsLink { background-image: url('TabStrip/TabStripVStates.png'); }
+
+.RadTabStripLeft_FinanceSkin .rtsLast .rtsLink,
+.RadTabStripRight_FinanceSkin .rtsLast .rtsLink
+{
+	border-bottom: 1px solid #003c74;
+}
+
+.RadTabStripRight_FinanceSkin .rtsLink,
+.RadTabStripRight_FinanceSkin .rtsLI .rtsDisabled:hover { background-position: 100% 0; }
+.RadTabStripRight_FinanceSkin .rtsLink:hover { background-position: 100% -200px; }
+.RadTabStripRight_FinanceSkin .rtsSelected,
+.RadTabStripRight_FinanceSkin .rtsSelected:hover { background-position: 100% -400px; }
+/* </tab backgrounds> */
+
+
+/* <background positioning: tabs with hovers> */
+
+/* <orientation: top> */
+
+.RadTabStripTop_FinanceSkin .rtsLink { background-position: 0 0; }
+.RadTabStripTop_FinanceSkin .rtsOut { background-position: 100% 0; }
+
+.RadTabStripTop_FinanceSkin .rtsLink:hover { background-position: 0 -52px; }
+.RadTabStripTop_FinanceSkin .rtsLink:hover .rtsOut { background-position: 100% -52px; }
+
+.RadTabStripTop_FinanceSkin .rtsSelected,
+.RadTabStripTop_FinanceSkin .rtsSelected:hover { background-position: 0 -26px; }
+.RadTabStripTop_FinanceSkin .rtsSelected .rtsOut,
+.RadTabStripTop_FinanceSkin .rtsSelected:hover .rtsOut { background-position: 100% -26px; }
+
+.RadTabStripTop_FinanceSkin .rtsDisabled:hover { background-position: 0 0; }
+.RadTabStripTop_FinanceSkin .rtsDisabled:hover .rtsOut { background-position: 100% 0; }
+
+.RadTabStripTop_FinanceSkin_Baseline .rtsLevel { background-position: 0 100%; background-repeat: repeat-x; }
+
+/* </orientation: top> */
+
+/* <orientation: bottom> */
+
+.RadTabStripBottom_FinanceSkin .rtsLink { background-position: 0 -182px; }
+.RadTabStripBottom_FinanceSkin .rtsOut { background-position: 100% -182px; }
+
+.RadTabStripBottom_FinanceSkin .rtsLink:hover { background-position: 0 -130px; }
+.RadTabStripBottom_FinanceSkin .rtsLink:hover .rtsOut { background-position: 100% -130px; }
+
+.RadTabStripBottom_FinanceSkin .rtsSelected,
+.RadTabStripBottom_FinanceSkin .rtsSelected:hover { background-position: 0 -156px; }
+.RadTabStripBottom_FinanceSkin .rtsSelected .rtsOut,
+.RadTabStripBottom_FinanceSkin .rtsSelected:hover .rtsOut { background-position: 100% -156px; }
+
+.RadTabStripBottom_FinanceSkin .rtsDisabled:hover { background-position: 0 -182px; }
+.RadTabStripBottom_FinanceSkin .rtsDisabled:hover .rtsOut { background-position: 100% -182px; }
+
+.RadTabStripBottom_FinanceSkin_Baseline .rtsLevel { background-position: 0 -599px; background-repeat: repeat-x; }
+
+/* </orientation: bottom> */
+
+/* <orientation: right> */
+
+.RadTabStripRight_FinanceSkin .rtsUL .rtsLink,
+.RadTabStripRight_FinanceSkin .rtsUL .rtsLI .rtsDisabled:hover { background-position: 100% 0; text-align: left; }
+.RadTabStripRight_FinanceSkin .rtsUL .rtsLink:hover { background-position: 100% -200px; }
+.RadTabStripRight_FinanceSkin .rtsUL .rtsSelected,
+.RadTabStripRight_FinanceSkin .rtsUL .rtsSelected:hover { background-position: 100% -400px; }
+
+/* </orientation: right> */
+
+/* </background positioning: tabs with hovers> */
+
+/* <simplistic sub-item styles> */
+
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel2,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel3,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel4 { background: #fff; }
+
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel2 .rtsSelected,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel3 .rtsSelected,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel4 .rtsSelected
+{
+	text-decoration: underline;
+}
+
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel2 .rtsLink,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel2 .rtsOut,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel2 .rtsIn,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel3 .rtsLink,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel3 .rtsOut,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel3 .rtsIn,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel4 .rtsLink,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel4 .rtsOut,
+.RadTabStrip_FinanceSkin_SimpleSubItems .rtsLevel4 .rtsIn
+{
+	background: none;
+}
+
+/* </simplistic sub-item styles> */
+
+/*---------------------------------------------------Rad TabStrip -------------------------------------------*/
+
+/*---------------------------------------------------Rad Calendar -------------------------------------------*/
+
+/*Telerik RadCalendar Outlook skin*/
+
+table.RadCalendar_FinanceSkin
+{
+	table-layout:auto;
+	border-collapse:separate;
+	border:0;
+	background:#fff;
+	font:11px Tahoma;
+	width:220px;
+}
+
+/*titlebar*/
+
+.RadCalendar_FinanceSkin .rcTitlebar
+{
+	width:100%;
+	border:1px solid;
+	border-color:#002d96 #002d96 #89aee5;
+	padding:0;
+	background:#7da5e0 0 -1000px repeat-x url('Calendar/sprite.gif');
+	color:#000;
+}
+
+.RadCalendar_FinanceSkin .rcTitlebar table
+{
+	table-layout:auto;
+	width:100%;
+	border-collapse:separate;
+	border:0;
+	font:11px/22px Tahoma;
+}
+
+.RadCalendar_FinanceSkin .rcTitlebar td
+{
+	border:0;
+	padding:0 0 2px;
+	text-align:center;
+	vertical-align:middle;
+}
+
+.RadCalendar_FinanceSkin .rcTitlebar .rcTitle
+{
+	width:100%;
+	cursor:pointer;
+}
+.RadCalendar_FinanceSkin .rcNoNav .rcTitle
+{
+	cursor:default;
+}
+
+.RadCalendar_FinanceSkin .rcTitlebar .rcPrev,
+.RadCalendar_FinanceSkin .rcTitlebar .rcNext,
+.RadCalendar_FinanceSkin .rcTitlebar .rcFastPrev,
+.RadCalendar_FinanceSkin .rcTitlebar .rcFastNext
+{
+	display:block;
+	width:17px;
+	height:17px;
+	overflow:hidden;
+	margin:1px 2px 0;
+	background:transparent url('Calendar/sprite.gif') no-repeat;
+	text-indent:-2222px;
+	text-decoration:none;
+	color:#ccc;
+}
+
+.RadCalendar_FinanceSkin .rcTitlebar .rcFastPrev
+{
+	margin-left:4px;
+	background-position:0 -200px;
+}
+
+.RadCalendar_FinanceSkin .rcTitlebar .rcPrev
+{
+	background-position:0 -300px;
+}
+
+.RadCalendar_FinanceSkin .rcTitlebar .rcNext
+{
+	background-position:0 -400px;
+}
+
+.RadCalendar_FinanceSkin .rcTitlebar .rcFastNext
+{
+	margin-right:4px;
+	background-position:0 -500px;
+}
+
+.RadCalendar_FinanceSkin .rcMain
+{
+	width:100%;
+	border:1px solid #002d96;
+	border-top:0;
+	padding:0;
+}
+
+.RadCalendar_FinanceSkin .rcMainTable
+{
+	table-layout:auto;
+	width:100%;
+	border-collapse:separate;
+	border:0;
+	color:#000;
+	font:11px/20px Tahoma;
+}
+
+/*header, footer*/
+
+.RadCalendar_FinanceSkin .rcHeader,
+.RadCalendar_FinanceSkin .rcFooter
+{
+	border:1px solid #002d96;
+	border-top:0;
+	padding:0;
+}
+
+/*week numbers and days*/
+
+.RadCalendar_FinanceSkin .rcRow th,
+.RadCalendar_FinanceSkin .rcWeek th
+{
+	border:0;
+	font-weight:normal;
+	vertical-align:middle;
+	cursor:default;
+}
+
+.RadCalendar_FinanceSkin .rcWeek th
+{
+	border-bottom:1px solid #89aee5;
+	padding:2px 6px 2px 0;
+	text-align:right;
+}
+
+.RadCalendar_FinanceSkin .rcWeek .rcViewSel,
+.RadCalendar_FinanceSkin .rcRow th
+{
+	width:12px;
+	padding:0 7px 0 9px;
+	background:#e9eeee;
+	text-align:center;
+}
+
+.RadCalendar_FinanceSkin .rcRow th
+{
+	color:#555;
+}
+
+/*date cells*/
+
+.RadCalendar_FinanceSkin .rcRow td
+{
+	border:1px solid #fff;
+	padding:0;
+	text-align:right;
+	vertical-align:middle;
+}
+
+.RadCalendar_FinanceSkin .rcMain .rcRow a,
+.RadCalendar_FinanceSkin .rcMain .rcRow span
+{
+	display:block;
+	padding:1px 5px 1px 0;
+	text-decoration:none;
+	color:#000;
+}
+
+.RadCalendar_FinanceSkin .rcPreview .rcRow a
+{
+	outline:none;
+}
+
+.RadCalendar_FinanceSkin .rcMain .rcWeekend a
+{
+	color:#444;
+}
+
+.RadCalendar_FinanceSkin .rcRow .rcToday
+{
+	border-color:#bb5503;
+}
+
+.RadCalendar_FinanceSkin .rcMain .rcOtherMonth a
+{
+	color:#777;
+}
+
+.RadCalendar_FinanceSkin .rcMain .rcOutOfRange span
+{
+	color:#777;
+	cursor:default;
+}
+
+.RadCalendar_FinanceSkin .rcRow .rcHover
+{
+	border-color:#002d96;
+	background:#ffd295 0 -1600px repeat-x url('Calendar/sprite.gif');
+}
+
+.RadCalendar_FinanceSkin .rcRow .rcSelected
+{
+	border-color:#002d96;
+	background:#98b8e8 0 -1700px repeat-x url('Calendar/sprite.gif');
+}
+
+/*multimonth view*/
+
+table.RadCalendarMultiView_FinanceSkin
+{
+	width:auto;
+}
+
+.RadCalendarMultiView_FinanceSkin .rcTitlebar
+{
+	border-bottom-color:#002d96;
+	background:#002d96 0 -1200px repeat-x url('Calendar/sprite.gif');
+	color:#fff;
+}
+
+.RadCalendarMultiView_FinanceSkin .rcTitlebar td
+{
+	padding-bottom:1px;
+}
+
+.RadCalendarMultiView_FinanceSkin .rcTitlebar table
+{
+	line-height:29px;
+}
+
+.RadCalendarMultiView_FinanceSkin .rcTitlebar .rcFastPrev
+{
+	background-position:0 -600px;
+}
+
+.RadCalendarMultiView_FinanceSkin .rcTitlebar .rcPrev
+{
+	background-position:0 -700px;
+}
+
+.RadCalendarMultiView_FinanceSkin .rcTitlebar .rcNext
+{
+	background-position:0 -800px;
+}
+
+.RadCalendarMultiView_FinanceSkin .rcTitlebar .rcFastNext
+{
+	background-position:0 -900px;
+}
+
+.RadCalendarMultiView_FinanceSkin .rcCalendar
+{
+	width:220px;
+	border:1px solid #002d96;
+	border-top:0;
+	padding:0;
+}
+
+.RadCalendarMultiView_FinanceSkin .rcMainTable .rcTitle
+{
+	border-style:solid;
+	border-width:1px 0;
+	border-color:#002d96 #89aee5 #89aee5;
+	padding:0 0 2px;
+	background:#9ebef5;
+	text-align:center;
+	line-height:22px;
+}
+
+/*month view*/
+
+table.RadCalendarMonthView_FinanceSkin
+{
+	border-collapse:separate;
+	border:1px solid #002d96;
+	background:#f6f6f6;
+	font:11px Tahoma;
+	color:#000;
+}
+
+table.RadCalendarMonthView_FinanceSkin td
+{
+	border:0;
+	padding:5px 2px 0;
+}
+
+.RadCalendarMonthView_FinanceSkin #rcMView_Feb,
+.RadCalendarMonthView_FinanceSkin #rcMView_Apr,
+.RadCalendarMonthView_FinanceSkin #rcMView_Jun,
+.RadCalendarMonthView_FinanceSkin #rcMView_Aug,
+.RadCalendarMonthView_FinanceSkin #rcMView_Oct,
+.RadCalendarMonthView_FinanceSkin #rcMView_Dec
+{
+	border-right:1px solid #89aee5;
+}
+
+.RadCalendarMonthView_FinanceSkin a
+{
+	display:block;
+	padding:2px 4px;
+	text-align:center;
+	text-decoration:none;
+	color:#000;
+}
+
+.RadCalendarMonthView_FinanceSkin .rcSelected a
+{
+	border:1px solid #002d96;
+	padding:1px 3px;
+	background:#98b8e8 0 -1700px repeat-x url('Calendar/sprite.gif');
+}
+
+.RadCalendarMonthView_FinanceSkin #rcMView_PrevY a,
+.RadCalendarMonthView_FinanceSkin #rcMView_NextY a
+{
+	display:block;
+	width:15px;
+	height:13px;
+	overflow:hidden;
+	margin:0 auto;
+	background:transparent no-repeat url('Calendar/sprite.gif');
+	text-indent:-2222px;
+	text-align:center;
+	text-decoration:none;
+	color:#ccc;
+}
+
+.RadCalendarMonthView_FinanceSkin #rcMView_PrevY a
+{
+	background-position:3px -200px;
+}
+
+.RadCalendarMonthView_FinanceSkin #rcMView_NextY a
+{
+	background-position:4px -500px;
+}
+
+.RadCalendarMonthView_FinanceSkin .rcButtons
+{
+	padding:5px 7px 3px;
+	text-align:center;
+}
+
+.RadCalendarMonthView_FinanceSkin input
+{
+	border:1px solid #003c74;
+	padding:1px 0 0;
+	background:#ebe8e3 0 -2300px repeat-x url('Calendar/sprite.gif');
+	color:#000;
+	font:11px Tahoma;
+	cursor:pointer;
+}
+
+.RadCalendarMonthView_FinanceSkin #rcMView_Today
+{
+	margin:0 0.4em 0 0;
+}
+
+.RadCalendarMonthView_FinanceSkin #rcMView_OK
+{
+	padding:0 0.2em;
+}
+
+/*time view*/
+
+table.RadCalendarTimeView_FinanceSkin
+{
+	border-collapse:separate;
+	border:1px solid #002d96;
+	background:#f6f6f6;
+	font:11px Tahoma;
+}
+
+
+.RadCalendarTimeView_FinanceSkin th
+{
+	border:0;
+	border-bottom:1px solid #89aee5;
+	padding:0 0 1px;
+	background:#7da5e0 0 -1000px repeat-x url('Calendar/sprite.gif');
+	color:#000;
+	text-align:center;
+	line-height:23px;
+	cursor:default;
+	font-weight:normal;
+}
+
+table.RadCalendarTimeView_FinanceSkin td
+{
+	border:0;
+	border-left:1px solid #89aee5;
+	padding:2px 2px 3px;
+}
+
+table.RadCalendarTimeView_FinanceSkin td:first-child
+{
+	border-left:0;
+}
+
+.RadCalendarTimeView_FinanceSkin a
+{
+	display:block;
+	padding:2px 6px;
+	text-align:center;
+	color:#000;
+	text-decoration:none;
+}
+
+.RadCalendarTimeView_FinanceSkin td.rcSelected a
+{
+	border:1px solid #002d96;
+	padding:1px 5px;
+	background:#98b8e8 0 -1700px repeat-x url('Calendar/sprite.gif');
+}
+
+.RadCalendarTimeView_FinanceSkin td.rcHover a
+{
+	border:1px solid #002d96;
+	padding:1px 5px;
+	background:#ffd295 0 -1600px repeat-x url('Calendar/sprite.gif');
+}
+
+.RadCalendarTimeView_FinanceSkin .rcFooter
+{
+	border:0;
+	border-top:1px solid #002d96;
+	padding:0;
+}
+
+/*pickers*/
+
+.RadPicker_FinanceSkin,
+.RadPicker_FinanceSkin td
+{
+	vertical-align:middle;
+}
+
+.RadPicker_FinanceSkin .RadInput
+{
+	vertical-align:baseline;
+}
+
+.RadPicker_FinanceSkin .rcTable
+{
+	table-layout:auto;
+}
+
+.RadPicker_FinanceSkin table.rcTable,
+.RadPicker_FinanceSkin table.rcTable td
+{
+	border:0;
+	margin:0;
+	padding:0;
+}
+
+.RadPicker_FinanceSkin table.rcTable .rcInputCell
+{
+	padding:0 4px 0 0;
+}
+
+.RadPicker_FinanceSkin td a
+{
+	position:relative;/*FF*/
+	outline:none;/*FF*/
+	z-index:2;/*Opera*/
+	margin:0 2px;
+	text-decoration:none;
+}
+* html .RadPicker_FinanceSkin td a{position:static}/*IE6*/
+*+html .RadPicker_FinanceSkin td a{position:static}/*IE7*/
+
+.RadPicker_FinanceSkin .rcCalPopup,
+.RadPicker_FinanceSkin .rcTimePopup
+{
+	display:block;
+	overflow:hidden;
+	width:22px;
+	height:22px;
+	background:url('Calendar/sprite.gif') no-repeat;
+	text-indent:-2222px;
+	text-align:center;
+}
+
+.RadPicker_FinanceSkin .rcCalPopup,
+.RadPicker_FinanceSkin .rcDisabled.rcCalPopup:hover
+{
+	background-position:0 0;
+}
+
+.RadPicker_FinanceSkin .rcCalPopup:hover,
+.RadPicker_FinanceSkin .rcCalPopup:focus,
+.RadPicker_FinanceSkin .rcCalPopup:active
+{
+	background-position:0 -50px;
+}
+
+.RadPicker_FinanceSkin .rcTimePopup,
+.RadPicker_FinanceSkin .rcDisabled.rcTimePopup:hover
+{
+	background-position:0 -100px;
+}
+
+.RadPicker_FinanceSkin .rcTimePopup:hover,
+.RadPicker_FinanceSkin .rcTimePopup:focus,
+.RadPicker_FinanceSkin .rcTimePopup:active
+{
+	background-position:0 -150px;
+}
+
+.RadPicker_FinanceSkin .rcDisabled,
+.RadCalendarMonthView_FinanceSkin .rcDisabled
+{
+	opacity:0.5;
+	filter:alpha(opacity=50);
+}
+
+/*rtl*/
+
+.RadCalendarRTL_FinanceSkin .rcTitlebar .rcFastPrev
+{
+	background-position:0 -500px;
+}
+
+.RadCalendarRTL_FinanceSkin .rcTitlebar .rcPrev
+{
+	background-position:0 -400px;
+}
+
+.RadCalendarRTL_FinanceSkin .rcTitlebar .rcNext
+{
+	background-position:0 -300px;
+}
+
+.RadCalendarRTL_FinanceSkin .rcTitlebar .rcFastNext
+{
+	background-position:0 -200px;
+}
+
+.RadCalendarMultiViewRTL_FinanceSkin .rcTitlebar .rcFastPrev
+{
+	background-position:0 -900px;
+}
+
+.RadCalendarMultiViewRTL_FinanceSkin .rcTitlebar .rcPrev
+{
+	background-position:0 -800px;
+}
+
+.RadCalendarMultiViewRTL_FinanceSkin .rcTitlebar .rcNext
+{
+	background-position:0 -700px;
+}
+
+.RadCalendarMultiViewRTL_FinanceSkin .rcTitlebar .rcFastNext
+{
+	background-position:0 -600px;
+}
+
+/*---------------------------------------------------Rad Calendar -------------------------------------------*/
+
+
+.popupControl{	
+	position:absolute;
+	visibility:hidden;
+	
+	
+}
+
+
+
+/*---------------------------------------------BUTTONS BY SANJAY ON 13-07-2019 */
+.btn_Blue {
+    display: inline-block;
+    padding: 6px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    outline: none;
+    color: #fff;
+    background-color: #13a2dc;
+    border: none;
+    border-radius: 8px;
+}
+
+    .btn_Blue:hover {
+        background-color: #13a2dc;
+    }
+
+    .btn_Blue:active {
+        background-color: #3e8e41;
+        transform: translateY(4px);
+    }
+
+
+ .btn_Red {  /*Export to excel all grid only*/
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff; 
+            border: none;
+            border-radius: 8px;
+            background-color: #ff6c6c;
+            box-shadow: 0 2px 6px 0 rgba(0,0,0,0.2), 0 3px 2px 0 rgba(0,0,0,0.19);
+        }
+  .btn_LightBlue { /*Get Details MM*/
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            background-color: #5098bd;
+            box-shadow: 0 2px 6px 0 rgba(0,0,0,0.2), 0 3px 2px 0 rgba(0,0,0,0.19);
+        }
+  .btn_TurGreen {/*Get Details PP*/
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff; 
+            border: none;
+            border-radius: 8px;
+            background-color: #36bda4;
+            box-shadow: 0 2px 6px 0 rgba(0,0,0,0.2), 0 3px 2px 0 rgba(0,0,0,0.19);
+        }

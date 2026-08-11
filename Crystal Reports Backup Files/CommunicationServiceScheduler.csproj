@@ -1,0 +1,504 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{374DE6C3-BD9A-43FC-AB5E-B0BF8F9AF06B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>CommunicationServiceScheduler</RootNamespace>
+    <AssemblyName>CommunicationServiceScheduler</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Azure.Storage.Blobs">
+      <HintPath>..\BL_Common\bin\Debug\Azure.Storage.Blobs.dll</HintPath>
+    </Reference>
+    <Reference Include="Azure.Storage.Common">
+      <HintPath>..\BL_Common\bin\Debug\Azure.Storage.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Design, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.CrystalReports.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ClientDoc, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommLayer, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommonControls, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CommonObjectModel, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.Controllers, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.CubeDefModel, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.DataDefModel, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.DataSetConversion, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ObjectFactory, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.Prompting, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.ReportDefModel, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportAppServer.XmlSerialize, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Web, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\BL_ProductionPlanning\bin\Debug\CrystalDecisions.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="EAGetMailCF35">
+      <HintPath>..\..\WebSite\bin\EAGetMailCF35.dll</HintPath>
+    </Reference>
+    <Reference Include="EPPlus">
+      <HintPath>..\BL_ProductionPlanning\bin\Release\EPPlus.dll</HintPath>
+    </Reference>
+    <Reference Include="Ionic.Zip">
+      <HintPath>..\..\WebSite\bin\Ionic.Zip.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp">
+      <HintPath>..\..\WebSite\bin\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.WindowsAzure.Storage, Version=9.2.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\BL_Common\bin\Release\Microsoft.WindowsAzure.Storage.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=10.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\WebSite\bin\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="RestSharp">
+      <HintPath>..\..\..\..\Milind\Task\Other\Milind_dll\bin\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Spire.Common">
+      <HintPath>..\..\..\..\..\..\IDL1\ApplicationProjects\Dev\Labguru\BuisnessLogic\CommunicationServiceScheduler\bin\Debug\Spire.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Spire.License">
+      <HintPath>..\..\..\..\..\..\IDL1\ApplicationProjects\Dev\Labguru\BuisnessLogic\CommunicationServiceScheduler\bin\Debug\Spire.License.dll</HintPath>
+    </Reference>
+    <Reference Include="Spire.Pdf">
+      <HintPath>..\..\..\..\..\..\IDL1\ApplicationProjects\Dev\Labguru\BuisnessLogic\CommunicationServiceScheduler\bin\Debug\Spire.Pdf.dll</HintPath>
+    </Reference>
+    <Reference Include="Spire.XLS">
+      <HintPath>..\..\..\..\..\..\IDL1\ApplicationProjects\Dev\Labguru\BuisnessLogic\CommunicationServiceScheduler\bin\Debug\Spire.XLS.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WS_DentaSoft">
+      <HintPath>..\..\WebSite\bin\WS_DentaSoft.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="3Shape.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="3Shape.Designer.cs">
+      <DependentUpon>3Shape.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AI.Designer.cs">
+      <DependentUpon>AI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AutoInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AutoInvoice.Designer.cs">
+      <DependentUpon>AutoInvoice.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Class1.cs" />
+    <Compile Include="Cleanup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cleanup.Designer.cs">
+      <DependentUpon>Cleanup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Cometchat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cometchat.designer.cs">
+      <DependentUpon>Cometchat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CommonDTOs.cs" />
+    <Compile Include="Common\Logging\DefaultLogger.cs" />
+    <Compile Include="Common\Logging\DiagnosticsLogger.cs" />
+    <Compile Include="Common\Logging\FileLogger.cs" />
+    <Compile Include="Common\Logging\ILog.cs" />
+    <Compile Include="Common\StreamUtility.cs" />
+    <Compile Include="Florida.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Florida.Designer.cs">
+      <DependentUpon>Florida.cs</DependentUpon>
+    </Compile>
+    <Compile Include="iModify.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="iModify.Designer.cs">
+      <DependentUpon>iModify.cs</DependentUpon>
+    </Compile>
+    <Compile Include="JsonActivity.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="JsonActivity.designer.cs">
+      <DependentUpon>JsonActivity.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LabguruDataSet_OULIst.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LabguruDataSet_OULIst.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="MailsEntry_Once.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MailsEntry_Once.Designer.cs">
+      <DependentUpon>MailsEntry_Once.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Medit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Medit.Designer.cs">
+      <DependentUpon>Medit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MergePDF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MergePDF.Designer.cs">
+      <DependentUpon>MergePDF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PP.Designer.cs">
+      <DependentUpon>PP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="ReportComponent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReportComponent.Designer.cs">
+      <DependentUpon>ReportComponent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SMS_Mails_Every5Mins_Other.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SMS_Mails_Every5Mins_Other.Designer.cs">
+      <DependentUpon>SMS_Mails_Every5Mins_Other.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SMS_Mails_Every5Mins.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SMS_Mails_Every5Mins.Designer.cs">
+      <DependentUpon>SMS_Mails_Every5Mins.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mime\Decode\Base64.cs" />
+    <Compile Include="Mime\Decode\EncodedWord.cs" />
+    <Compile Include="Mime\Decode\EncodingFinder.cs" />
+    <Compile Include="Mime\Decode\QuotedPrintable.cs" />
+    <Compile Include="Mime\Decode\Rfc2231Decoder.cs" />
+    <Compile Include="Mime\Decode\Rfc2822DateTime.cs" />
+    <Compile Include="Mime\Decode\SizeParser.cs" />
+    <Compile Include="Mime\Decode\Utility.cs" />
+    <Compile Include="Mime\Header\ContentTransferEncoding.cs" />
+    <Compile Include="Mime\Header\HeaderExtractor.cs" />
+    <Compile Include="Mime\Header\HeaderFieldParser.cs" />
+    <Compile Include="Mime\Header\MessageHeader.cs" />
+    <Compile Include="Mime\Header\Received.cs" />
+    <Compile Include="Mime\Header\RfcMailAddress.cs" />
+    <Compile Include="Mime\Message.cs" />
+    <Compile Include="Mime\MessagePart.cs" />
+    <Compile Include="Mime\Traverse\AnswerMessageTraverser.cs" />
+    <Compile Include="Mime\Traverse\AttachmentFinder.cs" />
+    <Compile Include="Mime\Traverse\FindAllMessagePartsWithMediaType.cs" />
+    <Compile Include="Mime\Traverse\FindFirstMessagePartWithMediaType.cs" />
+    <Compile Include="Mime\Traverse\IAnswerMessageTraverser.cs" />
+    <Compile Include="Mime\Traverse\IQuestionAnswerMessageTraverser.cs" />
+    <Compile Include="Mime\Traverse\MultipleMessagePartFinder.cs" />
+    <Compile Include="Mime\Traverse\TextVersionFinder.cs" />
+    <Compile Include="Pop3\Apop.cs" />
+    <Compile Include="Pop3\AuthenticationMethod.cs" />
+    <Compile Include="Pop3\ConnectionState.cs" />
+    <Compile Include="Pop3\CramMd5.cs" />
+    <Compile Include="Pop3\Disposable.cs" />
+    <Compile Include="Pop3\Exceptions\InvalidLoginException.cs" />
+    <Compile Include="Pop3\Exceptions\InvalidUseException.cs" />
+    <Compile Include="Pop3\Exceptions\LoginDelayException.cs" />
+    <Compile Include="Pop3\Exceptions\PopClientException.cs" />
+    <Compile Include="Pop3\Exceptions\PopServerException.cs" />
+    <Compile Include="Pop3\Exceptions\PopServerLockedException.cs" />
+    <Compile Include="Pop3\Exceptions\PopServerNotAvailableException.cs" />
+    <Compile Include="Pop3\Exceptions\PopServerNotFoundException.cs" />
+    <Compile Include="Pop3\Pop3Client.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TreeNodeBuilder.cs" />
+    <Compile Include="WarrantyCard.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>WarrantyCard.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WC.Designer.cs">
+      <DependentUpon>WC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Whatsapp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Whatsapp.Designer.cs">
+      <DependentUpon>Whatsapp.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="3Shape.resx">
+      <DependentUpon>3Shape.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cleanup.resx">
+      <DependentUpon>Cleanup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cometchat.resx">
+      <DependentUpon>Cometchat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Florida.resx">
+      <DependentUpon>Florida.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="iModify.resx">
+      <DependentUpon>iModify.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="JsonActivity.resx">
+      <DependentUpon>JsonActivity.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MailsEntry_Once.resx">
+      <DependentUpon>MailsEntry_Once.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Medit.resx">
+      <DependentUpon>Medit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MergePDF.resx">
+      <DependentUpon>MergePDF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PP.resx">
+      <DependentUpon>PP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportComponent.resx">
+      <DependentUpon>ReportComponent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SMS_Mails_Every5Mins_Other.resx">
+      <DependentUpon>SMS_Mails_Every5Mins_Other.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SMS_Mails_Every5Mins.resx">
+      <DependentUpon>SMS_Mails_Every5Mins.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="WarrantyCard.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>WarrantyCard.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WC.resx">
+      <DependentUpon>WC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Whatsapp.resx">
+      <DependentUpon>Whatsapp.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="LabguruDataSet_OULIst.xsc">
+      <DependentUpon>LabguruDataSet_OULIst.xsd</DependentUpon>
+    </None>
+    <None Include="LabguruDataSet_OULIst.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>LabguruDataSet_OULIst.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="LabguruDataSet_OULIst.xss">
+      <DependentUpon>LabguruDataSet_OULIst.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
+    <None Include="POD.rpt" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="rpts\rpt_pp_Delivery_Challan_Bulk.rpt" />
+    <None Include="rpts\rpt_pp_Dispatch_Challan.rpt" />
+    <None Include="rpts\rpt_pp_Dispatch_Challan_Bulk.rpt" />
+    <None Include="rpts\rpt_pp_Job_Out_Bulk_New.rpt" />
+    <None Include="rpts\rpt_pp_Subrpt_Address_Attribute.rpt" />
+    <None Include="rpts\rpt_pp_Surpt_Customer_TaxInfo.rpt" />
+    <None Include="rpt_acc_LedgerStatement_New.rpt" />
+    <None Include="rpt_pp_CustomerInvoice.rpt" />
+    <None Include="rpt_pp_CustomerInvoice_Bizdent.rpt" />
+    <None Include="rpt_pp_CustomerInvoice_New.rpt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BL_Common\BL_Common.csproj">
+      <Project>{079f8665-cc61-4289-a628-3450b2228658}</Project>
+      <Name>BL_Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BL_General\BL_General.csproj">
+      <Project>{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}</Project>
+      <Name>BL_General</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BL_ProductionPlanning\BL_ProductionPlanning.csproj">
+      <Project>{da1a9b1e-9af3-45b4-bb5c-e66930651965}</Project>
+      <Name>BL_ProductionPlanning</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="OULogo\Illusion Delhi.........jpg" />
+    <Content Include="OULogo\Illusion Dental Laboratory Pvt. Ltd.jpg" />
+    <Content Include="OULogo\Illusion Dental Laboratory.jpg" />
+    <Content Include="OULogo\Laxmi Dental Exports Pvt. Ltd..jpg" />
+    <Content Include="OULogo\Laxmi Dental Lab USA Inc.jpg" />
+    <Content Include="OULogo\Solitaire Dental Laboratory.jpg" />
+    <Content Include="QRCode\ENE.jpg" />
+    <Content Include="QRCode\Illusion Delhi.........jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

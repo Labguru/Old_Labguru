@@ -1,0 +1,503 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="pg_pp_MUploadScanDocument.aspx.cs"
+    Inherits="DentaSoft.ProductionPlanning.pg_pp_MUploadScanDocument" Theme="DentaSoftSkin"
+    StylesheetTheme="PagesSkin" %>
+
+<%--<%@ Register Assembly="CuteWebUI.AjaxUploader" Namespace="CuteWebUI" TagPrefix="cc1" %>
+--%>
+<%@ Register Assembly="Telerik.Web.UI" Namespace="Telerik.Web.UI" TagPrefix="telerik" %>
+<%@ Register Assembly="FlashUpload" Namespace="FlashUpload" TagPrefix="FlashUpload" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+    <title></title>
+
+    <script src="../Scripts/collapsible_div.js" type="text/javascript"></script>
+
+    <script type="text/javascript" src="../Scripts/KeyDownEvent.js"></script>
+
+    <script src="../Scripts/GridFunctions.js" type="text/javascript"></script>
+
+    <telerik:RadScriptBlock ID="RadScriptBlock1" runat="server">
+
+        <script type="text/javascript">
+
+            function centerLoadingPanel() {
+
+                centerElementOnScreen($get("<%= RadAjaxLoadingPanel1.ClientID %>"));
+            }
+            function Open_ImageDetailWindow(varRowIndex, varModuleSoftwareSubComponent, Image) {
+
+                var oWnd = radopen("../General/pg_General_TUploadScannedImage.aspx?RowIndex=" + varRowIndex + "&ModuleSoftwareSubComponent=" + varModuleSoftwareSubComponent + "&Image=" + Image, "RadWindow1");
+                oWnd.Center();
+            }
+
+        </script>
+
+    </telerik:RadScriptBlock>
+</head>
+<body>
+    <form id="frmMUploadScanDocument" runat="server" defaultbutton="btnrdwinClose">
+    <telerik:RadCodeBlock ID="radcode1" runat="server">
+
+        <script language="javascript" type="text/javascript">
+            function HandleKeyPress(sender, eventArgs) {
+                if (eventArgs.get_domEvent().keyCode == 26) {
+                    eventArgs.set_cancel(false);
+                }
+                else if (eventArgs.get_domEvent().keyCode == 27) {
+                    eventArgs.set_cancel(false);
+                }
+                else {
+                    eventArgs.set_cancel(true);
+                }
+            }
+        </script>
+
+    </telerik:RadCodeBlock>
+    <telerik:RadScriptManager ID="RadScriptManager1" runat="server" AsyncPostBackTimeout="0">
+    </telerik:RadScriptManager>
+    <telerik:RadAjaxLoadingPanel ID="RadAjaxLoadingPanel1" runat="server" IsSticky="true">
+        <asp:Image ID="Image1" runat="server" ImageUrl="../Image/Loading.gif" />
+    </telerik:RadAjaxLoadingPanel>
+    <telerik:RadAjaxManager ID="ajxmngr" runat="server" EnablePageHeadUpdate="false"
+        OnAjaxRequest="ajxmngr_AjaxRequest" ClientEvents-OnRequestStart="centerLoadingPanel"
+        ClientEvents-OnResponseEnd="OnResponseEnd" DefaultLoadingPanelID="RadAjaxLoadingPanel1">
+        <AjaxSettings>
+            <telerik:AjaxSetting AjaxControlID="btnrdwinClose">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="hdfSoftwareSubComponentID" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="rdwinOpen" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>
+            <telerik:AjaxSetting AjaxControlID="rdtabDocumentInfo">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="grdScanDocumentInformation" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>
+            <telerik:AjaxSetting AjaxControlID="btnSave">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlHeader" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="tltpDataHistory" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlOperationButton" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="rdtabDocumentInfo" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="rdmulDocumentInfo" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>
+            <telerik:AjaxSetting AjaxControlID="btnClear">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlHeader" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="tltpDataHistory" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlOperationButton" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="rdtabDocumentInfo" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="rdmulDocumentInfo" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>
+            <telerik:AjaxSetting AjaxControlID="rdtrvwFolder">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl ControlID="cmbFolderSelection" UpdatePanelRenderMode="Inline" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>
+            <telerik:AjaxSetting AjaxControlID="cmbFolderSelection">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl ControlID="rdtrvwFolder" UpdatePanelRenderMode="Inline" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>
+            <telerik:AjaxSetting AjaxControlID="cmbDocument">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl ControlID="txtDocumentClass" UpdatePanelRenderMode="Inline" />
+                    <telerik:AjaxUpdatedControl ControlID="cmbFolderSelection" UpdatePanelRenderMode="Inline" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>
+            <telerik:AjaxSetting AjaxControlID="txtOrganizationUnitCode">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="txtOrganizationUnitCode" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="txtOrganizationUnit" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="cmbDocument" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="hdfOrganizationUnitID" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>
+            <telerik:AjaxSetting AjaxControlID="txtCustomerCode">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="txtCustomerCode" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="txtCustomer" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="hdfCustomerID" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>
+            <telerik:AjaxSetting AjaxControlID="btnGetDetails">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="rdtabDocumentInfo" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="rdmulDocumentInfo" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>
+            <telerik:AjaxSetting AjaxControlID="upAttachment">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="rdtabDocumentInfo" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="rdmulDocumentInfo" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>
+           <%-- <telerik:AjaxSetting AjaxControlID="LinkButton1">
+                <UpdatedControls>
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlHeader" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlMessage" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="tltpDataHistory" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlOperationButton" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="rdtabDocumentInfo" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="rdmulDocumentInfo" />
+                    <telerik:AjaxUpdatedControl UpdatePanelRenderMode="Inline" ControlID="pnlRQFV" />
+                </UpdatedControls>
+            </telerik:AjaxSetting>--%>
+        </AjaxSettings>
+    </telerik:RadAjaxManager>
+    <%----------------------------------ajax ends here----------------------------------------------------%>
+    <table class="Screen_HeaderTable" cellpadding="0" cellspacing="0" border="0" style="border-width: thin">
+        <tr>
+            <td class="Screen_Information">
+                <asp:Label ID="lblScreenInformation" runat="server" Text="UPLOAD SCAN DOCUMENT" SkinID="ScreenInformation"
+                    class="Screen_HeaderInformation"></asp:Label>
+            </td>
+            <td class="Screen_Help" align="center">
+                <img alt="" src="../Image/history2.png" id="imgDataHistory" runat="server" class="Screen_DataHistory_Image" />
+                <asp:HyperLink ID="hlnkHelp" runat="server" Text="Help"></asp:HyperLink>
+                <img alt="" src="../Image/Pages_Screen_Help.gif" />
+            </td>
+        </tr>
+    </table>
+    <%---------------------------------------------pnlHeader-------------------------------------%>
+    <div class="Control_Holder_Head">
+        <div class="Control_Holder">
+            <asp:Panel ID="pnlHeader" runat="server">
+                <table class="PanelTable" border="0">
+                    <tr>
+                        <td class="TD1_1">
+                        </td>
+                        <td class="TD1_2">
+                        </td>
+                        <td class="TD1_3">
+                        </td>
+                        <td class="TD1_4">
+                        </td>
+                        <td class="TD1_5">
+                        </td>
+                        <td class="TD1_6">
+                        </td>
+                        <td class="TD1_7">
+                        </td>
+                        <td class="TD1_8">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <asp:Label ID="OU" runat="server" Text="Organization unit" SkinID="RequiredField"></asp:Label>
+                        </td>
+                        <td>
+                            <telerik:RadTextBox ID="txtOrganizationUnitCode" runat="server" SkinID="Pages_Text_Mid"
+                                AutoCompleteType="Disabled" AutoPostBack="true" OnTextChanged="txtOrganizationUnitCode_TextChanged"
+                                TabIndex="1">
+                            </telerik:RadTextBox>
+                            <asp:ImageButton ID="imgOU" runat="server" ImageUrl="../Image/Component_Search.png"
+                                OnClick="imgbtnOrgUnit_click" TabIndex="-1" />
+                        </td>
+                        <td colspan="2">
+                            <telerik:RadTextBox ID="txtOrganizationUnit" TabIndex="-1" runat="server" SkinID="Pages_Text_ReadOnly"
+                                AutoCompleteType="Disabled">
+                            </telerik:RadTextBox>
+                            <asp:HiddenField ID="hdfOrganizationUnitID" runat="server" />
+                        </td>
+                        <td>
+                            <asp:Label ID="lblCustomerCode" runat="server" Text="Customer"></asp:Label>
+                        </td>
+                        <td>
+                            <telerik:RadTextBox ID="txtCustomerCode" TabIndex="2" runat="server" SkinID="Pages_Text_Mid" AutoPostBack="true"
+                                OnTextChanged="txtCustomerCode_TextChanged">
+                            </telerik:RadTextBox>
+                            <asp:ImageButton ID="imgbtnCustomer" runat="server" ImageUrl="../Image/Component_Search.png"
+                                OnClick="imgCustomerCode_Click" TabIndex="-1" />
+                        </td>
+                        <td colspan="2">
+                            <telerik:RadTextBox ID="txtCustomer" runat="server" SkinID="Pages_Text_ReadOnly"
+                                AutoCompleteType="Disabled" TabIndex="-1">
+                            </telerik:RadTextBox>
+                            <asp:HiddenField ID="hdfCustomerID" runat="server" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <asp:Label ID="lblDocumentClassCode" runat="server" Text="Document template" SkinID="RequiredField"></asp:Label>
+                        </td>
+                        <td>
+                            <telerik:RadComboBox ID="cmbDocument" TabIndex="3" runat="server" AutoPostBack="true"
+                                OnSelectedIndexChanged="cmbDocument_SelectedIndexChanged" SkinID="Pages_Combo"
+                                EnableLoadOnDemand="false" HighlightTemplatedItems="true" DropDownWidth="700px">
+                                <HeaderTemplate>
+                                    <table>
+                                        <tr>
+                                            <td style="width: 100px; text-align: left;">
+                                                <asp:Label ID="lblInfoCodeCap" runat="server" Text="Code"></asp:Label>
+                                            </td>
+                                            <td style="width: 250px; text-align: left;">
+                                                <asp:Label ID="lblDescriptionCap" runat="server" Text="Description"></asp:Label>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </HeaderTemplate>
+                                <ItemTemplate>
+                                    <table>
+                                        <tr>
+                                            <td style="width: 100px; text-align: left;">
+                                                <asp:Label ID="lblCode" runat="server" Text='<%# Eval("Code")%>'></asp:Label>
+                                            </td>
+                                            <td style="width: 250px; text-align: left;">
+                                                <asp:Label ID="lblDescription" runat="server" Text='<%# Eval("Description")%>'></asp:Label>
+                                            </td>
+                                            <td style="width: 250px; text-align: left;">
+                                                <asp:Label ID="lblPath" Visible="false" runat="server" Text='<%# Eval("Path")%>'></asp:Label>
+                                                <asp:Label ID="lblScanDocumentSettingID" Visible="false" runat="server" Text='<%# Eval("ScanDocumentSettingID")%>'></asp:Label>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </ItemTemplate>
+                            </telerik:RadComboBox>
+                        </td>
+                        <td colspan="2">
+                            <telerik:RadTextBox ID="txtDocumentClass" runat="server" SkinID="Pages_Text_ReadOnly"
+                                TabIndex="-1">
+                            </telerik:RadTextBox>
+                            <asp:HiddenField ID="hdfDocumentClassID" runat="server" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <asp:Label ID="lblFromDate" runat="server" Text="From date" SkinID="RequiredField"></asp:Label>
+                        </td>
+                        <td>
+                            <telerik:RadDatePicker ID="dtpFromDate" runat="server" SkinID="Pages_DTP" TabIndex="5">
+                            </telerik:RadDatePicker>
+                        </td>
+                        <td>
+                            <asp:Label ID="lblToDate" runat="server" Text="To date" SkinID="RequiredField"></asp:Label>
+                        </td>
+                        <td>
+                            <telerik:RadDatePicker ID="dtpToDate" runat="server" SkinID="Pages_DTP" TabIndex="6">
+                            </telerik:RadDatePicker>
+                        </td>
+                        <td style="padding-right: 3%;" align="right">
+                            &nbsp;&nbsp;&nbsp;&nbsp;<asp:Button ID="btnGetDetails" runat="server" Text="Get Detail"
+                                CssClass="Button" ValidationGroup="SavingValidationDetail" OnClick="btnGetDetails_Click"
+                                CommandName="GetDetail" TabIndex="7" />
+                        </td>
+                        <td align="right">
+                            <%-- <asp:Label ID="lblFileLocation" runat="server" Text="File location" SkinID="RequiredField"></asp:Label>--%>
+                        </td>
+                        <td>
+                            <%--<cc1:UploadAttachments ID="upAttachment" runat="server" MultipleFilesUpload="true"   
+                                ValidateOption-AllowedFileExtensions=".jpg, .jpeg" InsertText="Browse Files1" 
+                                ShowCheckBoxes="false" InsertButtonStyle-CssClass="Button" TableStyle-CssClass="Upload_Table" OnAttachmentActionClicked="upAttachment_AttachmentActionClicked"
+                                TableStyle-Height="50px" TableStyle-Width="60%" TableStyle-GridLines="Both" TableStyle-BorderWidth="0"
+                                OnUploadCompleted="upAttachment_UploadCompleted"
+                                >
+                              
+                            </cc1:UploadAttachments>
+                                                         --%>
+                        </td>
+                    </tr>
+                </table>
+            </asp:Panel>
+        </div>
+    </div>
+    <%-----------------------------------------------------pnl search criteria-----------------------%>
+    <%---------------------------------------pnlTabStrip--------------------------------------------------%>
+    <div class="Control_Holder_Head">
+        <h3 class="trigger">
+            <a>
+                <asp:Label ID="lblSection3" runat="server" Text="Map Scan Documents" SkinID="SectionHeaderLabel"
+                    CssClass="SectionHeaderLabel"></asp:Label></a></h3>
+        <div class="Control_Holder">
+            <asp:Panel ID="pnlDocumentInfo" runat="server">
+                <table class="PanelTable" border="0">
+                    <tr>
+                    </tr>
+                </table>
+                <table class="PanelTable" border="0">
+                    <tr>
+                        <td>
+                            <telerik:RadTabStrip ID="rdtabDocumentInfo" runat="server" MultiPageID="rdmulDocumentInfo"
+                                SelectedIndex="1" SkinID="Pages_RadTabStrip" OnTabClick="rdtabDocumentInfo_TabClick">
+                                <Tabs>
+                                    <telerik:RadTab Text="Available Document(s)" PageViewID="pgvDocumentInfo" TabIndex="8">
+                                    </telerik:RadTab>
+                                    <telerik:RadTab Text="Unavailable Document(s)" PageViewID="pgvDocumentInfo" TabIndex="10"
+                                        Selected="true">
+                                    </telerik:RadTab>
+                                </Tabs>
+                            </telerik:RadTabStrip>
+                            <telerik:RadMultiPage ID="rdmulDocumentInfo" runat="server" SelectedIndex="1" Height="260px"
+                                SkinID="Pages_MultiPage">
+                                <telerik:RadPageView ID="pgvDocumentInfo" runat="server" Selected="true">
+                                    <%-----------------------------------------inside part to be common------------------------------------%>
+                                    <telerik:RadGrid ID="grdScanDocumentInformation" runat="server" TabIndex="9" SkinID="Pages_Grid_Without_Width_NoAddNewRow_Paging"
+                                        Height="260px" AllowMultiRowEdit="true" OnItemDataBound="grdScanDocumentInformation_ItemDataBound"
+                                        OnNeedDataSource="grdScanDocumentInformation_NeedDataSource" OnPreRender="grdScanDocumentInformation_PreRender"
+                                        OnPageIndexChanged="grdScanDocumentInformation_PageIndexChanged" AllowPaging="true"
+                                        AllowCustomPaging="true" ClientSettings-Scrolling-EnableVirtualScrollPaging="true"
+                                        PageSize="10">
+                                        <MasterTableView TableLayout="Fixed" EditMode="InPlace" Width="100%" CommandItemDisplay="None">
+                                            <Columns>
+                                                <%--   <telerik:GridCheckBoxColumn DataField="Select" HeaderText="Select" DataType="System.Boolean"
+                                                    ItemStyle-Width="40px" HeaderStyle-Width="40px" ItemStyle-HorizontalAlign="Center"
+                                                    ItemStyle-VerticalAlign="Middle" UniqueName="Select" />--%>
+                                                <telerik:GridTemplateColumn UniqueName="Select" HeaderStyle-Width="20px" DataType="System.Boolean"
+                                                    HeaderStyle-Font-Bold="true" HeaderStyle-VerticalAlign="Middle" ItemStyle-HorizontalAlign="Center">
+                                                    <ItemTemplate>
+                                                        <asp:CheckBox ID="chkSelectAll" runat="server" TabIndex="9" OnCheckedChanged="grdScanDocumentInformation_ToggleRowSelection"
+                                                            Checked='<%# Eval("select")%>' AutoPostBack="True" />
+                                                    </ItemTemplate>
+                                                    <HeaderTemplate>
+                                                        <asp:CheckBox ID="headerChkbox" TabIndex="9" runat="server" OnCheckedChanged="grdScanDocumentInformation_ToggleSelectedState"
+                                                            AutoPostBack="True" />
+                                                    </HeaderTemplate>
+                                                </telerik:GridTemplateColumn>
+                                                <telerik:GridBoundColumn DataField="JobEntryID" UniqueName="JobEntryID" HeaderText="JobEntryID"
+                                                    DataType="System.Int32" Visible="false" HeaderStyle-Width="150px" />
+                                                <telerik:GridBoundColumn DataField="ReferenceID" UniqueName="ReferenceID" HeaderText="ReferenceID"
+                                                    DataType="System.Int32" Visible="false" HeaderStyle-Width="150px" />
+                                                <telerik:GridBoundColumn DataField="ImpressionID" UniqueName="ImpressionID" HeaderText="ImpressionID"
+                                                    Visible="false" DataType="System.Int32" HeaderStyle-Width="150px" />
+                                                <telerik:GridBoundColumn DataField="ImpressionNo" ReadOnly="true" UniqueName="ImpressionNo"
+                                                    HeaderText="Impression No." DataType="System.String" HeaderStyle-Width="100px" />
+                                                <telerik:GridBoundColumn DataField="RefernceEntryNo" ReadOnly="true" UniqueName="ReferenceEntryNo"
+                                                    HeaderText="Refernce Entry No." DataType="System.String" HeaderStyle-Width="100px" />
+                                                <telerik:GridBoundColumn DataField="DocTypeID" UniqueName="DocTypeID" HeaderText="DocTypeID"
+                                                    DataType="System.Int32" Visible="false" HeaderStyle-Width="150px" />
+                                                <telerik:GridBoundColumn DataField="AttributeCode" ReadOnly="true" UniqueName="DocTypeCode@"
+                                                    HeaderText="Attribute Code" DataType="System.String" HeaderStyle-Width="100px" />
+                                                <telerik:GridBoundColumn DataField="Attribute" ReadOnly="true" UniqueName="DocType"
+                                                    HeaderText="Attribute" DataType="System.String" HeaderStyle-Width="150px" />
+                                                <telerik:GridCheckBoxColumn DataField="ImageAvailable" HeaderText="Old Image" DataType="System.Boolean"
+                                                    ItemStyle-Width="50px" HeaderStyle-Width="50px" ReadOnly="true" ItemStyle-HorizontalAlign="Center"
+                                                    ItemStyle-VerticalAlign="Middle" UniqueName="ImageAvailable" />
+                                                <telerik:GridCheckBoxColumn DataField="ImageAvailableNew" HeaderText="New Image"
+                                                    DataType="System.Boolean" ItemStyle-Width="50px" HeaderStyle-Width="50px" ReadOnly="true"
+                                                    ItemStyle-HorizontalAlign="Center" ItemStyle-VerticalAlign="Middle" UniqueName="ImageAvailableNew" />
+                                                <telerik:GridTemplateColumn UniqueName="View" HeaderText="View" HeaderStyle-Width="100px"
+                                                    ItemStyle-HorizontalAlign="Center">
+                                                    <EditItemTemplate>
+                                                        <asp:Button ID="btnViewOld" runat="server" Text="Old" CssClass="Button_Small" />
+                                                        <asp:Button ID="btnViewNew" runat="server" Text="New" CssClass="Button_Small" />
+                                                    </EditItemTemplate>
+                                                </telerik:GridTemplateColumn>
+                                                <%-- <telerik:GridNumericColumn NumericType="Number" DataField="Attribute" ReadOnly="true" UniqueName="DocType"
+                                                    HeaderText="Attribute" DataType="System.Byte" HeaderStyle-Width="150px" />        --%>
+                                            </Columns>
+                                        </MasterTableView>
+                                    </telerik:RadGrid>
+                                </telerik:RadPageView>
+                            </telerik:RadMultiPage>
+                            <%----------------------------tab strip end here-------------------------------------%>
+                        </td>
+                    </tr>
+                </table>
+            </asp:Panel>
+        </div>
+    </div>
+    <%----------------------------------------------navigation---------------------------------------------%>
+    <table>
+    <tr>
+    <td colspan ="2"> <asp:Label ID="lblr" runat="server" Text="System will not allow to upload more than 100 files at a time." ForeColor="White" Font-Italic="true"  ></asp:Label> </td>
+    </tr>
+        <tr>
+            <td colspan="2">
+                <FlashUpload:FlashUpload ID="FlashUpload1" runat="server" UploadPage="Upload2.axd"
+                    OnUploadComplete="UploadComplete()" Visible="true" FileTypeDescription="All Files"
+                    FileTypes="*.gif; *.png; *.jpg; *.jpeg" UploadFileSizeLimit="9999999999" TotalUploadSizeLimit="999999999" />
+                <asp:LinkButton ID="LinkButton1" runat="server" OnClick="LinkButton1_Click"></asp:LinkButton>
+            </td>
+        </tr>
+    </table>
+    <table class="OperationButton_Table" border="0">
+        <tr>
+            <td valign="middle" align="right">
+                <asp:Panel ID="pnlOperationButton" runat="server">
+                    <asp:Button ID="btnSave" runat="server" Text="Save" CssClass="Operation_Button" Width="45px"
+                        OnClick="btnSave_Click" ValidationGroup="SavingValidation" CommandName="Save" />
+                    <asp:Button ID="btnClear" runat="server" Text="Clear" CssClass="Operation_Button"
+                        Width="45px" OnClick="btnClear_Click" CommandName="Cancel" />
+                </asp:Panel>
+            </td>
+        </tr>
+    </table>
+    <%---------------------------------------------pnlMessage------------------------------------------------------%>
+    <div class="Control_Holder_Head">
+        <h3 class="trigger">
+            <a>
+                <asp:Label ID="lblSectionHeaderMessage" runat="server" Text="Message" SkinID="SectionHeaderLabel"
+                    CssClass="SectionHeaderLabel"></asp:Label></a></h3>
+        <asp:Panel ID="pnlMessage" runat="server">
+            <table class="PanelTable">
+                <tr>
+                    <td style="color: Red;">
+                        <asp:Label ID="lblMessage" runat="server" SkinID="lblMessage"></asp:Label>
+                        <asp:ValidationSummary ID="vSummary" runat="server" ValidationGroup="SavingValidation"
+                            SkinID="DentaSoft_vSummary" />
+                        <asp:ValidationSummary ID="vSummary1" runat="server" ValidationGroup="SavingValidationDetail"
+                            SkinID="DentaSoft_vSummary" />
+                    </td>
+                </tr>
+            </table>
+        </asp:Panel>
+    </div>
+    <%-------------------------------------------------------tootip --------------------------------------%>
+    <telerik:RadToolTip ID="tltpScreenInformation" Position="BottomLeft" Animation="Slide"
+        runat="server" Skin="Web20" Width="700px" Height="100px" ShowEvent="OnMouseOver"
+        TargetControlID="lblScreenInformation" ContentScrolling="Auto">
+        <table>
+            <tr>
+                <td valign="middle">
+                    <asp:Label ID="lblUserInformation" runat="server" Text="Upload Scan Document"></asp:Label>
+                </td>
+            </tr>
+        </table>
+    </telerik:RadToolTip>
+    <%-- --------------------------------------------tool tip ends-----------------------------------------------------------------------------------%>
+    <asp:HiddenField ID="hdfSoftwareSubComponentID" runat="server" />
+    <telerik:RadWindowManager ID="rdwinOpen" runat="server" OnClientClose="Close_Search_Component_Window"
+        OnClientShow="ClientShow" InitialBehaviors="Maximize" Behaviors="None" Modal="true"
+        DestroyOnClose="true" VisibleStatusbar="false" Skin="Vista">
+    </telerik:RadWindowManager>
+    <asp:Button runat="server" ID="btnrdwinClose" Style="display: none;" OnClick="btnrdwinClose_Click" />
+    <asp:Panel ID="pnlRQFV" runat="server">
+        <asp:RequiredFieldValidator ID="rqfvOrganizationUnit" runat="server" ControlToValidate="txtOrganizationUnitCode"
+            Display="None" ErrorMessage="*" SetFocusOnError="True" ValidationGroup="SavingValidationDetail"></asp:RequiredFieldValidator>
+        <asp:RequiredFieldValidator ID="rqfvDocumentClass" runat="server" ControlToValidate="cmbDocument"
+            Display="None" ErrorMessage="*" SetFocusOnError="True" ValidationGroup="SavingValidationDetail"></asp:RequiredFieldValidator>
+        <asp:RequiredFieldValidator ID="rqfvFolderSelection" runat="server" ControlToValidate="txtOrganizationUnitCode"
+            Display="None" ErrorMessage="*" SetFocusOnError="True" ValidationGroup="SavingValidationDetail"></asp:RequiredFieldValidator>
+        <asp:RequiredFieldValidator ID="rqfvFromDate" runat="server" ControlToValidate="dtpFromDate"
+            Display="None" ErrorMessage="*" SetFocusOnError="True" ValidationGroup="SavingValidationDetail"></asp:RequiredFieldValidator>
+        <asp:RequiredFieldValidator ID="rqfvToDate" runat="server" ControlToValidate="dtpToDate"
+            Display="None" ErrorMessage="*" SetFocusOnError="True" ValidationGroup="SavingValidationDetail"></asp:RequiredFieldValidator>
+    </asp:Panel>
+    </form>
+</body>
+</html>

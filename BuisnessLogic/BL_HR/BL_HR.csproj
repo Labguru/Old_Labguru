@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{29F745F1-7C5A-444C-9349-BC16805A2A3F}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BL_HR</RootNamespace>
+    <AssemblyName>BL_HR</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="HR.cs" />
+    <Compile Include="HR_Edit_Attendance.cs" />
+    <Compile Include="HR_MAdvanceSetup.cs" />
+    <Compile Include="HR_MAirTicket.cs" />
+    <Compile Include="HR_MAssignEmployeeToPurchasingGroup.cs" />
+    <Compile Include="HR_MAssignHeadToSalaryStructure.cs" />
+    <Compile Include="HR_MAssignHeadToSalaryStructure_New.cs" />
+    <Compile Include="HR_MAssignSalaryStructureToEmployee.cs" />
+    <Compile Include="HR_MAssignWorkProfileToEmployee.cs" />
+    <Compile Include="HR_MAttendanceRule.cs" />
+    <Compile Include="HR_MAttendanceSetting.cs" />
+    <Compile Include="hr_MAutomaticAllotmentConfiguration.cs" />
+    <Compile Include="hr_Mdaytodayhourlysetting.cs" />
+    <Compile Include="HR_MDefineESIGroup.cs" />
+    <Compile Include="HR_MDefineProvidendFundGroup.cs" />
+    <Compile Include="HR_MDepartment.cs" />
+    <Compile Include="HR_MDependentSalaryHead.cs" />
+    <Compile Include="HR_MEligibilityAndRecoveryRule.cs" />
+    <Compile Include="HR_MEmployee.cs" />
+    <Compile Include="HR_MEmployeeCostCenterMapping.cs" />
+    <Compile Include="HR_MEmployeeIncrement.cs" />
+    <Compile Include="HR_MEmployeeOUMapping.cs" />
+    <Compile Include="HR_MEmployeeReplacement.cs" />
+    <Compile Include="HR_MEmployeeSalesCommission_HierarchyConfirgation.cs" />
+    <Compile Include="HR_MEmployeeSeparation.cs" />
+    <Compile Include="HR_MEmployeeShiftMapping.cs" />
+    <Compile Include="HR_MEmployeeWorkProfile.cs" />
+    <Compile Include="HR_MEmployee_Assignment.cs" />
+    <Compile Include="HR_MEmployee_FAMI_SPDate.cs" />
+    <Compile Include="HR_MEmployee_ID_Lang.cs" />
+    <Compile Include="HR_MEmployee_Qual_Exp_Training.cs" />
+    <Compile Include="HR_MEOSCalculationTemplate.cs" />
+    <Compile Include="HR_MGrade.cs" />
+    <Compile Include="HR_MHolidayList.cs" />
+    <Compile Include="HR_MHolidayList_New.cs" />
+    <Compile Include="HR_MHrInformation.cs" />
+    <Compile Include="HR_MIncentive_Template.cs" />
+    <Compile Include="HR_MJob.cs" />
+    <Compile Include="HR_MJobResponsibility.cs" />
+    <Compile Include="HR_MLeaveConfiguration.cs" />
+    <Compile Include="hr_MLeaveEncashment.cs" />
+    <Compile Include="hr_MLeaveRegister.cs" />
+    <Compile Include="HR_MLeaveTypeSetup.cs" />
+    <Compile Include="HR_MLoanSetup.cs" />
+    <Compile Include="hr_MLoanSetupNew.cs" />
+    <Compile Include="HR_MLumpsumDefine.cs" />
+    <Compile Include="HR_MLumpsumDefineSalaryStructurewise.cs" />
+    <Compile Include="HR_MPayScale.cs" />
+    <Compile Include="HR_MPayScale_MScaleValue.cs" />
+    <Compile Include="HR_MPosition.cs" />
+    <Compile Include="HR_MProfessionalTaxGroup.cs" />
+    <Compile Include="HR_MReimbursementSetup.cs" />
+    <Compile Include="HR_MSalaryHead.cs" />
+    <Compile Include="HR_MSalaryHeadSetup.cs" />
+    <Compile Include="HR_MSalaryHeadValue.cs" />
+    <Compile Include="HR_MSalaryStructure.cs" />
+    <Compile Include="HR_MShift.cs" />
+    <Compile Include="HR_MSlab.cs" />
+    <Compile Include="HR_MSupportingDocumentDetail.cs" />
+    <Compile Include="HR_MTimeTable.cs" />
+    <Compile Include="HR_MWorkLocation.cs" />
+    <Compile Include="HR_MWorkPattern.cs" />
+    <Compile Include="HR_ProcessSalaryTransfer.cs" />
+    <Compile Include="HR_SalarySetup.cs" />
+    <Compile Include="HR_TAbsentAdjustment.cs" />
+    <Compile Include="HR_TAllowanceApplicable.cs" />
+    <Compile Include="HR_TDS_ReceiptNumber.cs" />
+    <Compile Include="hr_TEmployeeAdvance.cs" />
+    <Compile Include="HR_TEmployeeAdvanceApplication.cs" />
+    <Compile Include="HR_TEmployeeAttendance.cs" />
+    <Compile Include="HR_TEmployeeAttendance_Biometrics.cs" />
+    <Compile Include="hr_TEmployeeDeductionDetail.cs" />
+    <Compile Include="HR_TEmployeeHouseRent.cs" />
+    <Compile Include="HR_TEmployeeLoanApplication.cs" />
+    <Compile Include="HR_TEmployeeLoanApplication_RequiredDocuments.cs" />
+    <Compile Include="HR_TEmployeeWorkClassification.cs" />
+    <Compile Include="HR_tIncentive.cs" />
+    <Compile Include="HR_TLeaveApplication.cs" />
+    <Compile Include="HR_TOTForm.cs" />
+    <Compile Include="HR_TOtherIncomeLoss.cs" />
+    <Compile Include="HR_TPointsAdjustment_WithOutProcess.cs" />
+    <Compile Include="HR_TPreviousEmploymentIncome.cs" />
+    <Compile Include="HR_TSetOpeningBalance.cs" />
+    <Compile Include="HR_tTDS.cs" />
+    <Compile Include="HR_TVacationSetup.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BL_Common\BL_Common.csproj">
+      <Project>{079f8665-cc61-4289-a628-3450b2228658}</Project>
+      <Name>BL_Common</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{2581BF5F-1DCB-4017-A702-A45F34ABE09B}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>WS_DentaSoft</RootNamespace>
+    <AssemblyName>WS_DentaSoft</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UseIISExpress>false</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <TargetFrameworkProfile />
+    <Use64BitIISExpress />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine">
+      <HintPath>..\..\BuisnessLogic\BL_Common\bin\Release\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared">
+      <HintPath>..\..\BuisnessLogic\BL_Common\bin\Release\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.Mobile" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Telerik.Web.UI, Version=2009.3.1314.35, Culture=neutral, PublicKeyToken=121fae78165ba3d4, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\Dependencies\Telerik.Web.UI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\BL_HR.dll" />
+    <Content Include="bin\WS_DentaSoft.dll" />
+    <Content Include="obj\Debug\WS_DentaSoft.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\WS_DentaSoft.dll" />
+    <Content Include="obj\Debug\WS_DentaSoft.pdb" />
+    <Content Include="obj\Release\WS_DentaSoft.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Release\WS_DentaSoft.dll" />
+    <Content Include="obj\Release\WS_DentaSoft.pdb" />
+    <Content Include="Web.config" />
+    <Content Include="WS_Account.asmx" />
+    <Content Include="WS_Admin.asmx" />
+    <Content Include="WS_Aligners.asmx" />
+    <Content Include="WS_CallCenter.asmx" />
+    <Content Include="WS_Common.asmx" />
+    <Content Include="WS_Controlling.asmx" />
+    <Content Include="WS_DentaSoft.csproj.user" />
+    <Content Include="WS_Finance.asmx" />
+    <Content Include="WS_General.asmx" />
+    <Content Include="WS_HR.asmx" />
+    <Content Include="WS_MaterialManagement.asmx" />
+    <Content Include="WS_ProductionPlanning.asmx" />
+    <Content Include="WS_Reports.asmx" />
+    <Content Include="WS_SalesDistribution.asmx" />
+    <Content Include="WS_TicketManagement.asmx" />
+    <Content Include="WS_USA.asmx" />
+    <Content Include="WS_WarehouseManagement.asmx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="WS_Account.asmx.cs">
+      <DependentUpon>WS_Account.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_Admin.asmx.cs">
+      <DependentUpon>WS_Admin.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_Aligners.asmx.cs">
+      <DependentUpon>WS_Aligners.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_CallCenter.asmx.cs">
+      <DependentUpon>WS_CallCenter.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_Common.asmx.cs">
+      <DependentUpon>WS_Common.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_Controlling.asmx.cs">
+      <DependentUpon>WS_Controlling.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_Finance.asmx.cs">
+      <DependentUpon>WS_Finance.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_General.asmx.cs">
+      <DependentUpon>WS_General.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_HR.asmx.cs">
+      <DependentUpon>WS_HR.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_MaterialManagement.asmx.cs">
+      <DependentUpon>WS_MaterialManagement.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_ProductionPlanning.asmx.cs">
+      <DependentUpon>WS_ProductionPlanning.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_Reports.asmx.cs">
+      <DependentUpon>WS_Reports.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_SalesDistribution.asmx.cs">
+      <DependentUpon>WS_SalesDistribution.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_TicketManagement.asmx.cs">
+      <DependentUpon>WS_TicketManagement.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_USA.asmx.cs">
+      <DependentUpon>WS_USA.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="WS_WarehouseManagement.asmx.cs">
+      <DependentUpon>WS_WarehouseManagement.asmx</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_Account\BL_Account.csproj">
+      <Project>{0b4d2963-af33-4eea-ab58-c9e5fe370ff0}</Project>
+      <Name>BL_Account</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_Admin\BL_Admin.csproj">
+      <Project>{F7DCE5C0-270A-4891-8ECE-D7CA0E2D1A09}</Project>
+      <Name>BL_Admin</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_Aligners\BL_Aligners.csproj">
+      <Project>{5849442a-9be0-44dd-b28e-392213ac6e0c}</Project>
+      <Name>BL_Aligners</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_CallCenter\BL_CallCenter.csproj">
+      <Project>{E945BF67-523B-4B8E-8870-1A1CB9A44BCE}</Project>
+      <Name>BL_CallCenter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_Common\BL_Common.csproj">
+      <Project>{079F8665-CC61-4289-A628-3450B2228658}</Project>
+      <Name>BL_Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_Controlling\BL_Controlling.csproj">
+      <Project>{0e28bcec-c79f-460f-8a21-c3b6b76eb329}</Project>
+      <Name>BL_Controlling</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_Finance\BL_Finance.csproj">
+      <Project>{7DAB0BD4-F822-4DF0-AD1C-F4D61D3068A1}</Project>
+      <Name>BL_Finance</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_General\BL_General.csproj">
+      <Project>{E29F3850-E363-4AF3-BC01-EBBA8F545D3A}</Project>
+      <Name>BL_General</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_HR\BL_HR.csproj">
+      <Project>{29f745f1-7c5a-444c-9349-bc16805a2a3f}</Project>
+      <Name>BL_HR</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_MaterialManagement\BL_MaterialManagement.csproj">
+      <Project>{7FBF9035-60A3-4F11-9DFB-5A72871DAF90}</Project>
+      <Name>BL_MaterialManagement</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_ProductionPlanning\BL_ProductionPlanning.csproj">
+      <Project>{DA1A9B1E-9AF3-45B4-BB5C-E66930651965}</Project>
+      <Name>BL_ProductionPlanning</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_Reports\BL_Reports.csproj">
+      <Project>{a68f280e-c093-4169-9108-ec94724bb6b5}</Project>
+      <Name>BL_Reports</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_SalesDistribution\BL_SalesDistribution.csproj">
+      <Project>{cf0ff39f-a7d7-436a-9cc8-639f812de4a0}</Project>
+      <Name>BL_SalesDistribution</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_TicketManagement\BL_TicketManagement.csproj">
+      <Project>{3C1D57F3-B8B0-4096-B31E-4FEF5078BC59}</Project>
+      <Name>BL_TicketManagement</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_USA\BL_USA.csproj">
+      <Project>{aae828e9-9701-4f1c-b63b-fe9e1a6955a1}</Project>
+      <Name>BL_USA</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\BuisnessLogic\BL_WarehouseManagement\BL_WarehouseManagement.csproj">
+      <Project>{42908c16-8928-454a-8603-215a8e2e26ad}</Project>
+      <Name>BL_WarehouseManagement</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="obj\Debug\TempPE\" />
+    <Folder Include="obj\Release\Package\" />
+    <Folder Include="obj\Release\TempPE\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="obj\Debug\DesignTimeResolveAssemblyReferencesInput.cache" />
+    <Content Include="obj\Debug\WS_DentaSoft.csprojResolveAssemblyReference.cache" />
+    <Content Include="obj\Release\DesignTimeResolveAssemblyReferencesInput.cache" />
+    <Content Include="obj\Release\WS_DentaSoft.csprojResolveAssemblyReference.cache" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>49368</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

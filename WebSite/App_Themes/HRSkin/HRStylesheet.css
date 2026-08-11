@@ -1,0 +1,2074 @@
+﻿a[disabled]{color:Gray;}
+body{background-color:#FFFBFF;}
+.Screen_HeaderTable{background-color:#4D054D;height:30px;width :100%;}
+.Screen_HeaderInformation{cursor:default;}
+.Screen_DataHistory_Image{cursor:pointer;}
+.Screen_Information{width:70%;vertical-align:middle;text-align:center;margin: 5px;}
+.Screen_Help{width:8%;background:url('../../Image/HR_Screen_Help_Background.gif')  repeat;}
+.Control_Holder_Head{width: 100%;margin: 0px;overflow: hidden;}
+h3.trigger{padding:0px 0px 5px 5px;margin:0px;line-height: 20px;width: 100%;font-family:"Tahoma";font-size:11px;color:#FFF;font-weight:bold;float: left;background:url('../../Image/HR_Section_Background.gif') repeat-x;border:none;cursor:url('../Image/Mouse_Pointer.cur');}
+h3.trigger a{color:White;display: block;border:none;}
+h3.trigger:hover{border:none;background:url('../../Image/HR_Section_background_OnHover.gif') repeat-x;}
+h3.trigger a:hover{border:none;background:url('../../Image/HR_Section_background_OnHover.gif') repeat-x;color:White;}
+h3.active{background:url('../../Image/HR_Section_background_OnHover.gif')  repeat-x;border:none;}
+h3.active a{color:White;}
+.Control_Holder{overflow: hidden;clear: both;}
+.PanelTable{margin:5px;width:99%;font-family:Tahoma;font-size:11px;color:Black;table-layout:fixed;}
+.PanelTable_1{margin-left: 5px;font-family: Tahoma;font-size: 11px;color: Black;table-layout: fixed;width:99%;}
+.TD1{width:12%;}
+.TD2{width:21%;}
+.TD3{width:12%;}
+.TD4{width:22%;}
+.TD5{width:12%;}
+.TD6{width:21%;}
+.TD1_1{width:10%;}
+.TD1_2{width:15%;}
+.TD1_3{width:10%;}
+.TD1_4{width:15%;}
+.TD1_5{width:10%;}
+.TD1_6{width:15%;}
+.TD1_7{width:10%;}
+.TD1_8{width:15%;}
+.trWidth{width:35%;}
+.Button{font-family:Tahoma;border-style: none;border-color: inherit;border-width: medium;bottom: 0;right: 0;background: transparent url(../../Image/Operation_Button.gif) no-repeat left center;height:25px;font-style:oblique;}
+.Button:hover{font-family:Tahoma;background: transparent url(../../Image/Operation_Button_MouseOver.gif) no-repeat left center;font-weight:bold;font-style:italic;}
+.LabelAsTextBox{Height:18px;border: Solid 1px #A32B2B;}
+.OperationButton_Table{margin:3px;width:99%;font-family:Tahoma;font-size:11px;background-color:#FDE3FD;table-layout:fixed;text-align:center;vertical-align:middle;}
+.Operation_Button{font-family:Tahoma;font-size:11px;border-style: none;border-color: inherit;font-style:italic;background: transparent;color:#4D054D;cursor:pointer;}
+.Operation_Button:disabled{color:Gray;}
+.Operation_Button:hover{font-family:Tahoma;font-size:11px;font-weight:bold;font-style:italic;}
+.RecordLable{Height:14px;vertical-align:middle;}
+.Asp_TextBox{border: Solid 1px #dbeaf0;}
+.calendar A:link{text-decoration: none;}
+.calendar A:visited{text-decoration: none;}
+.calendar A:hover{text-decoration: none;font-weight: bold;}
+/*---------------------------------------------------Rad ComboBox -------------------------------------------*/
+.RadComboBox_HRSkin,
+.RadComboBox_HRSkin .rcbInput,
+.RadComboBoxDropDown_HRSkin
+{
+	font: 11px Tahoma; /* Changes by trupti */
+	color: #000;        /* #333 Changes by trupti */
+}
+
+/* combobox */
+
+.RadComboBox_HRSkin .rcbInputCellLeft,
+.RadComboBox_HRSkin .rcbInputCellRight,
+.RadComboBox_HRSkin .rcbArrowCellLeft,
+.RadComboBox_HRSkin .rcbArrowCellRight
+{
+	background-image: url('ComboBox/rcbSprite.png');
+}
+
+* html .RadComboBox_HRSkin .rcbInputCellLeft,
+* html .RadComboBox_HRSkin .rcbInputCellRight,
+* html .RadComboBox_HRSkin .rcbArrowCellLeft,
+* html .RadComboBox_HRSkin .rcbArrowCellRight
+{
+	background-image: url('ComboBox/rcbSpriteIE6.png');
+}
+
+.RadComboBox_HRSkin td.rcbInputCellLeft { background-position: 0 0; }
+.RadComboBox_HRSkin td.rcbInputCellRight { background-position: 100% 0; }
+
+.RadComboBox_HRSkin .rcbHovered .rcbInputCellLeft { background-position: 0 0; }
+.RadComboBox_HRSkin .rcbHovered .rcbInputCellRight { background-position: 100% 0; }
+
+.RadComboBox_HRSkin .rcbFocused .rcbInputCellLeft { background-position: 0 0; }
+.RadComboBox_HRSkin .rcbFocused .rcbInputCellRight { background-position: 100% 0; }
+
+.RadComboBox_HRSkin .rcbHovered .rcbReadOnly td.rcbInputCellLeft { background-position: 0 -22px; }
+.RadComboBox_HRSkin .rcbHovered .rcbReadOnly td.rcbInputCellRight { background-position: 100% -22px; }
+
+.RadComboBox_HRSkin .rcbFocused .rcbReadOnly td.rcbInputCellLeft { background-position: 0 -44px; }
+.RadComboBox_HRSkin .rcbFocused .rcbReadOnly td.rcbInputCellRight { background-position: 100% -44px; }
+
+.RadComboBox_HRSkin .rcbInputCell .rcbEmptyMessage
+{
+	color: #666;
+}
+
+.RadComboBox_HRSkin .rcbHovered .rcbInputCell .rcbInput
+{
+	color: #333;     /* #000 Changes by trupti */
+}
+
+.RadComboBox_HRSkin td.rcbArrowCellLeft { background-position: -18px -88px; }
+.RadComboBox_HRSkin td.rcbArrowCellRight { background-position: 0 -88px; }
+
+.RadComboBox_HRSkin .rcbHovered .rcbArrowCellLeft { background-position: -54px -88px; }
+.RadComboBox_HRSkin .rcbHovered .rcbArrowCellRight { background-position: -36px -88px; }
+
+.RadComboBox_HRSkin .rcbFocused .rcbArrowCellLeft { background-position: -90px -88px; }
+.RadComboBox_HRSkin .rcbFocused .rcbArrowCellRight { background-position: -72px -88px; }
+
+.RadComboBox_HRSkin td.rcbArrowCellHidden,
+.RadComboBox_HRSkin .rcbHovered td.rcbArrowCellHidden,
+.RadComboBox_HRSkin .rcbFocused td.rcbArrowCellHidden { background-position: -15px -88px; }
+
+.RadComboBox_HRSkin .rcbHovered .rcbReadOnly td.rcbArrowCellHidden { background-position: -51px -88px; }
+.RadComboBox_HRSkin .rcbFocused .rcbReadOnly td.rcbArrowCellHidden { background-position: -87px -88px; }
+
+/* Read-only styles */
+
+.RadComboBox_HRSkin .rcbReadOnly td.rcbArrowCellLeft { background-position: -18px -88px; }
+.RadComboBox_HRSkin .rcbReadOnly td.rcbArrowCellRight { background-position: -2px -88px; }
+
+.RadComboBox_HRSkin .rcbHovered .rcbReadOnly .rcbArrowCellLeft { background-position: -54px -88px; }
+.RadComboBox_HRSkin .rcbHovered .rcbReadOnly .rcbArrowCellRight { background-position: -38px -88px; }
+
+.RadComboBox_HRSkin .rcbFocused .rcbReadOnly .rcbArrowCellLeft { background-position: -90px -88px; }
+.RadComboBox_HRSkin .rcbFocused .rcbReadOnly .rcbArrowCellRight { background-position: -74px -88px; }
+
+.RadComboBox_HRSkin .rcbReadOnly td.rcbArrowCellHidden { background-position: -15px -88px; }
+.RadComboBox_HRSkin .rcbHovered .rcbReadOnly td.rcbArrowCellHidden { background-position: -51px -88px; }
+.RadComboBox_HRSkin .rcbFocused .rcbReadOnly td.rcbArrowCellHidden { background-position: -87px -88px; }
+
+/* dropdown */
+
+.RadComboBoxDropDown_HRSkin .rcbHeader,
+.RadComboBoxDropDown_HRSkin .rcbFooter,
+.RadComboBoxDropDown_HRSkin .rcbMoreResults a
+{
+	background-image: url('ComboBox/rcbSprite.png');
+}
+
+* html .RadComboBoxDropDown_HRSkin .rcbHeader,
+* html .RadComboBoxDropDown_HRSkin .rcbFooter,
+* html .RadComboBoxDropDown_HRSkin .rcbMoreResults a
+{
+	background-image: url('ComboBox/rcbSpriteIE6.png');
+}
+
+.RadComboBoxDropDown_HRSkin
+{
+	background: #fff;
+	border-color: #002d96;
+	color: #000;
+}
+
+.RadComboBoxDropDown_HRSkin .rcbHeader,
+.RadComboBoxDropDown_HRSkin .rcbFooter
+{
+	background-color: #f1f2f4;
+	background-position: 0 -110px;
+}
+
+.RadComboBoxDropDown_HRSkin .rcbHeader
+{
+	border-bottom-color: #d5d5d5;
+}
+
+.RadComboBoxDropDown_HRSkin .rcbFooter
+{
+	border-top-color: #d5d5d5;
+}
+
+.RadComboBoxDropDown_HRSkin .rcbItem em
+{
+	background: #e5e5e5;
+}
+
+.RadComboBoxDropDown_HRSkin .rcbHovered
+{
+	background: #306ac5;
+	color: #fff;
+}
+
+.RadComboBoxDropDown_HRSkin .rcbSeparator
+{
+    background: #ffeec2;
+    color: #000;
+}
+
+.RadComboBox_HRSkin .rcbDisabled .rcbInputCell .rcbInput,
+.RadComboBoxDropDown_HRSkin .rcbDisabled
+{
+	color: #8d8d8d;
+}
+
+.RadComboBox_HRSkin .rcbDisabled td.rcbInputCellLeft { background-position: 0 -66px; }
+.RadComboBox_HRSkin .rcbDisabled td.rcbInputCellRight { background-position: 100% -66px; }
+.RadComboBox_HRSkin .rcbDisabled td.rcbArrowCellLeft { background-position: -126px -88px; }
+.RadComboBox_HRSkin .rcbDisabled td.rcbArrowCellRight { background-position: -108px -88px; }
+.RadComboBox_HRSkin .rcbDisabled .rcbReadOnly td.rcbArrowCellRight { background-position: -110px -88px; }
+.RadComboBox_HRSkin table.rcbDisabled td.rcbArrowCellHidden,
+.RadComboBox_HRSkin .rcbDisabled .rcbReadOnly td.rcbArrowCellHidden { background-position: -123px -88px; }
+
+.RadComboBoxDropDown_HRSkin .rcbLoading
+{
+	background: #f0f0f0;
+}
+
+.RadComboBoxDropDown_HRSkin .rcbMoreResults
+{
+	border-top-color: #6a8ccb;
+	background-color: #fff;
+	color: #8d8d8d;
+}
+
+.RadComboBoxDropDown_HRSkin .rcbMoreResults a
+{
+	background-position: -157px -94px;
+}
+/*---------------------------------------------------Rad ComboBox -------------------------------------------*/
+
+/*---------------------------------------------------Rad TextBox -------------------------------------------*/
+
+/*global*/
+
+.RadInput_HRSkin,
+.RadInputMgr_HRSkin
+{
+	font:11px Tahoma;
+}
+
+/*textbox states*/
+
+html body .RadInput_HRSkin .riTextBox,
+html body .RadInputMgr_HRSkin
+{
+    border-color:#A587B0; /* Second light color changes done by trupti*/
+	background:#fff;
+	color:#000;
+	font:11px Tahoma;
+}
+
+html body .RadInput_HRSkin .riEmpty,
+html body .RadInput_Empty_HRSkin
+{
+	color:#8d8d8d;
+}
+
+html body .RadInput_HRSkin .riHover,
+html body .RadInput_Hover_HRSkin,
+html body .RadInput_HRSkin .riFocused,
+html body .RadInput_Focused_HRSkin
+{
+	border-color:#986B8E; /* Dark Coloe changes done by trupti*/
+}
+
+html body .RadInput_HRSkin .riRead,
+html body .RadInput_Read_HRSkin
+{
+	border-color:#ccdbed; 
+}
+
+html body .RadInput_HRSkin .riDisabled,
+html body .RadInput_Disabled_HRSkin
+{
+	border-color:#ccdbed; 
+	color:#8d8d8d;
+	cursor:default;
+}
+
+html body .RadInput_HRSkin .riError,
+html body .RadInput_Error_HRSkin
+{
+	border-color:#b32d34 #dc643f #ea8541;
+	background:#fff 100% -298px no-repeat url('Input/sprite.gif');
+	color:#b32d34;
+}
+
+.RadForm.rfdTextbox .RadInput_HRSkin .riError[type="text"],
+.RadForm.rfdTextbox .RadInput_Error_HRSkin[type="text"]
+{
+	border-color:#b32d34 #dc643f #ea8541;
+	background:#fff 100% -298px no-repeat url('Input/sprite.gif');
+	color:#b32d34;
+}
+
+html body .RadInput_HRSkin .riNegative,
+html body .RadInput_Negative_HRSkin
+{
+	color:#565656;
+}
+
+/*buttons*/
+
+.RadInput_HRSkin a
+{
+	background:transparent no-repeat url('Input/sprite.gif');
+}
+
+/*go*/
+
+.RadInput_HRSkin .riBtn a
+{
+	width:20px;
+	height:18px;
+	line-height:18px;
+	background-position:3px 5px;
+}
+
+.RadInput_HRSkin .riBtn a:hover
+{
+	background-position:3px -45px;
+}
+
+/*spin*/
+
+.RadInput_HRSkin .riSpin a
+{
+	width:15px;
+	height:7px;
+	line-height:7px;
+}
+
+.RadInput_HRSkin .riUp
+{
+	background-position:4px -98px;
+}
+
+.RadInput_HRSkin .riUp:hover
+{
+	background-position:4px -148px;
+}
+
+.RadInput_HRSkin a.riDown
+{
+	background-position:4px -199px;
+}
+
+.RadInput_HRSkin a.riDown:hover
+{
+	background-position:4px -249px;
+}
+
+/*label*/
+
+.RadInput_HRSkin .riLabel
+{
+	color:#000;
+}
+
+/*---------------------------------------------------Rad TextBox -------------------------------------------*/
+
+/*---------------------------------------------------Rad Grid -------------------------------------------*/
+
+/*global*/
+
+.RadGrid_HRSkin
+{
+    border:1px solid #864086; /* changes done by trupti grid outer border color */
+    background:#fff;
+    color:#000;
+}
+
+.RadGrid_HRSkin,
+.RadGrid_HRSkin .rgMasterTable,
+.RadGrid_HRSkin .rgDetailTable,
+.RadGrid_HRSkin .rgGroupPanel table,
+.RadGrid_HRSkin .rgCommandRow table,
+.RadGrid_HRSkin .rgEditForm table,
+.RadGrid_HRSkin .rgPager table,
+.GridToolTip_HRSkin
+{
+    font:11px/16px Tahoma;
+}
+
+.RadGrid_HRSkin .rgMasterTable,
+.RadGrid_HRSkin .rgDetailTable
+{
+    border-collapse:separate;
+}
+
+.RadGrid_HRSkin .rgRow,
+.RadGrid_HRSkin .rgAltRow,
+.RadGrid_HRSkin .rgHeader,
+.RadGrid_HRSkin .rgResizeCol,
+.RadGrid_HRSkin .rgPager,
+.RadGrid_HRSkin .rgGroupPanel,
+.RadGrid_HRSkin .rgGroupHeader
+{
+	cursor:default;
+}
+
+.RadGrid_HRSkin input[type="image"]
+{
+	cursor:pointer;
+}
+
+.RadGrid_HRSkin .rgRow td,
+.RadGrid_HRSkin .rgAltRow td,
+.RadGrid_HRSkin .rgEditRow td,
+.RadGrid_HRSkin .rgFooter td,
+.RadGrid_HRSkin .rgFilterRow td,
+.RadGrid_HRSkin .rgHeader,
+.RadGrid_HRSkin .rgResizeCol,
+.RadGrid_HRSkin .rgGroupHeader td
+{
+	padding-left:7px;
+	padding-right:7px;
+}
+
+.RadGrid_HRSkin .rgClipCells .rgHeader,
+.RadGrid_HRSkin .rgClipCells .rgFilterRow>td,
+.RadGrid_HRSkin .rgClipCells .rgRow>td,
+.RadGrid_HRSkin .rgClipCells .rgAltRow>td,
+.RadGrid_HRSkin .rgClipCells .rgEditRow>td,
+.RadGrid_HRSkin .rgClipCells .rgFooter>td
+{
+	overflow:hidden;
+}
+
+.RadGrid_HRSkin .rgHeader:first-child,
+.RadGrid_HRSkin th.rgResizeCol:first-child,
+.RadGrid_HRSkin .rgFilterRow>td:first-child,
+.RadGrid_HRSkin .rgRow>td:first-child,
+.RadGrid_HRSkin .rgAltRow>td:first-child
+{
+	border-left:0;
+	padding-left:8px;
+}
+
+.RadGrid_HRSkin .rgAdd,
+.RadGrid_HRSkin .rgRefresh,
+.RadGrid_HRSkin .rgEdit,
+.RadGrid_HRSkin .rgDel,
+.RadGrid_HRSkin .rgFilter,
+.RadGrid_HRSkin .rgPagePrev,
+.RadGrid_HRSkin .rgPageNext,
+.RadGrid_HRSkin .rgPageFirst,
+.RadGrid_HRSkin .rgPageLast,
+.RadGrid_HRSkin .rgExpand,
+.RadGrid_HRSkin .rgCollapse,
+.RadGrid_HRSkin .rgSortAsc,
+.RadGrid_HRSkin .rgSortDesc,
+.RadGrid_HRSkin .rgUpdate,
+.RadGrid_HRSkin .rgCancel,
+.RadGrid_HRSkin .rgUngroup,
+.RadGrid_HRSkin .rgExpXLS,
+.RadGrid_HRSkin .rgExpDOC,
+.RadGrid_HRSkin .rgExpPDF,
+.RadGrid_HRSkin .rgExpCSV
+{
+	width:16px;
+	height:16px;
+	border:0;
+	margin:0;
+	padding:0;
+	background-color:transparent;
+	background-image:url('Grid/sprite.gif');
+	background-repeat:no-repeat;
+	vertical-align:middle;
+	font-size:1px;
+	cursor:pointer;
+}
+
+.RadGrid_HRSkin .rgGroupItem input,
+.RadGrid_HRSkin .rgCommandRow img,
+.RadGrid_HRSkin .rgHeader input,
+.RadGrid_HRSkin .rgFilterRow img,
+.RadGrid_HRSkin .rgFilterRow input,
+.RadGrid_HRSkin .rgPager img
+{
+	vertical-align:middle;
+}
+
+/*header*/
+
+.RadGrid_HRSkin .rgHeaderDiv
+{
+	background:#d6e5f3 0 -7750px repeat-x url('Grid/sprite.gif');
+}
+.rgTwoLines .rgHeaderDiv
+{
+	background-position:0 -7250px;
+}
+
+.rgNoScrollImage .rgHeaderDiv
+{
+	background-image:none;
+}
+
+.RadGrid_HRSkin .rgHeader,
+.RadGrid_HRSkin th.rgResizeCol
+{
+	border:0;
+	/*border-left:1px solid #89aee5;
+	border-bottom:1px solid #5d8cc9;  trupti*/
+	border-left:1px solid #864086;
+	border-bottom:1px solid #864086;
+	padding-top:5px;
+	padding-bottom:4px;
+	/*background:0 -2300px repeat-x #7da5e0 url('Grid/sprite.gif'); trupti*/
+	background:0 -2300px repeat-x #864086 url('Grid/sprite.gif');
+	text-align:left;
+	font-weight:normal;
+}
+
+.RadGrid_HRSkin th.rgSorted
+{
+	background-color:#ef9718;
+	background-position:0 -2600px;
+}
+
+.RadGrid_HRSkin .rgHeader,
+.RadGrid_HRSkin .rgHeader a
+{
+    color:White; /*changes done by trupti grid header font color */
+    /*font-weight:bold;*/
+    text-decoration:none;
+}
+
+.RadGrid_HRSkin .rgCheck
+{
+	height:15px;
+	margin-top:0;
+	margin-bottom:0;
+	padding:0;
+	cursor:default;
+}
+
+/*rows*/
+
+.RadGrid_HRSkin .rgRow td,
+.RadGrid_HRSkin .rgAltRow td,
+.RadGrid_HRSkin .rgEditRow td,
+.RadGrid_HRSkin .rgFooter td
+{
+	border:1px solid;
+	border-top:0;
+	border-right:0;
+	padding-top:4px;
+	padding-bottom:3px;
+}
+
+.RadGrid_HRSkin .rgRow td,
+.RadGrid_HRSkin .rgAltRow td
+{
+	/*border-color:#d0d7e5;              trupti*/
+	border-color:#864086;
+}
+
+.RadGrid_HRSkin .rgRow .rgSorted,
+.RadGrid_HRSkin .rgAltRow .rgSorted
+{
+	background-color:#f2f2f2;
+}
+
+.RadGrid_HRSkin .rgSelectedRow .rgSorted,
+.RadGrid_HRSkin .rgActiveRow .rgSorted,
+.RadGrid_HRSkin .rgHoveredRow .rgSorted,
+.RadGrid_HRSkin .rgEditRow .rgSorted
+{
+	background-color:transparent;
+}
+
+.RadGrid_HRSkin .rgRow a,
+.RadGrid_HRSkin .rgAltRow a,
+.RadGrid_HRSkin .rgEditRow a,
+.RadGrid_HRSkin .rgFooter a,
+.RadGrid_HRSkin .rgEditForm a
+{
+	color:#000;
+}
+
+.RadGrid_HRSkin .rgSelectedRow
+{
+    background:#97b8e8 0 -3900px repeat-x url('Grid/sprite.gif');
+}
+*+html .RadGrid_HRSkin .rgSelectedRow .rgSorted{background-color:#97b8e8}
+* html .RadGrid_HRSkin .rgSelectedRow .rgSorted{background-color:#97b8e8}
+
+.RadGrid_HRSkin .rgActiveRow,
+.RadGrid_HRSkin .rgHoveredRow
+{
+    background:#ffd192 0 -2900px repeat-x url('Grid/sprite.gif');
+}
+*+html .RadGrid_HRSkin .rgActiveRow .rgSorted,
+*+html .RadGrid_HRSkin .rgHoveredRow .rgSorted{background-color:#ffd192}
+* html .RadGrid_HRSkin .rgActiveRow .rgSorted,
+* html .RadGrid_HRSkin .rgHoveredRow .rgSorted{background-color:#ffd192}
+
+.RadGrid_HRSkin .rgEditRow
+{
+	/*background:#c8dbf6;        trupti*/
+	background:White;
+}
+/**+html .RadGrid_HRSkin .rgEditRow .rgSorted{background-color:#c8dbf6}
+* html .RadGrid_HRSkin .rgEditRow .rgSorted{background-color:#c8dbf6} trupti*/
+*+html .RadGrid_HRSkin .rgEditRow .rgSorted{background-color:White}
+* html .RadGrid_HRSkin .rgEditRow .rgSorted{background-color:White}
+
+.RadGrid_HRSkin .rgSelectedRow td,
+.RadGrid_HRSkin .rgActiveRow td,
+.RadGrid_HRSkin .rgHoveredRow td,
+.RadGrid_HRSkin .rgEditRow td
+{
+	border-left:0;
+	padding-left:8px;
+}
+
+.RadGrid_HRSkin .rgSelectedRow td
+{
+	/*border-bottom-color:#002d96;                  trupti*/
+	border-bottom-color:#864086;
+}
+
+.RadGrid_HRSkin .rgActiveRow td,
+.RadGrid_HRSkin .rgHoveredRow td
+{
+	/*border-color:#d0d7e5;                       trupti*/
+	border-color:#864086;
+}
+
+/*footer*/
+
+.RadGrid_HRSkin .rgFooterDiv,
+.RadGrid_HRSkin .rgFooter
+{
+	/*background:#d5e4f3 0 -6500px repeat-x url('Grid/sprite.gif');            trupti*/
+	background:#ffbcff 0 -6500px repeat-x url('Grid/sprite.gif');
+}
+
+.RadGrid_HRSkin .rgFooter td
+{
+	border-width:1px 0;
+	/*border-color:#567db0 #fff #fff;            trupti*/
+	border-color:#864086 #ffbcff #ffbcff;
+	padding-left:8px;
+}
+
+/*status*/
+
+.RadGrid_HRSkin .rgPager .rgStatus
+{
+	width:35px;
+	border:0;
+	border-top:1px solid;
+	border-right:1px solid;
+	border-color:#5d8cc9 #9cb9dc;
+	padding:3px;
+}
+
+.RadGrid_HRSkin .rgStatus div
+{
+	width:24px;
+	height:24px;
+	overflow:hidden;
+	border:0;
+	margin:0 auto;
+	padding:0;
+	background:transparent center center no-repeat url('Common/loading_small.gif');
+	text-indent:-2222px;
+}
+
+/*pager*/
+
+.RadGrid_HRSkin .rgPager
+{
+	background:#ffbcff; /*changes done by trupti grid footer color */
+}
+
+.RadGrid_HRSkin .rgPager td
+{
+	padding:0;
+}
+
+.RadGrid_HRSkin .rgPager .rgPagerCell
+{
+	border:0;
+	/*border-top:1px solid #5d8cc9;
+	border-left:1px solid #fff;                   trupti*/
+	border-top:1px solid #ffbcff;
+	border-left:1px solid #ffbcff;
+	padding:6px 0 4px;
+}
+
+.RadGrid_HRSkin .rgWrap
+{
+	float:left;
+	padding:0 10px;
+	line-height:22px;
+	white-space:nowrap;
+}
+
+.RadGrid_HRSkin .rgArrPart1
+{
+	padding-right:0;
+}
+
+.RadGrid_HRSkin .rgArrPart2
+{
+	padding-left:0;
+}
+
+.RadGrid_HRSkin .rgInfoPart
+{
+	float:right;
+	color:#333;
+}
+
+.RadGrid_HRSkin .rgInfoPart strong
+{
+	font-weight:normal;
+	color:#000;
+}
+
+.RadGrid_HRSkin .rgArrPart1 img,
+.RadGrid_HRSkin .rgArrPart2 img
+{
+	margin:0 8px;
+}
+
+.RadGrid_HRSkin .rgPageFirst,
+.RadGrid_HRSkin .rgPagePrev,
+.RadGrid_HRSkin .rgPageNext,
+.RadGrid_HRSkin .rgPageLast
+{
+	width:17px;
+	height:22px;
+	vertical-align:top;
+}
+
+.RadGrid_HRSkin .NextPrev .rgPageFirst,
+.RadGrid_HRSkin .NextPrev .rgPagePrev,
+.RadGrid_HRSkin .NextPrev .rgPageNext,
+.RadGrid_HRSkin .NextPrev .rgPageLast
+{
+	vertical-align:middle;
+}
+
+.RadGrid_HRSkin .rgPageFirst
+{
+	margin:0 3px 0 0;
+	background-position:0 -548px;
+}
+.RadGrid_HRSkin .rgPageFirst:hover
+{
+	background-position:0 -598px;
+}
+.RadGrid_HRSkin .rgPagePrev
+{
+	margin:0 3px 0 0;
+	background-position:0 -698px;
+}
+.RadGrid_HRSkin .rgPagePrev:hover
+{
+	background-position:0 -748px;
+}
+.RadGrid_HRSkin .rgPageNext
+{
+	margin:0 0 0 3px;
+	background-position:0 -848px;
+}
+.RadGrid_HRSkin .rgPageNext:hover
+{
+	background-position:0 -898px;
+}
+.RadGrid_HRSkin .rgPageLast
+{
+	margin:0 0 0 3px;
+	background-position:0 -998px;
+}
+.RadGrid_HRSkin .rgPageLast:hover
+{
+	background-position:0 -1048px;
+}
+
+.RadGrid_HRSkin .rgPager .rgPagerButton
+{
+	height:22px;
+	border:1px solid #003c74;
+	margin:0 14px 0 0;
+	padding:0 4px 2px;
+	background:#ebe8e3 repeat-x 0 -1550px url('Grid/sprite.gif');
+	color:#000;
+	font:11px/12px Tahoma;
+	vertical-align:middle;
+	cursor:pointer;
+}
+
+.RadGrid_HRSkin .rgNumPart
+{
+	padding:0;
+}
+
+.RadGrid_HRSkin .NumericPages .rgNumPart
+{
+	padding:0 10px;
+}
+
+.RadGrid_HRSkin .rgNumPart a:hover,
+.RadGrid_HRSkin .rgNumPart a:hover span,
+.RadGrid_HRSkin .rgNumPart a.rgCurrentPage,
+.RadGrid_HRSkin .rgNumPart a.rgCurrentPage span
+{
+	background:no-repeat url('Grid/sprite.gif');
+}
+
+.RadGrid_HRSkin .rgNumPart a
+{
+	float:left;
+	margin:0;
+	padding:0 5px 0 0;
+	color:#000;
+	text-decoration:none;
+}
+
+.RadGrid_HRSkin .rgNumPart span
+{
+	float:left;
+	padding:0 0 0 5px;
+}
+
+.RadGrid_HRSkin .rgNumPart a:hover
+{
+	background-position:100% -1248px;
+}
+
+.RadGrid_HRSkin .rgNumPart a:hover span
+{
+	background-position:0 -1148px;
+	cursor:pointer;
+}
+
+.RadGrid_HRSkin .rgNumPart a.rgCurrentPage,
+.RadGrid_HRSkin .rgNumPart a.rgCurrentPage:hover
+{
+	background-position:100% -1448px;
+	cursor:default;
+}
+
+.RadGrid_HRSkin .rgNumPart a.rgCurrentPage span,
+.RadGrid_HRSkin .rgNumPart a.rgCurrentPage:hover span
+{
+	background-position:0 -1348px;
+	cursor:default;
+}
+
+.RadGrid_HRSkin .NextPrevNumericAndAdvanced .rgAdvPart
+{
+	float:none;
+	text-align:center;
+}
+
+.RadGrid_HRSkin .rgPager .RadSlider
+{
+	float:left;
+	margin:0 10px 0 0;
+}
+
+.RadGrid_HRSkin .rgPager .rgPagerLabel,
+.RadGrid_HRSkin .rgPager .RadComboBox,
+.RadGrid_HRSkin .rgPager .RadInput_HRSkin
+{
+	margin:0 4px 0 0;
+	vertical-align:middle;
+}
+
+*+html .RadGrid_HRSkin .rgPager .RadComboBox{margin-top:-1px;}
+* html .RadGrid_HRSkin .rgPager .RadComboBox{margin-top:-1px;padding:1px 0;}
+
+.RadGrid_HRSkin .rgPagerTextBox
+{
+	text-align:center;
+}
+
+/*sorting, reordering*/
+
+.RadGrid_HRSkin .rgHeader .rgSortAsc
+{
+	background-position:3px -146px;
+	height:10px;
+}
+
+.RadGrid_HRSkin .rgHeader .rgSortDesc
+{
+	background-position:3px -96px;
+	height:10px;
+}
+
+.GridReorderTop_HRSkin,
+.GridReorderBottom_HRSkin
+{
+	width:9px !important;
+	height:9px !important;
+	margin-left:-5px;
+	background:0 0 no-repeat url('Grid/sprite.gif');
+}
+
+.GridReorderBottom_HRSkin
+{
+	background-position:0 -50px;
+}
+
+/*filtering*/
+
+.RadGrid_HRSkin .rgFilterRow
+{
+	background:#d6e5f3;
+}
+
+.RadGrid_HRSkin .rgFilterRow td
+{
+    padding-top:5px;
+    padding-bottom:6px;
+    border:solid #89aee5;
+    border-width:0 0 1px 1px;
+}
+
+.RadGrid_HRSkin .rgFilter
+{
+	width:22px;
+	height:22px;
+	margin:0 0 0 2px;
+	background-position:0 -300px;
+}
+
+.RadGrid_HRSkin .rgFilter:hover
+{
+	background-position:0 -350px;
+}
+
+.RadGrid_HRSkin .rgFilterActive,
+.RadGrid_HRSkin .rgFilterActive:hover
+{
+	background-position:0 -400px;
+}
+
+.RadGrid_HRSkin .rgFilterBox
+{
+	border:1px solid #c3d9f9;
+	padding:2px 1px 3px;
+	font:11px Tahoma;
+	color:#000;
+	vertical-align:middle;
+}
+
+/*grouping*/
+
+.RadGrid_HRSkin .rgGroupPanel
+{
+	height:24px;
+	border:0;
+	border-bottom:1px solid #002d96;
+	background:#d5e4f3 -1900px repeat-x url('Grid/sprite.gif');
+}
+
+.RadGrid_HRSkin .rgGroupPanel td
+{
+	border:0;
+	padding:3px 4px;
+	vertical-align:middle;
+}
+
+.RadGrid_HRSkin .rgGroupPanel td td
+{
+	padding:0;
+}
+
+.RadGrid_HRSkin .rgGroupPanel .rgSortAsc
+{
+	height:12px;
+	background-position:4px -146px;
+}
+
+.RadGrid_HRSkin .rgGroupPanel .rgSortDesc
+{
+	height:12px;
+	background-position:4px -96px;
+}
+
+.RadGrid_HRSkin .rgUngroup
+{
+	background-position:0 -7200px;
+}
+
+.RadGrid_HRSkin .rgGroupItem
+{
+	border:1px solid #4b78ca;
+	padding:0 2px 1px 3px;
+	background:#eae7e2 0 -7000px repeat-x url('Grid/sprite.gif');
+	color:#000;
+	line-height:20px;
+	font-weight:normal;
+	vertical-align:middle;
+}
+
+.RadGrid_HRSkin .rgGroupHeader
+{
+    background:#d7e6f7;
+    font-size:1.1em;
+    line-height:21px;
+	color:#0045d6;
+}
+
+.RadGrid_HRSkin .rgGroupHeader td
+{
+	border-top:1px solid #fcfdfe;
+	border-bottom:1px solid #8fb2e6;
+    padding:0 7px 0 8px;
+}
+
+.RadGrid_HRSkin td.rgGroupCol,
+.RadGrid_HRSkin td.rgExpandCol
+{
+	background:#d7e6f7 none;
+	border-color:#d7e6f7;
+}
+
+.RadGrid_HRSkin .rgGroupHeader .rgExpand
+{
+	background-position:5px -495px;
+}
+
+.RadGrid_HRSkin .rgGroupHeader .rgCollapse
+{
+	background-position:3px -93px;
+}
+
+.RadGrid_HRSkin .rgGroupHeader td p
+{
+    display:inline;
+    margin:0;
+    padding:0 10px;
+}
+
+.RadGrid_HRSkin .rgGroupHeader td div div
+{
+	top:-0.8em;
+	padding:0 10px;
+}
+
+.RadGrid_HRSkin .rgGroupHeader td div div div
+{
+	top:0;
+	padding:0;
+	border:0;
+}
+
+/*editing*/
+
+.RadGrid_HRSkin .rgEditForm
+{
+	border-bottom:1px solid #d0d7e5;
+}
+
+.RadGrid_HRSkin .rgUpdate
+{
+	background-position:0 -1800px;
+}
+
+.RadGrid_HRSkin .rgCancel
+{
+	background-position:2px -1848px;
+}
+
+/*hierarchy*/
+
+.RadGrid_HRSkin .rgDetailTable
+{
+	border:1px solid #002d96;
+	border-right-width:0;
+}
+
+.RadGrid_HRSkin .rgExpand
+{
+	background-position:5px -496px;
+}
+
+.RadGrid_HRSkin .rgCollapse
+{
+	background-position:3px -94px;
+}
+
+/*command row*/
+
+.RadGrid_HRSkin .rgCommandRow
+{
+	background:#033098 0 -2100px repeat-x url('Grid/sprite.gif');
+	color:#fff;
+	font-weight:bold; /*trupti*/
+}
+
+.RadGrid_HRSkin .rgCommandCell
+{
+	border:0;
+	padding:4px 7px 6px;
+}
+
+.RadGrid_HRSkin thead .rgCommandCell
+{
+	/*border-bottom:1px solid #002d96;                trupti*/
+	border-bottom:1px solid #864086;
+}
+
+.RadGrid_HRSkin tfoot .rgCommandCell
+{
+	/*border-top:1px solid #002d96;                      trupti*/
+	border-top:1px solid #864086;
+}
+
+.RadGrid_HRSkin .rgCommandTable,
+.RadGrid_HRSkin .rgCommandTable td
+{
+	border:0;
+	padding:0;
+}
+
+.RadGrid_HRSkin .rgCommandRow a
+{
+	color:#fff;
+	font-weight:bold; /*trupti*/
+	text-decoration:none;
+}
+
+.RadGrid_HRSkin .rgAdd
+{
+	margin-right:3px;
+	background-position:0 -1650px;
+}
+
+.RadGrid_HRSkin .rgRefresh
+{
+	margin-right:3px;
+	background-position:0 -1600px;
+}
+
+.RadGrid_HRSkin .rgEdit
+{
+	background-position:0 -1700px;
+}
+
+.RadGrid_HRSkin .rgDel
+{
+	background-position:0 -1750px;
+}
+
+.RadGrid_HRSkin .rgExpXLS,
+.RadGrid_HRSkin .rgExpDOC,
+.RadGrid_HRSkin .rgExpPDF,
+.RadGrid_HRSkin .rgExpCSV
+{
+	background-image:url('../Common/Grid/export.gif');
+}
+
+.RadGrid_HRSkin .rgExpXLS
+{
+	background-position:0 0;
+}
+.RadGrid_HRSkin .rgExpDOC
+{
+	background-position:0 -50px;
+}
+.RadGrid_HRSkin .rgExpPDF
+{
+	background-position:0 -100px;
+}
+.RadGrid_HRSkin .rgExpCSV
+{
+	background-position:0 -150px;
+}
+
+/*multirow select*/
+
+.GridRowSelector_HRSkin
+{
+	background:#002d96;
+}
+
+/*row drag n drop*/
+
+.GridItemDropIndicator_HRSkin
+{
+    border-top:1px dashed #002d96;
+}
+
+/*tooltip*/
+
+.GridToolTip_HRSkin
+{
+	border:1px solid #6187b8;
+	padding:3px;
+	background:#ccddf5;
+	color:#000;
+}
+
+/*rtl*/
+
+.RadGridRTL_HRSkin .rgHeader,
+.RadGridRTL_HRSkin .rgResizeCol
+{
+	text-align:right;
+}
+
+.RadGridRTL_HRSkin .rgHeader:first-child,
+.RadGridRTL_HRSkin th.rgResizeCol:first-child,
+.RadGridRTL_HRSkin .rgFilterRow>td:first-child,
+.RadGridRTL_HRSkin .rgRow>td:first-child,
+.RadGridRTL_HRSkin .rgAltRow>td:first-child
+{
+	border-left:1px solid;
+	padding-left:7px;
+}
+
+.RadGridRTL_HRSkin .rgPager .rgStatus
+{
+	border-right:0;
+	border-left-width:1px;
+}
+
+.RadGridRTL_HRSkin .rgWrap
+{
+	float:right;
+}
+
+.RadGridRTL_HRSkin .rgInfoPart
+{
+	float:left;
+}
+
+.RadGridRTL_HRSkin .rgNumPart
+{
+	width:220px;
+}
+
+.RadGridRTL_HRSkin .rgNumPart a
+{
+	float:right;
+}
+
+.RadGridRTL_HRSkin .rgPageFirst
+{
+	background-position:0 -998px;
+}
+.RadGridRTL_HRSkin .rgPageFirst:hover
+{
+	background-position:0 -1048px;
+}
+.RadGridRTL_HRSkin .rgPagePrev
+{
+	background-position:0 -848px;
+}
+.RadGridRTL_HRSkin .rgPagePrev:hover
+{
+	background-position:0 -898px;
+}
+.RadGridRTL_HRSkin .rgPageNext
+{
+	background-position:0 -698px;
+}
+.RadGridRTL_HRSkin .rgPageNext:hover
+{
+	background-position:0 -748px;
+}
+.RadGridRTL_HRSkin .rgPageLast
+{
+	background-position:0 -548px;
+}
+.RadGridRTL_HRSkin .rgPageLast:hover
+{
+	background-position:0 -598px;
+}
+
+.RadGridRTL_HRSkin .rgDetailTable
+{
+	border-right-width:1px;
+	border-left-width:0;
+}
+/*---------------------------------------------------Rad Grid -------------------------------------------*/
+
+
+/*---------------------------------------------------Rad TabStrip -------------------------------------------*/
+
+.RadTabStrip_HRSkin .rtsLI,
+.RadTabStrip_HRSkin .rtsLink
+{
+	color: #000;
+	font: 11px/26px Tahoma;
+}
+
+.RadTabStrip_HRSkin .rtsLink:hover
+{
+	color: #4477dd;
+}
+
+.RadTabStrip_HRSkin .rtsSelected:hover
+{
+	color: #000;
+}
+
+.RadTabStripLeft_HRSkin .rtsSeparator,
+.RadTabStripRight_HRSkin .rtsSeparator
+{
+	background: #003C74;
+}
+
+/* <disabled tabs> */
+.RadTabStrip_HRSkin .rtsLevel .rtsDisabled,
+.RadTabStrip_HRSkin .rtsLevel .rtsDisabled:hover
+{
+	color: #aaa;
+}
+/* </disabled tabs> */
+
+/* <scrolling arrows> */
+.RadTabStrip_HRSkin .rtsNextArrow,
+.RadTabStrip_HRSkin .rtsPrevArrow,
+.RadTabStrip_HRSkin .rtsPrevArrowDisabled,
+.RadTabStrip_HRSkin .rtsNextArrowDisabled
+{
+	background-image: url('TabStrip/TabStripStates.png');
+}
+/* </scrolling arrows> */
+
+/* <tab backgrounds> */
+
+.RadTabStripTop_HRSkin .rtsLevel { background-color: transparent; }
+
+.RadTabStripTop_HRSkin .rtsLevel .rtsLink,
+.RadTabStripTop_HRSkin .rtsLevel .rtsOut,
+.RadTabStripBottom_HRSkin .rtsLevel .rtsLink,
+.RadTabStripBottom_HRSkin .rtsLevel .rtsOut,
+.RadTabStripTop_HRSkin_Baseline .rtsLevel,
+.RadTabStripBottom_HRSkin_Baseline .rtsLevel { background-image: url('TabStrip/TabStripStates.png'); }
+
+.RadTabStripLeft_HRSkin .rtsLink,
+.RadTabStripRight_HRSkin .rtsLink { background-image: url('TabStrip/TabStripVStates.png'); }
+
+.RadTabStripLeft_HRSkin .rtsLast .rtsLink,
+.RadTabStripRight_HRSkin .rtsLast .rtsLink
+{
+	border-bottom: 1px solid #003c74;
+}
+
+.RadTabStripRight_HRSkin .rtsLink,
+.RadTabStripRight_HRSkin .rtsLI .rtsDisabled:hover { background-position: 100% 0; }
+.RadTabStripRight_HRSkin .rtsLink:hover { background-position: 100% -200px; }
+.RadTabStripRight_HRSkin .rtsSelected,
+.RadTabStripRight_HRSkin .rtsSelected:hover { background-position: 100% -400px; }
+/* </tab backgrounds> */
+
+
+/* <background positioning: tabs with hovers> */
+
+/* <orientation: top> */
+
+.RadTabStripTop_HRSkin .rtsLink { background-position: 0 0; }
+.RadTabStripTop_HRSkin .rtsOut { background-position: 100% 0; }
+
+.RadTabStripTop_HRSkin .rtsLink:hover { background-position: 0 -52px; }
+.RadTabStripTop_HRSkin .rtsLink:hover .rtsOut { background-position: 100% -52px; }
+
+.RadTabStripTop_HRSkin .rtsSelected,
+.RadTabStripTop_HRSkin .rtsSelected:hover { background-position: 0 -26px; }
+.RadTabStripTop_HRSkin .rtsSelected .rtsOut,
+.RadTabStripTop_HRSkin .rtsSelected:hover .rtsOut { background-position: 100% -26px; }
+
+.RadTabStripTop_HRSkin .rtsDisabled:hover { background-position: 0 0; }
+.RadTabStripTop_HRSkin .rtsDisabled:hover .rtsOut { background-position: 100% 0; }
+
+.RadTabStripTop_HRSkin_Baseline .rtsLevel { background-position: 0 100%; background-repeat: repeat-x; }
+
+/* </orientation: top> */
+
+/* <orientation: bottom> */
+
+.RadTabStripBottom_HRSkin .rtsLink { background-position: 0 -182px; }
+.RadTabStripBottom_HRSkin .rtsOut { background-position: 100% -182px; }
+
+.RadTabStripBottom_HRSkin .rtsLink:hover { background-position: 0 -130px; }
+.RadTabStripBottom_HRSkin .rtsLink:hover .rtsOut { background-position: 100% -130px; }
+
+.RadTabStripBottom_HRSkin .rtsSelected,
+.RadTabStripBottom_HRSkin .rtsSelected:hover { background-position: 0 -156px; }
+.RadTabStripBottom_HRSkin .rtsSelected .rtsOut,
+.RadTabStripBottom_HRSkin .rtsSelected:hover .rtsOut { background-position: 100% -156px; }
+
+.RadTabStripBottom_HRSkin .rtsDisabled:hover { background-position: 0 -182px; }
+.RadTabStripBottom_HRSkin .rtsDisabled:hover .rtsOut { background-position: 100% -182px; }
+
+.RadTabStripBottom_HRSkin_Baseline .rtsLevel { background-position: 0 -599px; background-repeat: repeat-x; }
+
+/* </orientation: bottom> */
+
+/* <orientation: right> */
+
+.RadTabStripRight_HRSkin .rtsUL .rtsLink,
+.RadTabStripRight_HRSkin .rtsUL .rtsLI .rtsDisabled:hover { background-position: 100% 0; text-align: left; }
+.RadTabStripRight_HRSkin .rtsUL .rtsLink:hover { background-position: 100% -200px; }
+.RadTabStripRight_HRSkin .rtsUL .rtsSelected,
+.RadTabStripRight_HRSkin .rtsUL .rtsSelected:hover { background-position: 100% -400px; }
+
+/* </orientation: right> */
+
+/* </background positioning: tabs with hovers> */
+
+/* <simplistic sub-item styles> */
+
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel2,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel3,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel4 { background: #fff; }
+
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel2 .rtsSelected,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel3 .rtsSelected,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel4 .rtsSelected
+{
+	text-decoration: underline;
+}
+
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel2 .rtsLink,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel2 .rtsOut,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel2 .rtsIn,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel3 .rtsLink,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel3 .rtsOut,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel3 .rtsIn,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel4 .rtsLink,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel4 .rtsOut,
+.RadTabStrip_HRSkin_SimpleSubItems .rtsLevel4 .rtsIn
+{
+	background: none;
+}
+
+/* </simplistic sub-item styles> */
+
+/*---------------------------------------------------Rad TabStrip -------------------------------------------*/
+
+/*---------------------------------------------------Rad Calendar -------------------------------------------*/
+
+/*Telerik RadCalendar Outlook skin*/
+
+table.RadCalendar_HRSkin
+{
+	table-layout:auto;
+	border-collapse:separate;
+	border:0;
+	background:#fff;
+	font:11px Tahoma;
+	width:220px;
+}
+
+/*titlebar*/
+
+.RadCalendar_HRSkin .rcTitlebar
+{
+	width:100%;
+	border:1px solid;
+	border-color:#002d96 #002d96 #89aee5;
+	padding:0;
+	background:#7da5e0 0 -1000px repeat-x url('Calendar/sprite.gif');
+	color:#000;
+}
+
+.RadCalendar_HRSkin .rcTitlebar table
+{
+	table-layout:auto;
+	width:100%;
+	border-collapse:separate;
+	border:0;
+	font:11px/22px Tahoma;
+}
+
+.RadCalendar_HRSkin .rcTitlebar td
+{
+	border:0;
+	padding:0 0 2px;
+	text-align:center;
+	vertical-align:middle;
+}
+
+.RadCalendar_HRSkin .rcTitlebar .rcTitle
+{
+	width:100%;
+	cursor:pointer;
+}
+.RadCalendar_HRSkin .rcNoNav .rcTitle
+{
+	cursor:default;
+}
+
+.RadCalendar_HRSkin .rcTitlebar .rcPrev,
+.RadCalendar_HRSkin .rcTitlebar .rcNext,
+.RadCalendar_HRSkin .rcTitlebar .rcFastPrev,
+.RadCalendar_HRSkin .rcTitlebar .rcFastNext
+{
+	display:block;
+	width:17px;
+	height:17px;
+	overflow:hidden;
+	margin:1px 2px 0;
+	background:transparent url('Calendar/sprite.gif') no-repeat;
+	text-indent:-2222px;
+	text-decoration:none;
+	color:#ccc;
+}
+
+.RadCalendar_HRSkin .rcTitlebar .rcFastPrev
+{
+	margin-left:4px;
+	background-position:0 -200px;
+}
+
+.RadCalendar_HRSkin .rcTitlebar .rcPrev
+{
+	background-position:0 -300px;
+}
+
+.RadCalendar_HRSkin .rcTitlebar .rcNext
+{
+	background-position:0 -400px;
+}
+
+.RadCalendar_HRSkin .rcTitlebar .rcFastNext
+{
+	margin-right:4px;
+	background-position:0 -500px;
+}
+
+.RadCalendar_HRSkin .rcMain
+{
+	width:100%;
+	border:1px solid #002d96;
+	border-top:0;
+	padding:0;
+}
+
+.RadCalendar_HRSkin .rcMainTable
+{
+	table-layout:auto;
+	width:100%;
+	border-collapse:separate;
+	border:0;
+	color:#000;
+	font:11px/20px Tahoma;
+}
+
+/*header, footer*/
+
+.RadCalendar_HRSkin .rcHeader,
+.RadCalendar_HRSkin .rcFooter
+{
+	border:1px solid #002d96;
+	border-top:0;
+	padding:0;
+}
+
+/*week numbers and days*/
+
+.RadCalendar_HRSkin .rcRow th,
+.RadCalendar_HRSkin .rcWeek th
+{
+	border:0;
+	font-weight:normal;
+	vertical-align:middle;
+	cursor:default;
+}
+
+.RadCalendar_HRSkin .rcWeek th
+{
+	border-bottom:1px solid #89aee5;
+	padding:2px 6px 2px 0;
+	text-align:right;
+}
+
+.RadCalendar_HRSkin .rcWeek .rcViewSel,
+.RadCalendar_HRSkin .rcRow th
+{
+	width:12px;
+	padding:0 7px 0 9px;
+	background:#e9eeee;
+	text-align:center;
+}
+
+.RadCalendar_HRSkin .rcRow th
+{
+	color:#555;
+}
+
+/*date cells*/
+
+.RadCalendar_HRSkin .rcRow td
+{
+	border:1px solid #fff;
+	padding:0;
+	text-align:right;
+	vertical-align:middle;
+}
+
+.RadCalendar_HRSkin .rcMain .rcRow a,
+.RadCalendar_HRSkin .rcMain .rcRow span
+{
+	display:block;
+	padding:1px 5px 1px 0;
+	text-decoration:none;
+	color:#000;
+}
+
+.RadCalendar_HRSkin .rcPreview .rcRow a
+{
+	outline:none;
+}
+
+.RadCalendar_HRSkin .rcMain .rcWeekend a
+{
+	color:#444;
+}
+
+.RadCalendar_HRSkin .rcRow .rcToday
+{
+	border-color:#bb5503;
+}
+
+.RadCalendar_HRSkin .rcMain .rcOtherMonth a
+{
+	color:#777;
+}
+
+.RadCalendar_HRSkin .rcMain .rcOutOfRange span
+{
+	color:#777;
+	cursor:default;
+}
+
+.RadCalendar_HRSkin .rcRow .rcHover
+{
+	border-color:#002d96;
+	background:#ffd295 0 -1600px repeat-x url('Calendar/sprite.gif');
+}
+
+.RadCalendar_HRSkin .rcRow .rcSelected
+{
+	border-color:#002d96;
+	background:#98b8e8 0 -1700px repeat-x url('Calendar/sprite.gif');
+}
+
+/*multimonth view*/
+
+table.RadCalendarMultiView_HRSkin
+{
+	width:auto;
+}
+
+.RadCalendarMultiView_HRSkin .rcTitlebar
+{
+	border-bottom-color:#002d96;
+	background:#002d96 0 -1200px repeat-x url('Calendar/sprite.gif');
+	color:#fff;
+}
+
+.RadCalendarMultiView_HRSkin .rcTitlebar td
+{
+	padding-bottom:1px;
+}
+
+.RadCalendarMultiView_HRSkin .rcTitlebar table
+{
+	line-height:29px;
+}
+
+.RadCalendarMultiView_HRSkin .rcTitlebar .rcFastPrev
+{
+	background-position:0 -600px;
+}
+
+.RadCalendarMultiView_HRSkin .rcTitlebar .rcPrev
+{
+	background-position:0 -700px;
+}
+
+.RadCalendarMultiView_HRSkin .rcTitlebar .rcNext
+{
+	background-position:0 -800px;
+}
+
+.RadCalendarMultiView_HRSkin .rcTitlebar .rcFastNext
+{
+	background-position:0 -900px;
+}
+
+.RadCalendarMultiView_HRSkin .rcCalendar
+{
+	width:220px;
+	border:1px solid #002d96;
+	border-top:0;
+	padding:0;
+}
+
+.RadCalendarMultiView_HRSkin .rcMainTable .rcTitle
+{
+	border-style:solid;
+	border-width:1px 0;
+	border-color:#002d96 #89aee5 #89aee5;
+	padding:0 0 2px;
+	background:#9ebef5;
+	text-align:center;
+	line-height:22px;
+}
+
+/*month view*/
+
+table.RadCalendarMonthView_HRSkin
+{
+	border-collapse:separate;
+	border:1px solid #002d96;
+	background:#f6f6f6;
+	font:11px Tahoma;
+	color:#000;
+}
+
+table.RadCalendarMonthView_HRSkin td
+{
+	border:0;
+	padding:5px 2px 0;
+}
+
+.RadCalendarMonthView_HRSkin #rcMView_Feb,
+.RadCalendarMonthView_HRSkin #rcMView_Apr,
+.RadCalendarMonthView_HRSkin #rcMView_Jun,
+.RadCalendarMonthView_HRSkin #rcMView_Aug,
+.RadCalendarMonthView_HRSkin #rcMView_Oct,
+.RadCalendarMonthView_HRSkin #rcMView_Dec
+{
+	border-right:1px solid #89aee5;
+}
+
+.RadCalendarMonthView_HRSkin a
+{
+	display:block;
+	padding:2px 4px;
+	text-align:center;
+	text-decoration:none;
+	color:#000;
+}
+
+.RadCalendarMonthView_HRSkin .rcSelected a
+{
+	border:1px solid #002d96;
+	padding:1px 3px;
+	background:#98b8e8 0 -1700px repeat-x url('Calendar/sprite.gif');
+}
+
+.RadCalendarMonthView_HRSkin #rcMView_PrevY a,
+.RadCalendarMonthView_HRSkin #rcMView_NextY a
+{
+	display:block;
+	width:15px;
+	height:13px;
+	overflow:hidden;
+	margin:0 auto;
+	background:transparent no-repeat url('Calendar/sprite.gif');
+	text-indent:-2222px;
+	text-align:center;
+	text-decoration:none;
+	color:#ccc;
+}
+
+.RadCalendarMonthView_HRSkin #rcMView_PrevY a
+{
+	background-position:3px -200px;
+}
+
+.RadCalendarMonthView_HRSkin #rcMView_NextY a
+{
+	background-position:4px -500px;
+}
+
+.RadCalendarMonthView_HRSkin .rcButtons
+{
+	padding:5px 7px 3px;
+	text-align:center;
+}
+
+.RadCalendarMonthView_HRSkin input
+{
+	border:1px solid #003c74;
+	padding:1px 0 0;
+	background:#ebe8e3 0 -2300px repeat-x url('Calendar/sprite.gif');
+	color:#000;
+	font:11px Tahoma;
+	cursor:pointer;
+}
+
+.RadCalendarMonthView_HRSkin #rcMView_Today
+{
+	margin:0 0.4em 0 0;
+}
+
+.RadCalendarMonthView_HRSkin #rcMView_OK
+{
+	padding:0 0.2em;
+}
+
+/*time view*/
+
+table.RadCalendarTimeView_HRSkin
+{
+	border-collapse:separate;
+	border:1px solid #002d96;
+	background:#f6f6f6;
+	font:11px Tahoma;
+}
+
+.RadCalendarTimeView_HRSkin th
+{
+	border:0;
+	border-bottom:1px solid #89aee5;
+	padding:0 0 1px;
+	background:#7da5e0 0 -1000px repeat-x url('Calendar/sprite.gif');
+	color:#000;
+	text-align:center;
+	line-height:23px;
+	cursor:default;
+	font-weight:normal;
+}
+
+table.RadCalendarTimeView_HRSkin td
+{
+	border:0;
+	border-left:1px solid #89aee5;
+	padding:2px 2px 3px;
+}
+
+table.RadCalendarTimeView_HRSkin td:first-child
+{
+	border-left:0;
+}
+
+.RadCalendarTimeView_HRSkin a
+{
+	display:block;
+	padding:2px 6px;
+	text-align:center;
+	color:#000;
+	text-decoration:none;
+}
+
+.RadCalendarTimeView_HRSkin td.rcSelected a
+{
+	border:1px solid #002d96;
+	padding:1px 5px;
+	background:#98b8e8 0 -1700px repeat-x url('Calendar/sprite.gif');
+}
+
+.RadCalendarTimeView_HRSkin td.rcHover a
+{
+	border:1px solid #002d96;
+	padding:1px 5px;
+	background:#ffd295 0 -1600px repeat-x url('Calendar/sprite.gif');
+}
+
+.RadCalendarTimeView_HRSkin .rcFooter
+{
+	border:0;
+	border-top:1px solid #002d96;
+	padding:0;
+}
+
+/*pickers*/
+
+.RadPicker_HRSkin,
+.RadPicker_HRSkin td
+{
+	vertical-align:middle;
+}
+
+.RadPicker_HRSkin .RadInput
+{
+	vertical-align:baseline;
+}
+
+.RadPicker_HRSkin .rcTable
+{
+	table-layout:auto;
+}
+
+.RadPicker_HRSkin table.rcTable,
+.RadPicker_HRSkin table.rcTable td
+{
+	border:0;
+	margin:0;
+	padding:0;
+}
+
+.RadPicker_HRSkin table.rcTable .rcInputCell
+{
+	padding:0 4px 0 0;
+}
+
+.RadPicker_HRSkin td a
+{
+	position:relative;/*FF*/
+	outline:none;/*FF*/
+	z-index:2;/*Opera*/
+	margin:0 2px;
+	text-decoration:none;
+}
+* html .RadPicker_HRSkin td a{position:static}/*IE6*/
+*+html .RadPicker_HRSkin td a{position:static}/*IE7*/
+
+.RadPicker_HRSkin .rcCalPopup,
+.RadPicker_HRSkin .rcTimePopup
+{
+	display:block;
+	overflow:hidden;
+	width:22px;
+	height:22px;
+	background:url('Calendar/sprite.gif') no-repeat;
+	text-indent:-2222px;
+	text-align:center;
+}
+
+.RadPicker_HRSkin .rcCalPopup,
+.RadPicker_HRSkin .rcDisabled.rcCalPopup:hover
+{
+	background-position:0 0;
+}
+
+.RadPicker_HRSkin .rcCalPopup:hover,
+.RadPicker_HRSkin .rcCalPopup:focus,
+.RadPicker_HRSkin .rcCalPopup:active
+{
+	background-position:0 -50px;
+}
+
+.RadPicker_HRSkin .rcTimePopup,
+.RadPicker_HRSkin .rcDisabled.rcTimePopup:hover
+{
+	background-position:0 -100px;
+}
+
+.RadPicker_HRSkin .rcTimePopup:hover,
+.RadPicker_HRSkin .rcTimePopup:focus,
+.RadPicker_HRSkin .rcTimePopup:active
+{
+	background-position:0 -150px;
+}
+
+.RadPicker_HRSkin .rcDisabled,
+.RadCalendarMonthView_HRSkin .rcDisabled
+{
+	opacity:0.5;
+	filter:alpha(opacity=50);
+}
+
+/*rtl*/
+
+.RadCalendarRTL_HRSkin .rcTitlebar .rcFastPrev
+{
+	background-position:0 -500px;
+}
+
+.RadCalendarRTL_HRSkin .rcTitlebar .rcPrev
+{
+	background-position:0 -400px;
+}
+
+.RadCalendarRTL_HRSkin .rcTitlebar .rcNext
+{
+	background-position:0 -300px;
+}
+
+.RadCalendarRTL_HRSkin .rcTitlebar .rcFastNext
+{
+	background-position:0 -200px;
+}
+
+.RadCalendarMultiViewRTL_HRSkin .rcTitlebar .rcFastPrev
+{
+	background-position:0 -900px;
+}
+
+.RadCalendarMultiViewRTL_HRSkin .rcTitlebar .rcPrev
+{
+	background-position:0 -800px;
+}
+
+.RadCalendarMultiViewRTL_HRSkin .rcTitlebar .rcNext
+{
+	background-position:0 -700px;
+}
+
+.RadCalendarMultiViewRTL_HRSkin .rcTitlebar .rcFastNext
+{
+	background-position:0 -600px;
+}
+
+/*---------------------------------------------------Rad Calendar -------------------------------------------*/
+
+
+/*---------------------------------------------BUTTONS BY SANJAY ON 13-07-2019 */
+.btn_Blue {
+    display: inline-block;
+    padding: 6px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    outline: none;
+    color: #fff;
+    background-color: #13a2dc;
+    border: none;
+    border-radius: 8px;
+}
+
+    .btn_Blue:hover {
+        background-color: #13a2dc;
+    }
+
+    .btn_Blue:active {
+        background-color: #3e8e41;
+        transform: translateY(4px);
+    }
+
+    
+ .btn_Yellow {  /*Export to excel all grid HR grid*/
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff; 
+            border: none;
+            border-radius: 8px;
+            background-color: #f5d90e;
+            box-shadow: 0 2px 6px 0 rgba(0,0,0,0.2), 0 3px 2px 0 rgba(0,0,0,0.19);
+        }
+
+ .btn_Red {  /*Export to excel all grid only*/
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff; 
+            border: none;
+            border-radius: 8px;
+            background-color: #ff6c6c;
+            box-shadow: 0 2px 6px 0 rgba(0,0,0,0.2), 0 3px 2px 0 rgba(0,0,0,0.19);
+        }
+  .btn_LightBlue { /*Get Details MM*/
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            background-color: #5098bd;
+            box-shadow: 0 2px 6px 0 rgba(0,0,0,0.2), 0 3px 2px 0 rgba(0,0,0,0.19);
+        }
+  .btn_TurGreen {/*Get Details PP*/
+            display: inline-block;
+            padding: 6px 10px;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            outline: none;
+            color: #fff; 
+            border: none;
+            border-radius: 8px;
+            background-color: #36bda4;
+            box-shadow: 0 2px 6px 0 rgba(0,0,0,0.2), 0 3px 2px 0 rgba(0,0,0,0.19);
+        }

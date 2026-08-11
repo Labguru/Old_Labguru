@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="Image" targetNamespace="http://tempuri.org/Image.xsd" xmlns:mstns="http://tempuri.org/Image.xsd" xmlns="http://tempuri.org/Image.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="Image" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_DataSetName="Image" msprop:Generator_UserDSName="Image" msprop:EnableTableAdapterManager="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Image" msprop:Generator_UserTableName="Image" msprop:Generator_RowDeletedName="ImageRowDeleted" msprop:Generator_TableClassName="ImageDataTable" msprop:Generator_RowChangedName="ImageRowChanged" msprop:Generator_RowClassName="ImageRow" msprop:Generator_RowChangingName="ImageRowChanging" msprop:Generator_RowEvArgName="ImageRowChangeEvent" msprop:Generator_RowEvHandlerName="ImageRowChangeEventHandler" msprop:Generator_TablePropName="_Image" msprop:Generator_TableVarName="tableImage" msprop:Generator_RowDeletingName="ImageRowDeleting">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="LoginCompanyLogo" msprop:Generator_UserColumnName="LoginCompanyLogo" msprop:Generator_ColumnPropNameInRow="LoginCompanyLogo" msprop:Generator_ColumnVarNameInTable="columnLoginCompanyLogo" msprop:Generator_ColumnPropNameInTable="LoginCompanyLogoColumn" type="xs:base64Binary" minOccurs="0" />
+              <xs:element name="eSolutionLogo" msprop:Generator_UserColumnName="eSolutionLogo" msprop:Generator_ColumnPropNameInRow="eSolutionLogo" msprop:Generator_ColumnVarNameInTable="columneSolutionLogo" msprop:Generator_ColumnPropNameInTable="eSolutionLogoColumn" type="xs:base64Binary" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

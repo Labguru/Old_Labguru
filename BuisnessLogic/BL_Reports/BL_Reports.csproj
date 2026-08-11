@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{A68F280E-C093-4169-9108-EC94724BB6B5}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BL_Reports</RootNamespace>
+    <AssemblyName>BL_Reports</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BarcodeLib.Barcode.ASP.NET">
+      <HintPath>..\..\..\..\Software Lincence\Barcode\BarcodeLib_ASP.NETBarcode_Production\BarcodeLib_ASP.NETBarcode_Production\BarcodeLib.Barcode.ASP.NET.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Design">
+      <HintPath>..\..\..\..\..\..\Labguru__TeamProjects\ApplicationProjects\Dev\Labguru\Dependencies\CrystalDecisions.CrystalReports.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\Labguru__TeamProjects\ApplicationProjects\Dev\Labguru\Dependencies\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource">
+      <HintPath>..\..\..\..\..\..\Labguru__TeamProjects\ApplicationProjects\Dev\Labguru\Dependencies\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared">
+      <HintPath>..\..\..\..\..\..\Labguru__TeamProjects\ApplicationProjects\Dev\Labguru\Dependencies\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Web">
+      <HintPath>..\..\..\..\..\..\Labguru__TeamProjects\ApplicationProjects\Dev\Labguru\Dependencies\CrystalDecisions.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="KeepAutomation.Barcode.Web">
+      <HintPath>C:\Users\Admin\Desktop\Net40\KeepAutomation.Barcode.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Telerik.Web.UI">
+      <HintPath>..\BL_Common\bin\Release\Telerik.Web.UI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Accounts_Reports.cs" />
+    <Compile Include="HR_Reports.cs" />
+    <Compile Include="MM_Reports.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reports.cs" />
+    <Compile Include="SD_Reports.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BL_Common\BL_Common.csproj">
+      <Project>{079f8665-cc61-4289-a628-3450b2228658}</Project>
+      <Name>BL_Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BL_ProductionPlanning\BL_ProductionPlanning.csproj">
+      <Project>{da1a9b1e-9af3-45b4-bb5c-e66930651965}</Project>
+      <Name>BL_ProductionPlanning</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Release\Barcode.dll" />
+    <Content Include="bin\Release\BarcodeLib.Barcode.CrystalReports.dll" />
+    <Content Include="bin\Release\BL_Common.dll" />
+    <Content Include="bin\Release\BL_Common.pdb" />
+    <Content Include="bin\Release\BL_Reports.dll" />
+    <Content Include="bin\Release\BL_Reports.pdb" />
+    <Content Include="bin\Release\CrystalDecisions.CrystalReports.Design.dll" />
+    <Content Include="bin\Release\CrystalDecisions.CrystalReports.Engine.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll" />
+    <Content Include="bin\Release\CrystalDecisions.ReportSource.dll" />
+    <Content Include="bin\Release\CrystalDecisions.Shared.dll" />
+    <Content Include="bin\Release\CrystalDecisions.Web.dll" />
+    <Content Include="bin\Release\EPPlus.dll" />
+    <Content Include="bin\Release\OnBarcode.Barcode.ASPNET.dll" />
+    <Content Include="bin\Release\stdole.dll" />
+    <Content Include="bin\Release\Telerik.Web.UI.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Debug\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

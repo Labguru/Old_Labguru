@@ -1,0 +1,921 @@
+{
+  "Rx_Type": [
+    {
+      "ID": "1",
+      "Description": "Fix Restoration"
+    },
+    {
+      "ID": "2",
+      "Description": "Removeable"
+    },
+    {
+      "ID": "3",
+      "Description": "Aligner"
+    },
+    {
+      "ID": "4",
+      "Description": "Other"
+    }
+  ],
+  "Numbering_Type": [
+    {
+      "ID": "-1",
+      "Description": "Manual"
+    },
+    {
+      "ID": "903",
+      "Description": "SURAT"
+    },
+    {
+      "ID": "912",
+      "Description": "IDL_Mumbai"
+    },
+    {
+      "ID": "913",
+      "Description": "Implant _M"
+    },
+    {
+      "ID": "1327",
+      "Description": "Denture"
+    }
+  ],
+  "Job_Type": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "3040",
+      "Description": "Correction Job"
+    },
+    {
+      "ID": "3037",
+      "Description": "New Job"
+    },
+    {
+      "ID": "3038",
+      "Description": "Redo Job"
+    }
+  ],
+  "Case_Type": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "1",
+      "Description": "Normal"
+    },
+    {
+      "ID": "2",
+      "Description": "Digital"
+    },
+    {
+      "ID": "3",
+      "Description": "POM"
+    },
+    {
+      "ID": "4",
+      "Description": "After Model"
+    }
+  ],
+  "Digital_Dentist": [
+    {
+      "ID": "0",
+      "Description": "By Customer"
+    },
+    {
+      "ID": "1",
+      "Description": "sanjay panchal"
+    },
+    {
+      "ID": "2",
+      "Description": "Ajay Shukla"
+    }
+  ],
+  "No_warranty": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "1",
+      "Description": "50% Charge"
+    },
+    {
+      "ID": "2",
+      "Description": "100% Charge"
+    }
+  ],
+  "Thirth_Party_Lab": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "1",
+      "Description": "Lab 1"
+    },
+    {
+      "ID": "2",
+      "Description": "Lab 2"
+    }
+  ],
+  "Design": [
+    {
+      "ID": "1",
+      "Description": "Separate Crown"
+    },
+    {
+      "ID": "2",
+      "Description": "Single"
+    },
+    {
+      "ID": "3",
+      "Description": "Joint"
+    },
+    {
+      "ID": "4",
+      "Description": "Bridge"
+    },
+    {
+      "ID": "5",
+      "Description": "Upper"
+    },
+    {
+      "ID": "6",
+      "Description": "Lower"
+    },
+    {
+      "ID": "7",
+      "Description": "Upper & Lower"
+    }
+  ],
+  "Product": [
+    {
+      "ID": "1",
+      "Description": "5YWRBST - 5YW™ Robust™"
+    },
+    {
+      "ID": "2",
+      "Description": "5YWRBST_AN_CR - 5YW™ Robust™-Anterior - Single Crown"
+    },
+    {
+      "ID": "3",
+      "Description": "5YWRBST_PO_CR - 5YW™ Robust™-Posterior - Single Crown"
+    },
+    {
+      "ID": "4",
+      "Description": "5YWULTR_CR - 5YW™ Ultra-Translucent™ - Single Crown"
+    },
+    {
+      "ID": "5",
+      "Description": "5YWZR_CR - 5YW Zirconia - Single Crown"
+    },
+    {
+      "ID": "6",
+      "Description": "ABALY - Abutment Alloy Charge"
+    },
+    {
+      "ID": "7",
+      "Description": "ADPO - Add Porcelain"
+    },
+    {
+      "ID": "8",
+      "Description": "ADTH - Add Tooth"
+    },
+    {
+      "ID": "9",
+      "Description": "APDDF - Acrylic Partial Denture - Wire Clasp - Complete, Set- Up & Finish In One St"
+    },
+    {
+      "ID": "10",
+      "Description": "APDST - Acrylic Partial Denture - Wire Clasp - Set Up For Wax Try In"
+    },
+    {
+      "ID": "11",
+      "Description": "APDSTF - Acrylic Partial Denture - Wire Clasp - Finish After Wax Try In"
+    },
+    {
+      "ID": "12",
+      "Description": "BLTR - Bleaching Tray - Per Arch"
+    },
+    {
+      "ID": "13",
+      "Description": "BPBB - Base Plate & Bite Block - Per Arch"
+    },
+    {
+      "ID": "14",
+      "Description": "BTBK - Bite Block"
+    },
+    {
+      "ID": "15",
+      "Description": "CART - Case Return"
+    },
+    {
+      "ID": "16",
+      "Description": "COCR - Ceramage Crown"
+    },
+    {
+      "ID": "17",
+      "Description": "COEV - Ceramage Inlay/Onlay"
+    },
+    {
+      "ID": "18",
+      "Description": "UNCPDF - Unileteral Cast Partial Direct Finish"
+    },
+    {
+      "ID": "19",
+      "Description": "CPFRWBB - Cast Partial Frame With Bite Block"
+    },
+    {
+      "ID": "20",
+      "Description": "CPST - Cast Partial - Set Up For Wax Try In"
+    }
+  ],
+  "Customer": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "2059",
+      "Description": "ID00001 - Bombay Hospital"
+    },
+    {
+      "ID": "2060",
+      "Description": "ID00002 - Denta Care ( Pune ) IDL"
+    },
+    {
+      "ID": "2061",
+      "Description": "ID00003 - Dental Care (Dr. Jignesh Mehta) - Vileparle (W)"
+    },
+    {
+      "ID": "2062",
+      "Description": "ID00004 - Dr. Krupa Thacker - Matunga"
+    },
+    {
+      "ID": "2063",
+      "Description": "ID00005 - Dr. Aagle ( Ambajogai- Latur )"
+    },
+    {
+      "ID": "2064",
+      "Description": "ID00006 - Dr. Aarti Bohora-kharghar"
+    },
+    {
+      "ID": "2065",
+      "Description": "ID00007 - Dr. Aditya Kulkarni - All Smile"
+    },
+    {
+      "ID": "2066",
+      "Description": "ID00008 - Dr. Advani, Wadala"
+    },
+    {
+      "ID": "2067",
+      "Description": "ID00009 - Dr. Agashiwala- Pune-Ill"
+    },
+    {
+      "ID": "2068",
+      "Description": "ID00010 - Dr. Ajay Bajaj - Andheri (W)"
+    },
+    {
+      "ID": "2069",
+      "Description": "ID00011 - Dr. Ajay Thaker"
+    },
+    {
+      "ID": "2070",
+      "Description": "ID00012 - Dr. Ajit Shinde-Goa"
+    },
+    {
+      "ID": "2071",
+      "Description": "ID00013 - Dr. Akulwar's Dentalclinik  -(Latur)"
+    },
+    {
+      "ID": "2072",
+      "Description": "ID00014 - Dr. Alpana Chandiramani-Yari Road,"
+    },
+    {
+      "ID": "2073",
+      "Description": "ID00015 - Dr. Alzira Lacerda-Goa"
+    },
+    {
+      "ID": "2074",
+      "Description": "ID00016 - Dr. Amar Patil ( Ambajogai) IDL"
+    },
+    {
+      "ID": "2075",
+      "Description": "ID00017 - Dr. Ambekar-Dombivali"
+    },
+    {
+      "ID": "2076",
+      "Description": "ID00018 - Dr. Amit Gupta - Kandivali (W)"
+    },
+    {
+      "ID": "2077",
+      "Description": "ID00019 - Dr. Amit Gupta ( Mira Road )-I"
+    },
+    {
+      "ID": "2078",
+      "Description": "ID00020 - Dr. Amit Thakar"
+    }
+  ],
+  "OU": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "1",
+      "Description": "Illusion - Purchase & Godown"
+    },
+    {
+      "ID": "2",
+      "Description": "8. Artistic"
+    },
+    {
+      "ID": "3",
+      "Description": "Cad - Cam 5YW"
+    },
+    {
+      "ID": "7",
+      "Description": "Illusion - Mira Road"
+    },
+    {
+      "ID": "9",
+      "Description": "Illusion - Chennai"
+    },
+    {
+      "ID": "14",
+      "Description": "LMC"
+    },
+    {
+      "ID": "15",
+      "Description": "Illusion - Trading"
+    },
+    {
+      "ID": "16",
+      "Description": "Glaze"
+    },
+    {
+      "ID": "17",
+      "Description": "Illusion - Thane"
+    },
+    {
+      "ID": "19",
+      "Description": "Solitaire"
+    },
+    {
+      "ID": "20",
+      "Description": "Chairside"
+    },
+    {
+      "ID": "21",
+      "Description": "Dentarch"
+    },
+    {
+      "ID": "22",
+      "Description": "Jolly"
+    }
+  ],
+  "Doctor": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "1",
+      "Description": "Dr. Sanjay"
+    },
+    {
+      "ID": "2",
+      "Description": "Dr. Sameer"
+    },
+    {
+      "ID": "3",
+      "Description": "Dr. Sujit"
+    }
+  ],
+  "Urgent_Case": [
+    {
+      "ID": "0",
+      "Description": "None"
+    },
+    {
+      "ID": "1",
+      "Description": "One Day Rush"
+    },
+    {
+      "ID": "2",
+      "Description": "Two Day Rush"
+    },
+    {
+      "ID": "3",
+      "Description": "Urgent Case"
+    },
+    {
+      "ID": "4",
+      "Description": "One Day Extra"
+    }
+  ],
+  "Bad_Imp_Reason": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "10",
+      "Description": "Contact & Embrasure"
+    },
+    {
+      "ID": "46",
+      "Description": "Excess on tooth"
+    },
+    {
+      "ID": "45",
+      "Description": "Margins are not clear"
+    },
+    {
+      "ID": "29",
+      "Description": "Re Glaze"
+    },
+    {
+      "ID": "47",
+      "Description": "Voids present"
+    }
+  ],
+  "Location": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "1",
+      "Description": "Mira Road"
+    },
+    {
+      "ID": "2",
+      "Description": "Delhi"
+    },
+    {
+      "ID": "3",
+      "Description": "Rajkot"
+    },
+    {
+      "ID": "4",
+      "Description": "Aligner"
+    }
+  ],
+  "Redo_Reason": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "18",
+      "Description": "Add Diastema"
+    },
+    {
+      "ID": "44",
+      "Description": "Add pontic"
+    },
+    {
+      "ID": "19",
+      "Description": "Close Diastema"
+    },
+    {
+      "ID": "8",
+      "Description": "Chip off"
+    },
+    {
+      "ID": "10",
+      "Description": "Contact & Embrasure"
+    },
+    {
+      "ID": "22",
+      "Description": "Close Pontic"
+    },
+    {
+      "ID": "25",
+      "Description": "Change Product by Doctor"
+    },
+    {
+      "ID": "11",
+      "Description": "Crack"
+    },
+    {
+      "ID": "3",
+      "Description": "Do Not Fit"
+    },
+    {
+      "ID": "23",
+      "Description": "Extra Pontic"
+    },
+    {
+      "ID": "16",
+      "Description": "High Point"
+    },
+    {
+      "ID": "40",
+      "Description": "Ill fitting zero aligner"
+    },
+    {
+      "ID": "17",
+      "Description": "Loose Fitting"
+    }
+  ],
+  "Lab_Redo": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "25",
+      "Description": "Change Product by Doctor"
+    },
+    {
+      "ID": "11",
+      "Description": "Crack"
+    },
+    {
+      "ID": "3",
+      "Description": "Do Not Fit"
+    },
+    {
+      "ID": "7",
+      "Description": "Embrusure Close"
+    },
+    {
+      "ID": "23",
+      "Description": "Extra Pontic"
+    },
+    {
+      "ID": "16",
+      "Description": "High Point"
+    },
+    {
+      "ID": "40",
+      "Description": "Ill fitting zero aligner"
+    },
+    {
+      "ID": "17",
+      "Description": "Loose Fitting"
+    },
+    {
+      "ID": "5",
+      "Description": "Margin Add"
+    },
+    {
+      "ID": "1",
+      "Description": "Margin Short"
+    },
+    {
+      "ID": "21",
+      "Description": "Margin Change"
+    },
+    {
+      "ID": "27",
+      "Description": "Modification Done by Doctor"
+    },
+    {
+      "ID": "12",
+      "Description": "Missmatching of Shade"
+    },
+    {
+      "ID": "13",
+      "Description": "Missplace of Crown"
+    },
+    {
+      "ID": "26",
+      "Description": "Management Mistake"
+    },
+    {
+      "ID": "43",
+      "Description": "MD - modification done by doctor"
+    },
+    {
+      "ID": "20",
+      "Description": "Margin Open"
+    },
+    {
+      "ID": "31",
+      "Description": "N/A"
+    },
+    {
+      "ID": "41",
+      "Description": "New impressions made"
+    },
+    {
+      "ID": "9",
+      "Description": "Open Bite"
+    },
+    {
+      "ID": "24",
+      "Description": "Perforation by Doctor"
+    },
+    {
+      "ID": "42",
+      "Description": "Post IPR impressions made"
+    },
+    {
+      "ID": "29",
+      "Description": "Re Glaze"
+    },
+    {
+      "ID": "14",
+      "Description": "Re-Buildup"
+    },
+    {
+      "ID": "30",
+      "Description": "Re Fitting"
+    },
+    {
+      "ID": "2",
+      "Description": "Rocking"
+    },
+    {
+      "ID": "15",
+      "Description": "Shape not Proper"
+    },
+    {
+      "ID": "28",
+      "Description": "Technical Mistake"
+    }
+  ],
+  "Doctor_Redo": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "3",
+      "Description": "Do Not Fit"
+    },
+    {
+      "ID": "7",
+      "Description": "Embrusure Close"
+    },
+    {
+      "ID": "23",
+      "Description": "Extra Pontic"
+    },
+    {
+      "ID": "16",
+      "Description": "High Point"
+    },
+    {
+      "ID": "40",
+      "Description": "Ill fitting zero aligner"
+    },
+    {
+      "ID": "17",
+      "Description": "Loose Fitting"
+    },
+    {
+      "ID": "5",
+      "Description": "Margin Add"
+    },
+    {
+      "ID": "1",
+      "Description": "Margin Short"
+    },
+    {
+      "ID": "21",
+      "Description": "Margin Change"
+    },
+    {
+      "ID": "27",
+      "Description": "Modification Done by Doctor"
+    },
+    {
+      "ID": "12",
+      "Description": "Missmatching of Shade"
+    },
+    {
+      "ID": "13",
+      "Description": "Missplace of Crown"
+    },
+    {
+      "ID": "26",
+      "Description": "Management Mistake"
+    },
+    {
+      "ID": "43",
+      "Description": "MD - modification done by doctor"
+    },
+    {
+      "ID": "20",
+      "Description": "Margin Open"
+    },
+    {
+      "ID": "31",
+      "Description": "N/A"
+    },
+    {
+      "ID": "41",
+      "Description": "New impressions made"
+    },
+    {
+      "ID": "9",
+      "Description": "Open Bite"
+    },
+    {
+      "ID": "24",
+      "Description": "Perforation by Doctor"
+    },
+    {
+      "ID": "42",
+      "Description": "Post IPR impressions made"
+    },
+    {
+      "ID": "29",
+      "Description": "Re Glaze"
+    },
+    {
+      "ID": "14",
+      "Description": "Re-Buildup"
+    },
+    {
+      "ID": "30",
+      "Description": "Re Fitting"
+    },
+    {
+      "ID": "2",
+      "Description": "Rocking"
+    },
+    {
+      "ID": "15",
+      "Description": "Shape not Proper"
+    },
+    {
+      "ID": "28",
+      "Description": "Technical Mistake"
+    },
+    {
+      "ID": "39",
+      "Description": "TM Technical mistake"
+    }
+  ],
+  "Correction_Reason": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "6",
+      "Description": "Bite Add"
+    },
+    {
+      "ID": "19",
+      "Description": "Close Diastema"
+    },
+    {
+      "ID": "35",
+      "Description": "Cervical finishing"
+    },
+    {
+      "ID": "8",
+      "Description": "Chip off"
+    },
+    {
+      "ID": "34",
+      "Description": "Change of arches"
+    },
+    {
+      "ID": "10",
+      "Description": "Contact & Embrasure"
+    },
+    {
+      "ID": "4",
+      "Description": "Contact Add"
+    },
+    {
+      "ID": "22",
+      "Description": "Close Pontic"
+    },
+    {
+      "ID": "25",
+      "Description": "Change Product by Doctor"
+    },
+    {
+      "ID": "11",
+      "Description": "Crack"
+    },
+    {
+      "ID": "7",
+      "Description": "Embrusure Close"
+    },
+    {
+      "ID": "23",
+      "Description": "Extra Pontic"
+    },
+    {
+      "ID": "16",
+      "Description": "High Point"
+    },
+    {
+      "ID": "32",
+      "Description": "Increase height"
+    },
+    {
+      "ID": "17",
+      "Description": "Loose Fitting"
+    },
+    {
+      "ID": "5",
+      "Description": "Margin Add"
+    },
+    {
+      "ID": "21",
+      "Description": "Margin Change"
+    },
+    {
+      "ID": "27",
+      "Description": "Modification Done by Doctor"
+    },
+    {
+      "ID": "12",
+      "Description": "Missmatching of Shade"
+    },
+    {
+      "ID": "13",
+      "Description": "Missplace of Crown"
+    },
+    {
+      "ID": "26",
+      "Description": "Management Mistake"
+    },
+    {
+      "ID": "20",
+      "Description": "Margin Open"
+    },
+    {
+      "ID": "33",
+      "Description": "Modification suggested by doctor"
+    },
+    {
+      "ID": "9",
+      "Description": "Open Bite"
+    },
+    {
+      "ID": "24",
+      "Description": "Perforation by Doctor"
+    },
+    {
+      "ID": "29",
+      "Description": "Re Glaze"
+    },
+    {
+      "ID": "14",
+      "Description": "Re-Buildup"
+    },
+    {
+      "ID": "30",
+      "Description": "Re Fitting"
+    },
+    {
+      "ID": "38",
+      "Description": "Rough margins"
+    },
+    {
+      "ID": "2",
+      "Description": "Rocking"
+    },
+    {
+      "ID": "15",
+      "Description": "Shape not Proper"
+    },
+    {
+      "ID": "37",
+      "Description": "2nd molar removal"
+    },
+    {
+      "ID": "28",
+      "Description": "Technical Mistake"
+    },
+    {
+      "ID": "36",
+      "Description": "3rd molar removal"
+    }
+  ],
+  "Correction_Type": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "1",
+      "Description": "Small - 25%"
+    },
+    {
+      "ID": "2",
+      "Description": "Medium - 50%"
+    },
+    {
+      "ID": "3",
+      "Description": "Large - 100%"
+    }
+  ],
+  "Delivery_Boy": [
+    {
+      "ID": "0"
+    },
+    {
+      "ID": "1",
+      "Description": "DB 1"
+    },
+    {
+      "ID": "2",
+      "Description": "DB 2"
+    },
+    {
+      "ID": "3",
+      "Description": "DB 3"
+    }
+  ]
+}
