@@ -27,7 +27,7 @@
     <script src="../Scripts/collapsible_div.js" type="text/javascript"></script>
 
      <style type="text/css">
-        .validation
+        .validation   
         {
             color:Black;
             font-family:Tahoma;
